@@ -233,7 +233,7 @@ function drawWx(){
    +'<div class="wx-r"><div class="wx-d">'+esc(desc)+'</div><div>Gevoelstemperatuur '+Math.round(c.apparent_temperature)+'°</div><div>Wind '+bft(c.wind_speed_10m)+' Bft '+dir(c.wind_direction_10m)+'</div></div></div>'
    +'<div class="wx-strip" role="list" aria-label="Verwachting per uur">'+idx.map((i,n)=>{
       const p=h.precipitation_probability[i],first=wxDay===0&&n===0,hh=h.time[i].slice(11,16),mid=hh==='00:00'&&h.time[i].slice(0,10)!==day.t;
-      return '<div class="wx-h" role="listitem"><b>'+Math.round(h.temperature_2m[i])+'°</b><span class="wx-p">'+(p>=10?p+'%':'')+'</span>'+icon(ik(h.weather_code[i],h.is_day[i]))+'<span class="wx-time">'+(first?'Nu':mid?'24:00':hh)+'</span></div>'}).join('')+'</div>';
+      return '<div class="wx-h" role="listitem"><b>'+Math.round(h.temperature_2m[i])+'°</b><span class="wx-p">'+(p>=10?p+'%':'')+'</span>'+icon(ik(h.weather_code[i],h.is_day[i]))+'<span class="wx-time">'+(first?'Nu':hh)+'</span></div>'}).join('')+'</div>';
   el.hidden=false;
 }
 function loadWx(){
