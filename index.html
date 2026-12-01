@@ -2,80 +2,96 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ochtendbericht</title>
+<meta name="description" content="Het nieuws van de afgelopen 24 uur, rustig samengevat.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ochtendbericht">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: rustig ochtendblad voor twee mensen, feitelijk, geen sensatie
-   IDEA: de voorpagina van een eigen dagkrant, gevouwen op de ontbijttafel
-   PICTURE: de lijst zelf; grote datum als kop, rubrieken als krantenkolommen
-   COLOUR and TYPE: wit papier, diepe inkt, kobalt als enige accent; Newsreader + Public Sans
-   LAYOUT: masthead, rubriekenrij, één leeskolom; nooit kleur als enige betekenis */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101216);--ink:light-dark(#15171c,#ecebe6);--soft:light-dark(#5b606b,#a6a9b1);--line:light-dark(#dcdde1,#2a2d34);--acc:light-dark(#2340c8,#93a6ff);--band:light-dark(#f2f3f6,#171a20)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Newsreader",Georgia,serif;overflow-x:clip}
-.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
-header{border-bottom:3px double var(--ink);padding:clamp(28px,5vw,56px) 0 18px}
-.mast{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font:600 14px/1.3 "Public Sans",system-ui,sans-serif;color:var(--soft)}
-.mast b{color:var(--ink);font-weight:700;font-size:15px}
-h1{font-weight:800;font-size:clamp(40px,8vw,68px);line-height:1.02;margin:14px 0 6px;text-wrap:balance;letter-spacing:-.01em}
-.meta{font:400 14px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);display:flex;gap:8px 18px;flex-wrap:wrap}
-.intro{font-size:21px;line-height:1.45;margin:22px 0 0;text-wrap:pretty}
-nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
-nav a{flex:none;font:600 14px/1 "Public Sans",system-ui,sans-serif;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:11px 14px;min-height:40px;display:inline-flex;align-items:center;gap:6px}
-nav a span{color:var(--soft);font-weight:400}
-nav a:hover,nav a:focus-visible{border-color:var(--acc);outline:none}
-section{padding:30px 0 8px;border-bottom:1px solid var(--line)}
-h2{font:700 13px/1 "Public Sans",system-ui,sans-serif;margin:0 0 4px;color:var(--acc);display:flex;align-items:center;gap:10px}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101216);--ink:light-dark(#15171c,#ecebe6);--soft:light-dark(#5b606b,#a6a9b1);--line:light-dark(#e1e2e6,#2a2d34);--acc:light-dark(#2340c8,#93a6ff);--band:light-dark(#f3f4f7,#181b21);--bar:light-dark(rgba(255,255,255,.94),rgba(16,18,22,.94));--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Newsreader",Georgia,serif;overflow-x:clip}
+.ui{font-family:"Public Sans",system-ui,-apple-system,sans-serif}
+.wrap{max-width:680px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+
+header{padding-top:calc(var(--sat) + 22px);padding-bottom:20px;border-bottom:3px double var(--ink)}
+.mast{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:600 13px/1.3 "Public Sans",system-ui,sans-serif;color:var(--soft)}
+.mast b{color:var(--ink);font-size:14px;font-weight:700}
+h1{font-weight:800;font-size:clamp(32px,9vw,56px);line-height:1.04;margin:10px 0 6px;letter-spacing:-.01em;text-wrap:balance}
+.meta{font:400 14px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);display:flex;gap:6px 16px;flex-wrap:wrap}
+.intro{font-size:20px;line-height:1.45;margin:16px 0 0;text-wrap:pretty}
+
+main{padding-bottom:calc(var(--sab) + 96px)}
+section{padding:26px 0 4px}
+h2{font:700 13px/1 "Public Sans",system-ui,sans-serif;margin:0;color:var(--acc);display:flex;align-items:center;gap:10px;scroll-margin-top:16px}
 h2::after{content:"";flex:1;height:1px;background:var(--line)}
-article{padding:18px 0 20px}
-article+article{border-top:1px dotted var(--line)}
-h3{font-weight:600;font-size:clamp(23px,3.4vw,28px);line-height:1.15;margin:0 0 8px;text-wrap:balance}
-article p{margin:0 0 10px;max-width:66ch}
+article{padding:16px 0 20px;border-bottom:1px solid var(--line)}
+section article:last-child{border-bottom:0}
+h3{font-weight:600;font-size:24px;line-height:1.18;margin:0 0 8px;text-wrap:balance}
+article p{margin:0 0 10px}
 .why{font-style:italic;color:var(--soft)}
-.src{font:400 14px/1.5 "Public Sans",system-ui,sans-serif;color:var(--soft)}
-.src a{color:var(--acc);text-underline-offset:3px}
-.brief{background:var(--band);border-radius:6px;padding:18px 20px;margin:28px 0 0}
-.brief h2{margin-bottom:10px}
-.brief ul{margin:0;padding-left:20px}
-.brief li{margin:4px 0}
-footer{padding:28px 0 56px;font:400 14px/1.5 "Public Sans",system-ui,sans-serif;color:var(--soft)}
-.arch{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-label{font-weight:600;color:var(--ink)}
-select{font:16px "Public Sans",system-ui,sans-serif;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
-select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.src{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.src a{font:600 14px/1 "Public Sans",system-ui,sans-serif;color:var(--acc);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:36px;display:inline-flex;align-items:center;gap:6px}
+.src a::after{content:"↗";font-weight:400}
+.brief{background:var(--band);border-radius:12px;padding:18px 18px 12px;margin:28px 0 0}
+.brief ul{margin:12px 0 0;padding-left:20px}
+.brief li{margin:0 0 8px}
+
+.days{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:32px 0 8px}
+.days button,.top{font:600 15px/1.2 "Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--band);border:1px solid var(--line);border-radius:12px;min-height:52px;padding:8px 14px;cursor:pointer}
+.days button:disabled{opacity:.35;cursor:default}
+.days button:last-child{text-align:right}
+.days small{display:block;font-weight:400;color:var(--soft);font-size:13px;margin-top:2px}
+footer{font:400 13px/1.5 "Public Sans",system-ui,sans-serif;color:var(--soft);margin-top:20px}
+.top{width:100%;margin-top:10px}
+
+nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--bar);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-top:1px solid var(--line);padding-bottom:var(--sab)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding-inline:20px}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{flex:none;scroll-snap-align:start;font:600 14px/1 "Public Sans",system-ui,sans-serif;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:0 11px;min-height:44px;display:inline-flex;align-items:center;gap:5px;font-size:13.5px}
+nav a span{color:var(--soft);font-weight:400}
+nav a[aria-current=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .state{padding:48px 0;font-size:19px;color:var(--soft)}
-html{scroll-padding-top:72px}
-@media(prefers-reduced-motion:no-preference){main{animation:in .5s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
-@media(max-width:600px){body{font-size:16.5px}.intro{font-size:19px}}
+
+@media(max-width:430px){nav a span{display:none}nav .wrap{gap:5px}nav a{padding:0 12px}}
+@media(min-width:720px){body{font-size:18.5px}h3{font-size:27px}.intro{font-size:21px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}main{animation:in .45s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <div class="mast"><b>Ochtendbericht</b><span id="upd">Nieuws van de afgelopen 24 uur</span></div>
+    <div class="mast"><b>Ochtendbericht</b><span id="upd"></span></div>
     <h1 id="date">Even laden…</h1>
     <div class="meta" id="meta"></div>
     <p class="intro" id="intro"></p>
   </div>
 </header>
+<main class="wrap" id="main"><p class="state">Het nieuws wordt geladen.</p></main>
 <nav aria-label="Rubrieken"><div class="wrap" id="nav"></div></nav>
-<main class="wrap" id="main"><p class="state">Het nieuws van vandaag wordt geladen.</p></main>
-<footer class="wrap">
-  <div class="arch"><label for="day">Eerdere dagen</label><select id="day"></select></div>
-  Samengesteld door Claude uit openbare nieuwsbronnen. Elk bericht linkt naar de bron; check die bij twijfel.
-</footer>
 <script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const order=['Nederland & politiek','Economie & geld','Tech & AI','Regio West-Friesland'];
+const short={'Nederland & politiek':'Nederland','Economie & geld':'Economie','Tech & AI':'Tech & AI','Regio West-Friesland':'Regio'};
 const slug=t=>t.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const fmt=d=>new Date(d+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});
-let days=[];
+const dt=d=>new Date(d+'T12:00:00');
+const fmt=d=>dt(d).toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});
+const fmtShort=d=>dt(d).toLocaleDateString('nl-NL',{weekday:'short',day:'numeric',month:'short'});
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+let days=[],cur=0,obs=null;
 
 function words(day){
   let t=day.intro||'';
@@ -85,39 +101,53 @@ function words(day){
 }
 
 function render(idx){
-  const day=days[idx];
+  cur=idx;const day=days[idx];
   if(!day){$('main').innerHTML='<p class="state">Er is nog geen nieuws voor deze dag.</p>';return}
-  const d=fmt(day.date);
-  $('date').textContent=d.charAt(0).toUpperCase()+d.slice(1);
-  const n=(day.items||[]).length;
-  const min=Math.max(1,Math.round(words(day)/220));
-  $('meta').innerHTML='<span>'+n+' berichten</span><span>± '+min+' min lezen</span>'+(idx>0?'<span>Archief</span>':'');
+  $('date').textContent=cap(fmt(day.date));
+  const n=(day.items||[]).length,min=Math.max(1,Math.round(words(day)/220));
+  $('meta').innerHTML='<span>'+n+' berichten</span><span>± '+min+' min lezen</span>'+(idx>0?'<span>Eerdere editie</span>':'');
   $('intro').textContent=day.intro||'';
   const groups=[...order,...new Set((day.items||[]).map(i=>i.topic).filter(t=>!order.includes(t)))]
     .map(t=>({t,items:(day.items||[]).filter(i=>i.topic===t)})).filter(g=>g.items.length);
-  $('nav').innerHTML=groups.map(g=>'<a href="#'+slug(g.t)+'">'+esc(g.t)+' <span>'+g.items.length+'</span></a>').join('')
-    +((day.brief||[]).length?'<a href="#kort-gemeld">Kort gemeld <span>'+day.brief.length+'</span></a>':'');
+  const brief=day.brief||[];
+  $('nav').innerHTML=groups.map(g=>'<a href="#'+slug(g.t)+'">'+esc(short[g.t]||g.t)+' <span>'+g.items.length+'</span></a>').join('')
+    +(brief.length?'<a href="#kort-gemeld">Kort gemeld <span>'+brief.length+'</span></a>':'');
+  const prev=days[idx+1],next=days[idx-1];
   $('main').innerHTML=groups.map(g=>'<section id="'+slug(g.t)+'"><h2>'+esc(g.t)+'</h2>'+g.items.map(i=>
-    '<article><h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'
-    +(i.why?'<p class="why">'+esc(i.why)+'</p>':'')
-    +'<div class="src">Bron: '+(i.sources||[]).map(s=>/^https:\/\//.test(s.url)?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>':esc(s.name)).join(', ')+'</div></article>'
-  ).join('')+'</section>').join('')
-    +((day.brief||[]).length?'<div class="brief" id="kort-gemeld"><h2>Kort gemeld</h2><ul>'+day.brief.map(b=>'<li>'+esc(b)+'</li>').join('')+'</ul></div>':'');
+      '<article><h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'
+      +(i.why?'<p class="why">'+esc(i.why)+'</p>':'')
+      +'<div class="src ui">'+(i.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article>'
+    ).join('')+'</section>').join('')
+    +(brief.length?'<div class="brief" id="kort-gemeld"><h2>Kort gemeld</h2><ul>'+brief.map(b=>'<li>'+esc(b)+'</li>').join('')+'</ul></div>':'')
+    +'<div class="days ui"><button type="button" id="prev"'+(prev?'':' disabled')+'>← Eerder<small>'+(prev?esc(fmtShort(prev.date)):'Geen eerdere')+'</small></button>'
+    +'<button type="button" id="next"'+(next?'':' disabled')+'>Later →<small>'+(next?esc(fmtShort(next.date)):'Dit is de nieuwste')+'</small></button></div>'
+    +'<button type="button" class="top ui" id="top">↑ Terug naar boven</button>'
+    +'<footer>Samengesteld door Claude uit openbare nieuwsbronnen. Elk bericht linkt naar de bron; check die bij twijfel.</footer>';
+  $('prev').onclick=()=>go(cur+1);
+  $('next').onclick=()=>go(cur-1);
+  $('top').onclick=()=>window.scrollTo({top:0});
+  watch();
 }
 
-function fill(){
-  $('day').innerHTML=days.map((d,i)=>'<option value="'+i+'">'+esc(fmt(d.date))+(i===0?' (nieuwste)':'')+'</option>').join('');
-}
+function go(i){if(i<0||i>=days.length)return;render(i);window.scrollTo({top:0});try{history.replaceState(null,'',i?'#'+days[i].date:location.pathname)}catch(e){}}
 
-$('day').addEventListener('change',e=>{render(+e.target.value);window.scrollTo({top:0})});
+function watch(){
+  if(obs)obs.disconnect();
+  const links=[...document.querySelectorAll('nav a')];
+  obs=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){
+    const id=e.target.id;links.forEach(a=>{const on=a.getAttribute('href')==='#'+id;a.setAttribute('aria-current',on);if(on)a.scrollIntoView({block:'nearest',inline:'nearest'})});
+  }},{rootMargin:'0px 0px -70% 0px'});
+  document.querySelectorAll('section,#kort-gemeld').forEach(s=>obs.observe(s));
+}
 
 fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
   days=(j.days||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
   if(j.updated){const u=new Date(j.updated);$('upd').textContent='Bijgewerkt '+u.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit'})}
-  fill();render(0);
+  const h=location.hash.slice(1),i=days.findIndex(d=>d.date===h);
+  render(i>0?i:0);
 }).catch(()=>{
   $('date').textContent='Ochtendbericht';
-  $('main').innerHTML='<p class="state">Het nieuws kon niet worden geladen. Probeer de pagina over een paar minuten opnieuw.</p>';
+  $('main').innerHTML='<p class="state">Het nieuws kon niet worden geladen. Probeer het over een paar minuten opnieuw.</p>';
 });
 }
 </script>
