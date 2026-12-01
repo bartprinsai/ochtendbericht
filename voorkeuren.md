@@ -14,9 +14,18 @@ Ze gebruiken geen openbaar vervoer.
 - Geschiedenis en WOII: alleen als er echt iets is (vondst, onderzoek, herdenking), max 1 bericht.
 
 ## Niet opnemen (ook niet in "Vandaag gebeurt er")
+Uitzondering die voor ALLES in deze lijst geldt: het mag er wél in als het
+1. echt breaking news is: een historische of zeer grote gebeurtenis waar iedereen het over zal hebben
+   (bijvoorbeeld de koning overlijdt of treedt af, een oorlog stopt of er komt een wapenstilstand,
+   een zeer grote escalatie), of
+2. de lezers direct raakt: hun geld, hun werk als ondernemer, hun woning, hun directe omgeving.
+Gewone ontwikkelingen binnen deze onderwerpen blijven weg (bijvoorbeeld een staatsbezoek van de
+koning, een nieuwe aanval in een lopende oorlog, een diplomatiek overleg). Gaat breaking news over
+geweld of oorlog, dan kort en zakelijk, zonder details over slachtoffers of geweld.
+
 - Openbaar vervoer in welke vorm dan ook: treinen, NS, dienstregeling, streekvervoer, bus, ov-stakingen.
 - Asiel, opvang van asielzoekers, migratie.
-- Koningshuis en royalty-nieuws.
+- Koningshuis en royalty-nieuws (staatsbezoeken, optredens, verjaardagen).
 - Showbizz, BN'ers, roddels.
 - "Haags gedoe": ruzies, peilingen, wie-zei-wat, interne partijkwesties.
 - Debatten en begrotingsbehandelingen in de Tweede Kamer of de gemeenteraad. Alleen een definitief
@@ -25,11 +34,10 @@ Ze gebruiken geen openbaar vervoer.
   (bijvoorbeeld de eigen bijdrage voor jeugdzorg).
 - Gemeenteraadsvergaderingen over huisvesting van doelgroepen.
 - Kleine prijswijzigingen van nutsvoorzieningen (bijvoorbeeld drinkwater een paar euro duurder).
-- Rusland en Oekraïne: helemaal niet, tenzij het echt breaking news is (bijvoorbeeld een
-  wapenstilstand, vredesakkoord of een escalatie die Nederland direct raakt). Ook geen
-  grensmaatregelen van buurlanden van Rusland en geen diplomatieke overleggen over Oekraïne.
-- Midden-Oosten en olie-geopolitiek: Iran, Straat van Hormuz, olietankers en olieprijsbewegingen
-  door conflicten daar. Ook niet via de rubriek Wereld of Economie.
+- Rusland en Oekraïne, inclusief grensmaatregelen van buurlanden van Rusland en diplomatieke
+  overleggen over Oekraïne.
+- Midden-Oosten en olie-geopolitiek: oorlogen en conflicten daar, Iran, Straat van Hormuz,
+  olietankers en olieprijsbewegingen door die conflicten. Ook niet via Wereld of Economie.
 - Geweld, misdaad, ongelukken, rampen en aanslagen als gewoon bericht. Alleen als iets echt groot
   is: één kale, zakelijke zin onder "Kort gemeld", zonder details over slachtoffers of geweld.
   Lokale misdaad en ongevallen helemaal weglaten.
