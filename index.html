@@ -325,7 +325,7 @@ function intraChart(f){
   return '<svg class="mk-svg" style="height:64px" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true">'+base+'<path d="'+d+'L'+X(pts[pts.length-1][0]).toFixed(1)+' '+H+'L'+X(pts[0][0]).toFixed(1)+' '+H+'Z" fill="var(--band)"/><path d="'+d+'" fill="none" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'
    +'<div class="db-l" style="margin-top:2px"><span>09:00</span><span>13:00</span><span>17:30</span></div>';
 }
-const API_URL='';
+const API_URL='https://script.google.com/macros/s/AKfycbwK_52tqW5sFwICzvgUn3UBqZgP24OdJL6rJzRblfh2Hg-vkcG7zvTduLG-p0h52pjK_w/exec';
 function stats(f,rows,dag){
   // rows: [jjjjmmdd, vusa, vwrl, vusaHoog, vusaLaag, vwrlHoog, vwrlLaag] in cent
   const hc=f.ticker==='VUSA'?3:5,sc=f.ticker==='VUSA'?1:2;
