@@ -1,153 +1,82 @@
 {
-  "updated": "2026-12-01T14:06:35+01:00",
+  "updated": "2026-12-01T15:24:41+01:00",
   "days": [
     {
       "date": "2026-12-01",
-      "intro": "De geplande ov-stakingen gaan niet door, de inflatie zakt naar 3,4 procent maar stijgt in januari waarschijnlijk weer, en vanaf 18 december rijdt er ook op vrijdag een directe trein van Bovenkarspel naar Utrecht.",
+      "intro": "De inflatie zakt naar 3,4 procent, de olieprijs loopt op door onrust bij de Straat van Hormuz, en Anthropic en OpenAI vragen zelf om een rem op de krachtigste AI.",
+      "today": [
+        {
+          "time": "17:00",
+          "text": "De Broekerhavenweg in Bovenkarspel (tussen nr. 163 en 241) gaat na het asfalteren weer open; ook de afsluiting van de P.J. Jongstraat in Lutjebroek loopt tot 17:00.",
+          "source": {
+            "name": "Streekomroep West-Friesland",
+            "url": "https://www.streekomroepwestfriesland.nl/tijdelijke-wegafsluitingen-in-stede-broec-door-werkzaamheden/"
+          }
+        }
+      ],
       "items": [
         {
-          "topic": "Nederland & politiek",
-          "title": "Kabinet wil eigen bijdrage voor jeugdzorg",
-          "text": "Ouders van een kind met aanvullende jeugdzorg gaan als het aan het kabinet ligt meebetalen. Dat begint bij €24,60 per maand voor lage inkomens en loopt op tot enkele honderden euro's per maand voor de hoogste inkomens. Eenoudergezinnen betalen de helft. De maatregel moet vanaf 2028 jaarlijks €260 miljoen besparen.",
-          "why": "Het is nog een concept. Of het minderheidskabinet er een Kamermeerderheid voor krijgt, is onzeker.",
-          "sources": [
-            {
-              "name": "NOS",
-              "url": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg"
-            }
-          ]
-        },
-        {
-          "topic": "Nederland & politiek",
-          "title": "Staking in streekvervoer van de baan",
-          "text": "Vakbonden en vervoerders in het regionale openbaar vervoer hebben een nieuwe cao afgesproken. Daardoor gaan de geplande stakingen niet door, ook de tweedaagse actie van deze donderdag en vrijdag en vijf latere stakingsdagen in december. Het personeel krijgt er in totaal 9,5 procent loon bij, verdeeld over vier stappen, en de omstreden bezuinigingen zijn geschrapt.",
-          "why": "De leden moeten nog instemmen; FNV adviseert positief. Het gaat om ruim 13.000 medewerkers, vooral buschauffeurs.",
-          "sources": [
-            {
-              "name": "NL Times",
-              "url": "https://nltimes.nl/2026/12/01/dutch-public-transport-unions-reach-deal-cancelling-planned-strikes"
-            }
-          ]
-        },
-        {
           "topic": "Wereld",
-          "title": "Estland sluit grens met Rusland voor zes maanden",
-          "text": "Estland heeft zijn zuidelijke grensovergangen met Rusland gesloten. Het land noemt een reeks sabotagezaken als reden. De grens blijft volgens Estland zes maanden dicht.",
-          "why": "Het past in een bredere trend van strengere grensbewaking aan de oostflank van de EU.",
+          "title": "Olieprijs stijgt door mijnen bij Hormuz",
+          "text": "Een vat Brent-olie werd dinsdag ongeveer 1,4 procent duurder, tot zo'n 91,70 dollar. Aanleiding is de melding van de Iraanse Revolutionaire Garde dat drie tankers bij het verlaten van de Straat van Hormuz op zeemijnen zijn gelopen. Ook de aanvallen van de Houthi's op Saudische energie-installaties houden aan. Zorgen over een overschot aan olie op de wereldmarkt remmen de stijging voorlopig af.",
+          "why": "Energie was in november al ruim 11 procent duurder dan een jaar eerder; een hogere olieprijs werkt door in brandstof en verwarming.",
           "sources": [
             {
-              "name": "BNR",
-              "url": "https://www.bnr.nl/nieuws/internationaal"
-            },
-            {
-              "name": "Just Security",
-              "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
-            }
-          ]
-        },
-        {
-          "topic": "Wereld",
-          "title": "Meloni en Merz praten over Oekraïne en defensie",
-          "text": "De Italiaanse premier Meloni en de Duitse bondskanselier Merz kwamen in Rome bijeen. Ze spraken over steun aan Oekraïne en nauwere samenwerking op het gebied van defensie.",
-          "why": "",
-          "sources": [
-            {
-              "name": "Euronews",
-              "url": "https://www.euronews.com/video/2026/12/01/latest-news-bulletin-december-1st-2026-midday"
+              "name": "Reuters via BNN Bloomberg",
+              "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/01/oil-rises-1-as-mideast-disruptions-counter-supply-glut-concern/"
             }
           ]
         },
         {
           "topic": "Economie & geld",
           "title": "Inflatie zakt naar 3,4 procent, in januari weer omhoog",
-          "text": "Prijzen lagen in november 3,4 procent hoger dan een jaar eerder, tegen 3,7 procent in oktober (eerste schatting van het CBS). Brandstof werd iets goedkoper maar is nog ruim 11 procent duurder dan vorig jaar; voeding, drank en tabak werden juist iets goedkoper. Rabobank verwacht dat de inflatie in januari weer richting 4 procent gaat, omdat hogere olie- en gasprijzen en duurdere inkoop bij supermarkten doorwerken.",
+          "text": "Prijzen lagen in november 3,4 procent hoger dan een jaar eerder, tegen 3,7 procent in oktober (eerste schatting van het CBS). Energie was 11,4 procent duurder dan vorig jaar, voeding, drank en tabak werden juist iets goedkoper en diensten stegen 4 procent. In de hele eurozone kwam de inflatie uit op 3,7 procent. Rabobank verwacht dat de Nederlandse inflatie in januari weer richting 4 procent gaat door hogere olie- en gasprijzen.",
           "why": "Op 1 januari stijgt het minimumloon voor 21-plussers van €14,99 naar €15,29 per uur.",
           "sources": [
+            {
+              "name": "NL Times",
+              "url": "https://nltimes.nl/2026/12/01/dutch-inflation-eases-34-november"
+            },
             {
               "name": "DutchNews",
               "url": "https://www.dutchnews.nl/2026/12/inflation-eases-to-3-4-but-prices-likely-to-rise-in-january/"
             },
             {
-              "name": "NL Times",
-              "url": "https://nltimes.nl/2026/12/01/dutch-inflation-eases-34-november"
+              "name": "Eurostat",
+              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
             }
           ]
         },
         {
           "topic": "Economie & geld",
-          "title": "Drinkwater PWN iets duurder in 2027",
-          "text": "PWN rekent vanaf 1 januari €2,04 per kuub (1.000 liter) drinkwater en €100,30 vastrecht per jaar. Een gemiddeld huishouden van twee personen betaalt daardoor ongeveer €1,75 per maand meer dan dit jaar, inclusief de verwachte hogere belasting op leidingwater.",
-          "why": "PWN levert het drinkwater in heel Noord-Holland, dus ook in West-Friesland.",
+          "title": "Banken lenen weer vaker kleine bedragen aan mkb",
+          "text": "Banken verstrekten in 2025 51 procent van de nieuwe mkb-leningen onder de 25.000 euro, tegen 41 procent eind 2024. Dat blijkt uit onderzoek van De Nederlandsche Bank. In totaal ging er vorig jaar ruim 32 miljard euro aan nieuwe financiering naar het mkb, waarvan 83 procent van banken. Financiering door partijen buiten de banken groeide volgens DNB met 23,7 procent.",
+          "why": "Voor ondernemers die een kleine lening zoeken, is de bank weer vaker een reële optie.",
           "sources": [
             {
-              "name": "Stede Broecs Dagblad",
-              "url": "https://www.stedebroecsdagblad.nl/regio/nieuwe-drinkwatertarieven-pwn-in-2027"
+              "name": "Accountancy Vanmorgen",
+              "url": "https://accountancyvanmorgen.nl/2026/12/01/banken-winnen-terrein-bij-kleinere-mkb-financieringen"
+            },
+            {
+              "name": "ANP Persportaal",
+              "url": "https://persportaal.anp.nl/artikel/784985b3-031d-45eb-8af7-44f1518273f8/non-bancaire-financiering-groeit-met-237-kleine-mkb-kredieten-staan-onder-druk"
             }
           ]
         },
         {
           "topic": "Tech & AI",
-          "title": "AI-bedrijven trappen op de rem",
-          "text": "Anthropic, het bedrijf achter Claude, begint pas in januari met het trainen van zijn volgende grote model, minstens zes weken later dan gepland, om eerst beveiliging en controle te verbeteren. Kort daarna stelde OpenAI voor om grenzen te stellen aan hoe ver toekomstige 'superintelligente' AI de mens mag overtreffen, met veiligheidseisen per stap. Een manier om dat af te dwingen noemde OpenAI niet.",
-          "why": "Ook speelt: vanaf 2 december moeten bestaande AI-systemen in de EU hun gegenereerde inhoud machineleesbaar markeren (AI Act).",
-          "sources": [
-            {
-              "name": "AIwereld",
-              "url": "https://aiwereld.nl/nieuws/de-dag-in-ai-30-november-2026"
-            },
-            {
-              "name": "DEV Community",
-              "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
-            }
-          ]
-        },
-        {
-          "topic": "Regio West-Friesland",
-          "title": "Vanaf 18 december ook op vrijdag direct naar Utrecht",
-          "text": "Reizigers uit Enkhuizen, Bovenkarspel, Hoogkarspel en Hoorn krijgen op vrijdag weer een rechtstreekse trein naar Utrecht. Die rijdt nu alleen maandag tot en met donderdag overdag. Het hoort bij de nieuwe NS-dienstregeling, die op 13 december ingaat. NS voert daarbij ook lijnnummers in.",
+          "title": "Anthropic en OpenAI vragen om rem op AI",
+          "text": "Anthropic-topman Dario Amodei maakte bekend dat het bedrijf de training van zijn volgende grote model minstens zes weken uitstelt voor extra veiligheidswerk. Hij vroeg het Amerikaanse Congres om onder meer onafhankelijke toetsing en de bevoegdheid om te krachtige modellen stil te leggen. Kort daarna pleitten Sam Altman en Greg Brockman van OpenAI in een essay voor grenzen aan 'superintelligente' AI. Het aandeel Anthropic, sinds twee weken beursgenoteerd, steeg maandag ruim 10 procent.",
           "why": "",
           "sources": [
             {
-              "name": "OnsWestfriesland",
-              "url": "https://onswestfriesland.nl/2026/gemeente-hoorn/hoorn-en-enkhuizen-krijgen-weer-rechtstreekse-trein-naar-utrecht-op-vrijdag-ns-introduceert-ook-lijnnummers/"
-            }
-          ]
-        },
-        {
-          "topic": "Regio West-Friesland",
-          "title": "Ruim 1.100 opvangplekken voor asielzoekers in West-Friesland",
-          "text": "De West-Friese gemeenten bieden samen ruim 1.100 plekken aan. Medemblik (263) en Hoorn (232, waarvan 43 voor minderjarigen) nemen het grootste deel. Stede Broec biedt 125 plekken aan, Enkhuizen 102.",
-          "why": "De definitieve verdeling volgt eind december.",
-          "sources": [
-            {
-              "name": "OnsWestfriesland",
-              "url": "https://onswestfriesland.nl/2026/gemeente-hoorn/westfriesland-biedt-ruim-1-100-opvangplekken-voor-asielzoekers-aan-hoorn-vangt-ook-minderjarige-vluchtelingen-op/"
+              "name": "Insurance Journal (Bloomberg)",
+              "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
             }
           ]
         }
       ],
-      "brief": [
-        "Bij de Straat van Hormuz zijn volgens Iran drie olietankers op zeemijnen gelopen; dat kan de olieprijs raken.",
-        "Een onderzoek van de VN concludeert dat Israël in de oorlog in Libanon oorlogsmisdaden heeft gepleegd."
-      ],
-      "today": [
-        {
-          "time": "16:45",
-          "text": "De Tweede Kamer debatteert tot in de avond over de begroting van Volkshuisvesting en Ruimtelijke Ordening, waaronder woningbouw en de warmtepomp-norm.",
-          "source": {
-            "name": "Tweede Kamer",
-            "url": "https://www.tweedekamer.nl/debat_en_vergadering?date=01-12-2026"
-          }
-        },
-        {
-          "time": "Avond",
-          "text": "In Hoorn bespreekt de gemeenteraad de huisvesting van bijzondere doelgroepen; vervolg op 8 december.",
-          "source": {
-            "name": "OnsWestfriesland",
-            "url": "https://onswestfriesland.nl/2026/gemeente-hoorn/aanwijzingsbesluit-tijdelijk-cameratoezicht-bij-het-stadhuis-van-hoorn/"
-          }
-        }
-      ]
+      "brief": []
     }
   ]
 }
