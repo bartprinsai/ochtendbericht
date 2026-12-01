@@ -85,6 +85,9 @@ article p{margin:0 0 10px}
 .wx-day[aria-pressed=true]{border-color:var(--ink)}
 .wx-day svg{width:30px;height:30px}
 .mk{display:grid;gap:16px}
+.mk-st{grid-column:1/-1;order:9;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.mk-st div{background:var(--band);border-radius:10px;padding:8px 10px;font:400 12.5px/1.35 "Public Sans",system-ui,sans-serif;color:var(--soft)}
+.mk-st b{display:block;color:var(--ink);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .mk-row+.mk-row{border-top:1px solid var(--line);padding-top:16px}
 .mk-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:end}
 .mk-n{font:700 15px/1.2 "Public Sans",system-ui,sans-serif}
@@ -276,6 +279,7 @@ function drawMk(){
       return '<div class="mk-row"><div class="mk-n">'+esc(f.ticker)+'<small>'+esc(f.naam)+'</small></div>'
        +'<div><div class="mk-p">€ '+eur(f.koers)+'</div><div class="mk-c">'+(pc==null?'':arrow(pc)+eur(Math.abs(pc))+'% vandaag')+'</div></div>'
        +(range==='1d'?'<div style="grid-column:1/-1">'+intraChart(f)+dayBar(f)+'</div>':(r.length>=2?spark(r):'<p class="note" style="grid-column:1/-1">De historie wordt vanaf vandaag elke beursdag aangevuld.</p>'))
+       +'<div class="mk-st">'+(f.l30!=null?'<div><span>30 dagen</span><b>€ '+eur(f.l30)+' – € '+eur(f.h30)+'</b></div>':'')+(f.l52!=null?'<div><span>52 weken</span><b>€ '+eur(f.l52)+' – € '+eur(f.h52)+'</b></div>':'')+'</div>'
        +'<div class="mk-meta"><span>'+(range==='1d'?(f.vorige_slot?'Vorige slot € '+eur(f.vorige_slot):''):(per==null?'':lbl+' '+arrow(per)+eur(Math.abs(per))+'%'))+'</span><span>'+(f.tijd?t.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'}):'')+'</span></div></div>';
     }).join('')+'</div>';
   el.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{range=b.dataset.r;try{localStorage.setItem('ob-range',range)}catch(e){};drawMk()});
@@ -293,7 +297,7 @@ function parseSheet(txt){
     let reeks=hist(cd,cp);const dag=tijd?tijd.slice(0,10):null;
     if(dag){reeks=reeks.filter(x=>x[0]<dag);reeks.push([dag,+r[1]/100]);}
     const c=i=>+r[i]>0?+r[i]/100:null;
-    return {ticker:r[0],naam,koers:+r[1]/100,vorige_slot:c(2),tijd,reeks,open:c(10),hoog:c(11),laag:c(12)};
+    return {ticker:r[0],naam,koers:+r[1]/100,vorige_slot:c(2),tijd,reeks,open:c(10),hoog:c(11),laag:c(12),h52:c(13),l52:c(14)};
   });
   return {fondsen};
 }
@@ -325,7 +329,7 @@ let mkTries=0;
 function loadMk(){
   if(!SHEET_CSV)return;
   const get=u=>fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now()).then(r=>r.ok?r.text():Promise.reject());
-  Promise.all([get(SHEET_CSV),get(SHEET_CSV.replace('output=csv','gid=778&single=true&output=csv')).catch(()=>'')]).then(([t,sl])=>{
+  Promise.all([get(SHEET_CSV),get(SHEET_CSV.replace('output=csv','gid=778&single=true&output=csv')).catch(()=>''),get(SHEET_CSV.replace('output=csv','gid=779&single=true&output=csv')).catch(()=>'')]).then(([t,sl,sw])=>{
     let p=parseSheet(t);
     if(p.fondsen.length<2){
       try{const c=JSON.parse(localStorage.getItem('ob-mk')||'null');if(c&&c.fondsen&&c.fondsen.length)p=c;}catch(e){}
@@ -345,6 +349,14 @@ function loadMk(){
       if(dag){r=r.filter(x=>x[0]<dag);r.push([dag,f.koers]);}
       f.reeks=r;
       if(f.vorige_slot==null&&r.length>=2)f.vorige_slot=r[r.length-2][1];
+      // 30 dagen hoog/laag: eigen registratie, aangevuld met de startwaarden zolang die nog binnen 30 dagen vallen
+      const grens=new Date(Date.now()-30*864e5).toISOString().slice(0,10).replace(/-/g,'');
+      const hc=f.ticker==='VUSA'?3:5;
+      const own=rows.filter(x=>String(x[0])>=grens);
+      const hs=own.map(x=>x[hc]).filter(x=>x>0).concat(f.hoog?[f.hoog*100]:[]),ls=own.map(x=>x[hc+1]).filter(x=>x>0).concat(f.laag?[f.laag*100]:[]);
+      const st=sw.trim().split(/\r?\n/).map(l=>l.split(',')).find(x=>x[0]===f.ticker);
+      if(st&&String(+st[3])>=grens){if(+st[1]>0)hs.push(+st[1]);if(+st[2]>0)ls.push(+st[2]);}
+      f.h30=hs.length?Math.max(...hs)/100:null;f.l30=ls.length?Math.min(...ls)/100:null;
     }
     if(cur===0)drawMk();
   }).catch(()=>{});
