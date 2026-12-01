@@ -30,6 +30,34 @@
           ]
         },
         {
+          "topic": "Wereld",
+          "title": "Estland sluit grens met Rusland voor zes maanden",
+          "text": "Estland heeft zijn zuidelijke grensovergangen met Rusland gesloten. Het land noemt een reeks sabotagezaken als reden. De grens blijft volgens Estland zes maanden dicht.",
+          "why": "Het past in een bredere trend van strengere grensbewaking aan de oostflank van de EU.",
+          "sources": [
+            {
+              "name": "BNR",
+              "url": "https://www.bnr.nl/nieuws/internationaal"
+            },
+            {
+              "name": "Just Security",
+              "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
+            }
+          ]
+        },
+        {
+          "topic": "Wereld",
+          "title": "Meloni en Merz praten over Oekraïne en defensie",
+          "text": "De Italiaanse premier Meloni en de Duitse bondskanselier Merz kwamen in Rome bijeen. Ze spraken over steun aan Oekraïne en nauwere samenwerking op het gebied van defensie.",
+          "why": "",
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/video/2026/12/01/latest-news-bulletin-december-1st-2026-midday"
+            }
+          ]
+        },
+        {
           "topic": "Economie & geld",
           "title": "Inflatie zakt naar 3,4 procent, in januari weer omhoog",
           "text": "Prijzen lagen in november 3,4 procent hoger dan een jaar eerder, tegen 3,7 procent in oktober (eerste schatting van het CBS). Brandstof werd iets goedkoper maar is nog ruim 11 procent duurder dan vorig jaar; voeding, drank en tabak werden juist iets goedkoper. Rabobank verwacht dat de inflatie in januari weer richting 4 procent gaat, omdat hogere olie- en gasprijzen en duurdere inkoop bij supermarkten doorwerken.",
@@ -98,7 +126,28 @@
           ]
         }
       ],
-      "brief": []
+      "brief": [
+        "Bij de Straat van Hormuz zijn volgens Iran drie olietankers op zeemijnen gelopen; dat kan de olieprijs raken.",
+        "Een onderzoek van de VN concludeert dat Israël in de oorlog in Libanon oorlogsmisdaden heeft gepleegd."
+      ],
+      "today": [
+        {
+          "time": "16:45",
+          "text": "De Tweede Kamer debatteert tot in de avond over de begroting van Volkshuisvesting en Ruimtelijke Ordening, waaronder woningbouw en de warmtepomp-norm.",
+          "source": {
+            "name": "Tweede Kamer",
+            "url": "https://www.tweedekamer.nl/debat_en_vergadering?date=01-12-2026"
+          }
+        },
+        {
+          "time": "Avond",
+          "text": "In Hoorn bespreekt de gemeenteraad de huisvesting van bijzondere doelgroepen; vervolg op 8 december.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/gemeente-hoorn/aanwijzingsbesluit-tijdelijk-cameratoezicht-bij-het-stadhuis-van-hoorn/"
+          }
+        }
+      ]
     }
   ]
 }

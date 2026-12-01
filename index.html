@@ -47,6 +47,11 @@ article p{margin:0 0 10px}
 .brief ul{margin:12px 0 0;padding-left:20px}
 .brief li{margin:0 0 8px}
 
+.today{margin:22px 0 0;padding:16px 18px 6px;border:1px solid var(--line);border-radius:12px}
+.today ol{list-style:none;margin:12px 0 0;padding:0}
+.today li{display:grid;grid-template-columns:3.6em 1fr;gap:10px;padding:0 0 12px;font-size:16.5px;line-height:1.45}
+.today time{font:700 14px/1.6 "Public Sans",system-ui,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.today a{color:var(--acc)}
 .days{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:32px 0 8px}
 .days button,.top{font:600 15px/1.2 "Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--band);border:1px solid var(--line);border-radius:12px;min-height:52px;padding:8px 14px;cursor:pointer}
 .days button:disabled{opacity:.35;cursor:default}
@@ -84,8 +89,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const order=['Nederland & politiek','Economie & geld','Tech & AI','Regio West-Friesland'];
-const short={'Nederland & politiek':'Nederland','Economie & geld':'Economie','Tech & AI':'Tech & AI','Regio West-Friesland':'Regio'};
+const order=['Nederland & politiek','Wereld','Economie & geld','Tech & AI','Regio West-Friesland'];
+const short={'Nederland & politiek':'Nederland','Wereld':'Wereld','Economie & geld':'Economie','Tech & AI':'Tech & AI','Regio West-Friesland':'Regio'};
 const slug=t=>t.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const dt=d=>new Date(d+'T12:00:00');
 const fmt=d=>dt(d).toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});
@@ -109,11 +114,12 @@ function render(idx){
   $('intro').textContent=day.intro||'';
   const groups=[...order,...new Set((day.items||[]).map(i=>i.topic).filter(t=>!order.includes(t)))]
     .map(t=>({t,items:(day.items||[]).filter(i=>i.topic===t)})).filter(g=>g.items.length);
-  const brief=day.brief||[];
+  const brief=day.brief||[],today=(day.today||[]).filter(t=>t&&t.text);
   $('nav').innerHTML=groups.map(g=>'<a href="#'+slug(g.t)+'">'+esc(short[g.t]||g.t)+' <span>'+g.items.length+'</span></a>').join('')
     +(brief.length?'<a href="#kort-gemeld">Kort gemeld <span>'+brief.length+'</span></a>':'');
   const prev=days[idx+1],next=days[idx-1];
-  $('main').innerHTML=groups.map(g=>'<section id="'+slug(g.t)+'"><h2>'+esc(g.t)+'</h2>'+g.items.map(i=>
+  $('main').innerHTML=(today.length?'<div class="today" id="vandaag"><h2>Vandaag gebeurt er</h2><ol>'+today.map(t=>'<li><time>'+esc(t.time||'Hele dag')+'</time><span>'+esc(t.text)+(t.source&&/^https:\/\//.test(t.source.url)?' <a href="'+esc(t.source.url)+'" target="_blank" rel="noopener" class="ui" style="font-size:13px">'+esc(t.source.name)+' ↗</a>':'')+'</span></li>').join('')+'</ol></div>':'')
+    +groups.map(g=>'<section id="'+slug(g.t)+'"><h2>'+esc(g.t)+'</h2>'+g.items.map(i=>
       '<article><h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'
       +(i.why?'<p class="why">'+esc(i.why)+'</p>':'')
       +'<div class="src ui">'+(i.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article>'
