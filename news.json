@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-01",
-      "intro": "De inflatie zakt naar 3,4 procent, de olieprijs loopt op door onrust bij de Straat van Hormuz, en Anthropic en OpenAI vragen zelf om een rem op de krachtigste AI.",
+      "intro": "De inflatie zakt naar 3,4 procent, banken lenen weer vaker kleine bedragen aan het mkb, en Anthropic en OpenAI vragen zelf om een rem op de krachtigste AI.",
       "today": [
         {
           "time": "17:00",
@@ -15,18 +15,6 @@
         }
       ],
       "items": [
-        {
-          "topic": "Wereld",
-          "title": "Olieprijs stijgt door mijnen bij Hormuz",
-          "text": "Een vat Brent-olie werd dinsdag ongeveer 1,4 procent duurder, tot zo'n 91,70 dollar. Aanleiding is de melding van de Iraanse Revolutionaire Garde dat drie tankers bij het verlaten van de Straat van Hormuz op zeemijnen zijn gelopen. Ook de aanvallen van de Houthi's op Saudische energie-installaties houden aan. Zorgen over een overschot aan olie op de wereldmarkt remmen de stijging voorlopig af.",
-          "why": "Energie was in november al ruim 11 procent duurder dan een jaar eerder; een hogere olieprijs werkt door in brandstof en verwarming.",
-          "sources": [
-            {
-              "name": "Reuters via BNN Bloomberg",
-              "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/01/oil-rises-1-as-mideast-disruptions-counter-supply-glut-concern/"
-            }
-          ]
-        },
         {
           "topic": "Economie & geld",
           "title": "Inflatie zakt naar 3,4 procent, in januari weer omhoog",

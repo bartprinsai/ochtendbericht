@@ -28,13 +28,15 @@ Ze gebruiken geen openbaar vervoer.
 - Rusland en Oekraïne: helemaal niet, tenzij het echt breaking news is (bijvoorbeeld een
   wapenstilstand, vredesakkoord of een escalatie die Nederland direct raakt). Ook geen
   grensmaatregelen van buurlanden van Rusland en geen diplomatieke overleggen over Oekraïne.
+- Midden-Oosten en olie-geopolitiek: Iran, Straat van Hormuz, olietankers en olieprijsbewegingen
+  door conflicten daar. Ook niet via de rubriek Wereld of Economie.
 - Geweld, misdaad, ongelukken, rampen en aanslagen als gewoon bericht. Alleen als iets echt groot
   is: één kale, zakelijke zin onder "Kort gemeld", zonder details over slachtoffers of geweld.
   Lokale misdaad en ongevallen helemaal weglaten.
 
 ## Wereld
-Alleen internationaal nieuws dat echt groot is of de portemonnee raakt (olieprijs, handel,
-rente, grote politieke verschuivingen in Europa of de VS). Geen diplomatieke overleggen.
+Alleen internationaal nieuws dat echt groot is of de portemonnee raakt (handel, rente,
+grote politieke verschuivingen in Europa of de VS). Geen diplomatieke overleggen.
 Liever niets dan een bericht dat er niet toe doet.
 
 ## Vandaag gebeurt er
