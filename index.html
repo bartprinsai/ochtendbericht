@@ -275,7 +275,7 @@ function drawMk(){
       const t=new Date(f.tijd);
       return '<div class="mk-row"><div class="mk-n">'+esc(f.ticker)+'<small>'+esc(f.naam)+'</small></div>'
        +'<div><div class="mk-p">€ '+eur(f.koers)+'</div><div class="mk-c">'+(pc==null?'':arrow(pc)+eur(Math.abs(pc))+'% vandaag')+'</div></div>'
-       +(range==='1d'?'<div style="grid-column:1/-1">'+intraChart(f)+dayBar(f)+'</div>':spark(r))
+       +(range==='1d'?'<div style="grid-column:1/-1">'+intraChart(f)+dayBar(f)+'</div>':(r.length>=2?spark(r):'<p class="note" style="grid-column:1/-1">De historie wordt vanaf vandaag elke beursdag aangevuld.</p>'))
        +'<div class="mk-meta"><span>'+(range==='1d'?(f.vorige_slot?'Vorige slot € '+eur(f.vorige_slot):''):(per==null?'':lbl+' '+arrow(per)+eur(Math.abs(per))+'%'))+'</span><span>'+(f.tijd?t.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'}):'')+'</span></div></div>';
     }).join('')+'</div>';
   el.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{range=b.dataset.r;try{localStorage.setItem('ob-range',range)}catch(e){};drawMk()});
@@ -323,14 +323,19 @@ function intraChart(f){
 }
 function loadMk(){
   if(!SHEET_CSV)return;
-  fetch(SHEET_CSV+(SHEET_CSV.includes('?')?'&':'?')+'t='+Date.now()).then(r=>r.ok?r.text():Promise.reject())
-   .then(t=>{mk=parseSheet(t);
-     for(const f of mk.fondsen){
-       const key='ob-reeks-'+f.ticker;
-       if(f.reeks.length>=3){try{localStorage.setItem(key,JSON.stringify(f.reeks.slice(0,-1)))}catch(e){}}
-       else{try{const old=JSON.parse(localStorage.getItem(key)||'[]');const dag=f.tijd?f.tijd.slice(0,10):null;if(old.length){f.reeks=old.filter(x=>!dag||x[0]<dag);if(dag)f.reeks.push([dag,f.koers]);}}catch(e){}}
-     }
-     if(cur===0)drawMk()}).catch(()=>{});
+  const get=u=>fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now()).then(r=>r.ok?r.text():Promise.reject());
+  Promise.all([get(SHEET_CSV),get(SHEET_CSV.replace('output=csv','gid=778&single=true&output=csv')).catch(()=>'')]).then(([t,sl])=>{
+    mk=parseSheet(t);
+    const rows=sl.trim().split(/\r?\n/).slice(1).map(l=>l.split(',').map(Number)).filter(r=>r[0]>19000000);
+    const iso=n=>String(n).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3');
+    for(const f of mk.fondsen){
+      const col=f.ticker==='VUSA'?1:2,dag=f.tijd?f.tijd.slice(0,10):null;
+      let r=rows.filter(x=>x[col]>0).map(x=>[iso(x[0]),x[col]/100]).sort((a,b)=>a[0].localeCompare(b[0]));
+      if(dag){r=r.filter(x=>x[0]<dag);r.push([dag,f.koers]);}
+      f.reeks=r;
+    }
+    if(cur===0)drawMk();
+  }).catch(()=>{});
 }
 loadWx();loadMk();loadIntra();
 
