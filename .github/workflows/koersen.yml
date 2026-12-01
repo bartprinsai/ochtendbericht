@@ -30,7 +30,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Koersen ophalen
-        run: python scripts/probe.py; python scripts/koersen.py
+        run: python scripts/koersen.py
+        env:
+          EODHD_API_KEY: ${{ secrets.EODHD_API_KEY }}
       - name: Opslaan
         run: |
           git config user.name "koersen-bot"

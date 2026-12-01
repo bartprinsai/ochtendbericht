@@ -1,68 +1,80 @@
-"""Haalt koersen van VUSA en VWRL (Euronext Amsterdam) op en schrijft koersen.json."""
-import json, time, urllib.request, datetime
+"""Haalt koersen van VUSA en VWRL (Euronext Amsterdam) op en schrijft koersen.json.
+
+Bron: EODHD (gratis plan: 20 calls per dag, koersen 15 min vertraagd, 1 jaar slotkoersen).
+De API-sleutel staat als GitHub-secret EODHD_API_KEY en komt nooit in de repository.
+Per run: 2 calls voor de actuele koers; 1x per dag 2 calls voor de slotkoersen van het afgelopen jaar.
+"""
+import json, os, sys, urllib.request, urllib.parse, datetime
 
 FONDSEN = [
-    {"ticker": "VUSA", "symbol": "VUSA.AS", "naam": "Vanguard S&P 500"},
-    {"ticker": "VWRL", "symbol": "VWRL.AS", "naam": "Vanguard FTSE All-World"},
+    {"ticker": "VUSA", "code": "VUSA.AS", "naam": "Vanguard S&P 500"},
+    {"ticker": "VWRL", "code": "VWRL.AS", "naam": "Vanguard FTSE All-World"},
 ]
-UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
+KEY = os.environ.get("EODHD_API_KEY", "").strip()
+UA = {"User-Agent": "ochtendbericht-koersen/1.0"}
 
 
-def haal(symbol):
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=1y&interval=1d&includePrePost=false"
-    for poging in range(3):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
-                return json.load(r)["chart"]["result"][0]
-        except Exception as e:  # netwerk of tijdelijke blokkade
-            fout = e
-            time.sleep(5 * (poging + 1))
-    raise fout
+def get(path, **params):
+    params.update(api_token=KEY, fmt="json")
+    url = f"https://eodhd.com/api/{path}?{urllib.parse.urlencode(params)}"
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+        return json.load(r)
+
+
+def num(x):
+    try:
+        return round(float(x), 2)
+    except (TypeError, ValueError):
+        return None
 
 
 def main():
+    if not KEY:
+        print("Geen EODHD_API_KEY ingesteld; koersen worden niet bijgewerkt.")
+        return
     try:
         oud = json.load(open("koersen.json"))
     except Exception:
-        oud = {"fondsen": []}
+        oud = {}
     oud_per = {f["ticker"]: f for f in oud.get("fondsen", [])}
+    vandaag = datetime.date.today().isoformat()
+    eod_nodig = oud.get("eod_datum") != vandaag
     uit = []
     for f in FONDSEN:
+        o = oud_per.get(f["ticker"], {})
+        rec = {"ticker": f["ticker"], "naam": f["naam"], "munt": "EUR",
+               "koers": o.get("koers"), "vorige_slot": o.get("vorige_slot"), "tijd": o.get("tijd"),
+               "reeks": o.get("reeks", [])}
         try:
-            res = haal(f["symbol"])
-            meta = res["meta"]
-            ts = res.get("timestamp") or []
-            closes = (res.get("indicators", {}).get("quote") or [{}])[0].get("close") or []
-            reeks = [
-                [datetime.datetime.fromtimestamp(t, datetime.timezone.utc).date().isoformat(), round(c, 2)]
-                for t, c in zip(ts, closes) if c is not None
-            ]
-            prijs = meta.get("regularMarketPrice")
-            vorig = None
-            # vorige slotkoers = laatste slot vóór de dag van de huidige koers
-            dag = datetime.datetime.fromtimestamp(meta.get("regularMarketTime", 0), datetime.timezone.utc).date().isoformat()
-            eerder = [c for d, c in reeks if d < dag]
-            if eerder:
-                vorig = eerder[-1]
-            if vorig is None:
-                vorig = meta.get("chartPreviousClose")
-            uit.append({
-                "ticker": f["ticker"], "naam": f["naam"], "munt": meta.get("currency", "EUR"),
-                "koers": round(prijs, 2) if prijs is not None else None,
-                "vorige_slot": round(vorig, 2) if vorig is not None else None,
-                "tijd": datetime.datetime.fromtimestamp(meta.get("regularMarketTime", 0), datetime.timezone.utc).isoformat(),
-                "jaar_hoog": round(meta.get("fiftyTwoWeekHigh"), 2) if meta.get("fiftyTwoWeekHigh") else None,
-                "jaar_laag": round(meta.get("fiftyTwoWeekLow"), 2) if meta.get("fiftyTwoWeekLow") else None,
-                "reeks": reeks,
-            })
+            rt = get(f"real-time/{f['code']}")
+            k, v = num(rt.get("close")), num(rt.get("previousClose"))
+            if k is not None:
+                rec["koers"], rec["vorige_slot"] = k, v
+                ts = rt.get("timestamp")
+                if isinstance(ts, (int, float)):
+                    rec["tijd"] = datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).isoformat()
         except Exception as e:
-            print("Kon", f["symbol"], "niet ophalen:", e)
-            if f["ticker"] in oud_per:
-                uit.append(oud_per[f["ticker"]])
-    json.dump({"bijgewerkt": datetime.datetime.now(datetime.timezone.utc).isoformat(), "fondsen": uit},
-              open("koersen.json", "w"), ensure_ascii=False, separators=(",", ":"))
+            print("Actuele koers", f["code"], "mislukt:", e)
+        if eod_nodig or not rec["reeks"]:
+            try:
+                van = (datetime.date.today() - datetime.timedelta(days=370)).isoformat()
+                rows = get(f"eod/{f['code']}", **{"from": van, "period": "d"})
+                reeks = [[r["date"], num(r.get("close"))] for r in rows if num(r.get("close")) is not None]
+                if reeks:
+                    rec["reeks"] = reeks
+            except Exception as e:
+                print("Slotkoersen", f["code"], "mislukt:", e)
+        # laatste punt van de lijn gelijk aan de actuele koers
+        if rec["koers"] is not None and rec["tijd"]:
+            dag = rec["tijd"][:10]
+            r = [x for x in rec["reeks"] if x[0] < dag]
+            rec["reeks"] = r + [[dag, rec["koers"]]]
+        uit.append(rec)
+    nieuw = {"bijgewerkt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+             "eod_datum": vandaag if eod_nodig else oud.get("eod_datum"), "fondsen": uit}
+    json.dump(nieuw, open("koersen.json", "w"), ensure_ascii=False, separators=(",", ":"))
     print(json.dumps([{k: v for k, v in f.items() if k != "reeks"} for f in uit], ensure_ascii=False))
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
