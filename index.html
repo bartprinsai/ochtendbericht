@@ -238,7 +238,7 @@ function drawMk(){
   el.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{range=b.dataset.r;drawMk()});
   el.hidden=false;
 }
-const SHEET_CSV='';
+const SHEET_CSV='https://docs.google.com/spreadsheets/d/e/2PACX-1vQ_5Y8OqkCgU9qcTKR_rTt8xjXotdJ4eZq-3o0hA5upcwQxaql5gXSnDBaGm7YzTZGiwpzfQZdUvxQs/pub?output=csv';
 function parseSheet(txt){
   const rows=txt.trim().split(/\r?\n/).map(l=>l.split(','));
   const toDate=d=>new Date(Date.UTC(1899,11,30)+d*864e5).toISOString().slice(0,10);
