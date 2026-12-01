@@ -52,6 +52,32 @@ article p{margin:0 0 10px}
 .today li{display:grid;grid-template-columns:3.6em 1fr;gap:10px;padding:0 0 12px;font-size:16.5px;line-height:1.45}
 .today time{font:700 14px/1.6 "Public Sans",system-ui,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
 .today a{color:var(--acc)}
+.card{margin:16px 0 0;padding:16px 18px;border:1px solid var(--line);border-radius:12px}
+.card h2{margin-bottom:12px}
+.wx-now{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}
+.wx-now svg{width:52px;height:52px;grid-row:span 2}
+.wx-t{font:800 40px/1 "Newsreader",Georgia,serif;font-variant-numeric:tabular-nums}
+.wx-d{font:600 15px/1.3 "Public Sans",system-ui,sans-serif}
+.wx-facts{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin:14px 0 0;font:400 14px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft)}
+.wx-facts b{color:var(--ink);font-weight:600}
+.wx-hours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:14px;font:400 13px/1.3 "Public Sans",system-ui,sans-serif;text-align:center}
+.wx-hours div{background:var(--band);border-radius:10px;padding:8px 4px}
+.wx-hours b{display:block;font-size:16px;color:var(--ink);margin:2px 0}
+.wx-hours span{color:var(--soft)}
+.mk{display:grid;gap:14px}
+.mk-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:end}
+.mk-n{font:700 15px/1.2 "Public Sans",system-ui,sans-serif}
+.mk-n small{display:block;font-weight:400;color:var(--soft);font-size:13px}
+.mk-p{text-align:right;font:700 20px/1.1 "Public Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mk-c{text-align:right;font:600 13px/1.4 "Public Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mk-svg{grid-column:1/-1;height:54px;width:100%;margin-top:6px}
+.mk-meta{grid-column:1/-1;display:flex;justify-content:space-between;font:400 12.5px/1.3 "Public Sans",system-ui,sans-serif;color:var(--soft)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-left:auto}
+.seg button{font:600 13px/1 "Public Sans",system-ui,sans-serif;background:none;border:0;color:var(--soft);padding:0 14px;min-height:36px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.card-h{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.card-h h2{margin:0;flex:1}
+.note{font:400 12px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin:12px 0 0}
 .days{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:32px 0 8px}
 .days button,.top{font:600 15px/1.2 "Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--band);border:1px solid var(--line);border-radius:12px;min-height:52px;padding:8px 14px;cursor:pointer}
 .days button:disabled{opacity:.35;cursor:default}
@@ -119,6 +145,7 @@ function render(idx){
     +(brief.length?'<a href="#kort-gemeld">Kort gemeld <span>'+brief.length+'</span></a>':'');
   const prev=days[idx+1],next=days[idx-1];
   $('main').innerHTML=(today.length?'<div class="today" id="vandaag"><h2>Vandaag gebeurt er</h2><ol>'+today.map(t=>'<li><time>'+esc(t.time||'Hele dag')+'</time><span>'+esc(t.text)+(t.source&&/^https:\/\//.test(t.source.url)?' <a href="'+esc(t.source.url)+'" target="_blank" rel="noopener" class="ui" style="font-size:13px">'+esc(t.source.name)+' ↗</a>':'')+'</span></li>').join('')+'</ol></div>':'')
+    +(idx===0?'<div class="card" id="weer" hidden></div><div class="card" id="koersen" hidden></div>':'')
     +groups.map(g=>'<section id="'+slug(g.t)+'"><h2>'+esc(g.t)+'</h2>'+g.items.map(i=>
       '<article><h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'
       +(i.why?'<p class="why">'+esc(i.why)+'</p>':'')
@@ -133,6 +160,7 @@ function render(idx){
   $('next').onclick=()=>go(cur-1);
   $('top').onclick=()=>window.scrollTo({top:0});
   watch();
+  if(idx===0){drawWx();drawMk();}
 }
 
 function go(i){if(i<0||i>=days.length)return;render(i);window.scrollTo({top:0});try{history.replaceState(null,'',i?'#'+days[i].date:location.pathname)}catch(e){}}
@@ -145,6 +173,77 @@ function watch(){
   }},{rootMargin:'0px 0px -70% 0px'});
   document.querySelectorAll('section,#kort-gemeld').forEach(s=>obs.observe(s));
 }
+
+// ---------- Weer (Open-Meteo, live) ----------
+let wx=null;
+const WX={0:['Zonnig','sun'],1:['Overwegend zonnig','sun'],2:['Half bewolkt','part'],3:['Bewolkt','cloud'],45:['Mist','fog'],48:['Mist met rijp','fog'],51:['Lichte motregen','rain'],53:['Motregen','rain'],55:['Dichte motregen','rain'],56:['IJzel','rain'],57:['IJzel','rain'],61:['Lichte regen','rain'],63:['Regen','rain'],65:['Zware regen','rain'],66:['IJzel','rain'],67:['IJzel','rain'],71:['Lichte sneeuw','snow'],73:['Sneeuw','snow'],75:['Zware sneeuw','snow'],77:['Korrelsneeuw','snow'],80:['Regenbuien','rain'],81:['Regenbuien','rain'],82:['Zware buien','rain'],85:['Sneeuwbuien','snow'],86:['Sneeuwbuien','snow'],95:['Onweer','storm'],96:['Onweer met hagel','storm'],99:['Onweer met hagel','storm']};
+function icon(k){
+  const c='<path d="M17 38h26a9 9 0 0 0 0-18 13 13 0 0 0-25 3 8 8 0 0 0-1 15z" fill="var(--band)" stroke="var(--ink)" stroke-width="2.5"/>';
+  const sun='<circle cx="22" cy="20" r="8" fill="none" stroke="var(--ink)" stroke-width="2.5"/>'+[0,45,90,135,180,225,270,315].map(a=>{const r=a*Math.PI/180;return '<line x1="'+(22+12*Math.cos(r))+'" y1="'+(20+12*Math.sin(r))+'" x2="'+(22+16*Math.cos(r))+'" y2="'+(20+16*Math.sin(r))+'" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>'}).join('');
+  const drops='<g stroke="var(--acc)" stroke-width="2.5" stroke-linecap="round"><line x1="22" y1="44" x2="19" y2="51"/><line x1="31" y1="44" x2="28" y2="51"/><line x1="40" y1="44" x2="37" y2="51"/></g>';
+  const flakes='<g fill="var(--acc)"><circle cx="21" cy="47" r="2.4"/><circle cx="31" cy="50" r="2.4"/><circle cx="41" cy="47" r="2.4"/></g>';
+  const bolt='<path d="M31 40l-5 9h6l-4 8" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linejoin="round"/>';
+  const fog='<g stroke="var(--soft)" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="44" x2="48" y2="44"/><line x1="16" y1="50" x2="44" y2="50"/></g>';
+  const m={sun:sun,part:sun+c,cloud:c,rain:c+drops,snow:c+flakes,storm:c+bolt,fog:c+fog}[k]||c;
+  return '<svg viewBox="0 0 60 60" aria-hidden="true">'+m+'</svg>';
+}
+const bft=k=>[1,6,12,20,29,39,50,62,75,89,103,118].findIndex(x=>k<x)<0?12:[1,6,12,20,29,39,50,62,75,89,103,118].findIndex(x=>k<x);
+const dir=d=>['N','NO','O','ZO','Z','ZW','W','NW'][Math.round(d/45)%8];
+const hm=t=>String(t).slice(11,16);
+function drawWx(){
+  const el=$('weer');if(!el||!wx)return;
+  const c=wx.current,d=wx.daily,h=wx.hourly,[desc,ik]=WX[c.weather_code]||['',''];
+  const slots=[8,12,16,20].map(H=>{const i=h.time.findIndex(t=>+t.slice(11,13)===H);return i<0?null:{H,t:Math.round(h.temperature_2m[i]),p:h.precipitation_probability[i],k:(WX[h.weather_code[i]]||[''])[0]}}).filter(Boolean);
+  el.innerHTML='<h2>Weer in Bovenkarspel</h2>'
+   +'<div class="wx-now">'+icon(ik)+'<div class="wx-t">'+Math.round(c.temperature_2m)+'°</div><div class="wx-d">'+esc(desc)+' · voelt als '+Math.round(c.apparent_temperature)+'°</div></div>'
+   +'<div class="wx-facts"><div>Max / min <b>'+Math.round(d.temperature_2m_max[0])+'° / '+Math.round(d.temperature_2m_min[0])+'°</b></div>'
+   +'<div>Kans op regen <b>'+d.precipitation_probability_max[0]+'%</b>'+(d.precipitation_sum[0]>0?' <b>('+String(d.precipitation_sum[0]).replace('.',',')+' mm)</b>':'')+'</div>'
+   +'<div>Wind <b>'+bft(c.wind_speed_10m)+' Bft '+dir(c.wind_direction_10m)+'</b></div>'
+   +'<div>Zon <b>'+hm(d.sunrise[0])+' – '+hm(d.sunset[0])+'</b></div></div>'
+   +(slots.length?'<div class="wx-hours">'+slots.map(s=>'<div><span>'+String(s.H).padStart(2,'0')+':00</span><b>'+s.t+'°</b><span>'+s.p+'% regen</span></div>').join('')+'</div>':'');
+  el.hidden=false;
+}
+function loadWx(){
+  const u='https://api.open-meteo.com/v1/forecast?latitude=52.696&longitude=5.243&timezone=Europe%2FAmsterdam&forecast_days=1'
+   +'&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,wind_direction_10m'
+   +'&hourly=temperature_2m,precipitation_probability,weather_code'
+   +'&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,sunrise,sunset';
+  fetch(u).then(r=>r.ok?r.json():Promise.reject()).then(j=>{wx=j;if(cur===0)drawWx()}).catch(()=>{});
+}
+
+// ---------- Koersen (koersen.json, bijgewerkt via GitHub) ----------
+let mk=null,range='1m';
+const eur=n=>n==null?'–':n.toLocaleString('nl-NL',{minimumFractionDigits:2,maximumFractionDigits:2});
+function spark(r){
+  if(r.length<2)return '';
+  const v=r.map(x=>x[1]),lo=Math.min(...v),hi=Math.max(...v),W=300,H=54,p=3;
+  const pts=v.map((y,i)=>[(i/(v.length-1))*W,H-p-((y-lo)/((hi-lo)||1))*(H-2*p)]);
+  const d=pts.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join('');
+  return '<svg class="mk-svg" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true"><path d="'+d+'L'+W+' '+H+'L0 '+H+'Z" fill="var(--band)"/><path d="'+d+'" fill="none" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>';
+}
+function drawMk(){
+  const el=$('koersen');if(!el||!mk||!(mk.fondsen||[]).length)return;
+  const days=range==='1m'?23:260;
+  el.innerHTML='<div class="card-h"><h2>Koersen</h2><div class="seg ui" role="group" aria-label="Periode"><button type="button" data-r="1m" aria-pressed="'+(range==='1m')+'">1 mnd</button><button type="button" data-r="1j" aria-pressed="'+(range==='1j')+'">1 jaar</button></div></div><div class="mk">'
+   +mk.fondsen.map(f=>{
+      const ch=f.koers!=null&&f.vorige_slot?f.koers-f.vorige_slot:null,pc=ch!=null?ch/f.vorige_slot*100:null;
+      const r=(f.reeks||[]).slice(-days),first=r.length?r[0][1]:null,per=first&&f.koers!=null?(f.koers-first)/first*100:null;
+      const t=new Date(f.tijd);
+      const arrow=x=>x==null?'':(x>0?'▲ +':x<0?'▼ −':'■ ');
+      return '<div class="mk-row"><div class="mk-n">'+esc(f.ticker)+'<small>'+esc(f.naam)+'</small></div>'
+       +'<div><div class="mk-p">€ '+eur(f.koers)+'</div><div class="mk-c">'+(pc==null?'':arrow(pc)+eur(Math.abs(pc))+'% vandaag')+'</div></div>'
+       +spark(r)
+       +'<div class="mk-meta"><span>'+(per==null?'':(range==='1m'?'1 maand ':'1 jaar ')+arrow(per)+eur(Math.abs(per))+'%')+'</span><span>'+t.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit'})+'</span></div></div>';
+    }).join('')+'</div><p class="note">Koersen van Euronext Amsterdam, een paar keer per werkdag bijgewerkt. Geen advies.</p>';
+  el.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{range=b.dataset.r;drawMk()});
+  el.hidden=false;
+}
+function loadMk(){
+  fetch('https://raw.githubusercontent.com/bartprinsai/ochtendbericht/main/koersen.json',{cache:'no-store'})
+   .then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('koersen.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()))
+   .then(j=>{mk=j;if(cur===0)drawMk()}).catch(()=>{});
+}
+loadWx();loadMk();
 
 fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
   days=(j.days||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));

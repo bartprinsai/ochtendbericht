@@ -1,0 +1,41 @@
+name: Koersen bijwerken
+
+on:
+  schedule:
+    # werkdagen, tijden in UTC (CET = UTC+1): ± 06:00, 10:00, 13:00, 15:30, 17:50 Nederlandse tijd
+    - cron: "0 5 * * 1-5"
+    - cron: "0 9 * * 1-5"
+    - cron: "0 12 * * 1-5"
+    - cron: "30 14 * * 1-5"
+    - cron: "50 16 * * 1-5"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/koersen.yml"
+      - "scripts/koersen.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: koersen
+  cancel-in-progress: false
+
+jobs:
+  koersen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Koersen ophalen
+        run: python scripts/koersen.py
+      - name: Opslaan
+        run: |
+          git config user.name "koersen-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add koersen.json
+          if git diff --cached --quiet; then echo "Geen wijziging"; exit 0; fi
+          git commit -m "Koersen bijgewerkt"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && break; sleep 5; done
