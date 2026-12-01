@@ -321,11 +321,22 @@ function intraChart(f){
   return '<svg class="mk-svg" style="height:64px" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true">'+base+'<path d="'+d+'L'+X(pts[pts.length-1][0]).toFixed(1)+' '+H+'L'+X(pts[0][0]).toFixed(1)+' '+H+'Z" fill="var(--band)"/><path d="'+d+'" fill="none" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'
    +'<div class="db-l" style="margin-top:2px"><span>09:00</span><span>13:00</span><span>17:30</span></div>';
 }
+let mkTries=0;
 function loadMk(){
   if(!SHEET_CSV)return;
   const get=u=>fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now()).then(r=>r.ok?r.text():Promise.reject());
   Promise.all([get(SHEET_CSV),get(SHEET_CSV.replace('output=csv','gid=778&single=true&output=csv')).catch(()=>'')]).then(([t,sl])=>{
-    mk=parseSheet(t);
+    let p=parseSheet(t);
+    if(p.fondsen.length<2){
+      try{const c=JSON.parse(localStorage.getItem('ob-mk')||'null');if(c&&c.fondsen&&c.fondsen.length)p=c;}catch(e){}
+      if(mkTries<6)setTimeout(loadMk,mkTries++<1?3000:30000);
+      if(!p.fondsen.length&&intra&&intra.pts.length){
+        const lp=intra.pts[intra.pts.length-1],t=intra.dag+'T'+String(Math.floor(lp.m/60)).padStart(2,'0')+':'+String(lp.m%60).padStart(2,'0')+':00.000Z';
+        p={fondsen:[['VUSA','Vanguard S&P 500'],['VWRL','Vanguard FTSE All-World']].map(([k,n])=>({ticker:k,naam:n,koers:lp[k],vorige_slot:null,tijd:t,reeks:[]}))};
+      }
+      if(!p.fondsen.length)return;
+    }else{try{localStorage.setItem('ob-mk',JSON.stringify({fondsen:p.fondsen.map(f=>Object.assign({},f,{reeks:[]}))}))}catch(e){}}
+    mk=p;
     const rows=sl.trim().split(/\r?\n/).slice(1).map(l=>l.split(',').map(Number)).filter(r=>r[0]>19000000);
     const iso=n=>String(n).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3');
     for(const f of mk.fondsen){
@@ -333,6 +344,7 @@ function loadMk(){
       let r=rows.filter(x=>x[col]>0).map(x=>[iso(x[0]),x[col]/100]).sort((a,b)=>a[0].localeCompare(b[0]));
       if(dag){r=r.filter(x=>x[0]<dag);r.push([dag,f.koers]);}
       f.reeks=r;
+      if(f.vorige_slot==null&&r.length>=2)f.vorige_slot=r[r.length-2][1];
     }
     if(cur===0)drawMk();
   }).catch(()=>{});
