@@ -1,65 +1,101 @@
 {
-  "updated": "2026-12-01T13:00:00+01:00",
+  "updated": "2026-12-01T14:06:35+01:00",
   "days": [
     {
       "date": "2026-12-01",
-      "intro": "De inflatie zakt iets, het kabinet wil ouders laten meebetalen aan jeugdzorg en vanaf 18 december rijdt er ook op vrijdag een directe trein van Bovenkarspel naar Utrecht.",
+      "intro": "De geplande ov-stakingen gaan niet door, de inflatie zakt naar 3,4 procent maar stijgt in januari waarschijnlijk weer, en vanaf 18 december rijdt er ook op vrijdag een directe trein van Bovenkarspel naar Utrecht.",
       "items": [
         {
           "topic": "Nederland & politiek",
           "title": "Kabinet wil eigen bijdrage voor jeugdzorg",
           "text": "Ouders van een kind met aanvullende jeugdzorg gaan als het aan het kabinet ligt meebetalen. Dat begint bij €24,60 per maand voor lage inkomens en loopt op tot enkele honderden euro's per maand voor de hoogste inkomens. Eenoudergezinnen betalen de helft. De maatregel moet vanaf 2028 jaarlijks €260 miljoen besparen.",
           "why": "Het is nog een concept. Of het minderheidskabinet er een Kamermeerderheid voor krijgt, is onzeker.",
-          "sources": [{"name": "NOS", "url": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg"}]
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg"
+            }
+          ]
         },
         {
           "topic": "Nederland & politiek",
-          "title": "Kabinet zoekt maatregel om vrouwen op SGP-lijst te krijgen",
-          "text": "Minister Heerma (Binnenlandse Zaken) schreef de Kamer dat hij een maatregel wil die er echt voor zorgt dat vrouwen niet langer van de kandidatenlijst worden uitgesloten. Een vrouwenquotum gaat hem te ver, subsidie inhouden vindt hij te zwak.",
-          "why": "Aanleiding is een uitspraak van de Hoge Raad.",
-          "sources": [{"name": "Reformatorisch Dagblad", "url": "https://www.rd.nl/a/kabinet-wil-ingrijpen-om-vrouw-op-kieslijst-te-garanderen"}]
+          "title": "Staking in streekvervoer van de baan",
+          "text": "Vakbonden en vervoerders in het regionale openbaar vervoer hebben een nieuwe cao afgesproken. Daardoor gaan de geplande stakingen niet door, ook de tweedaagse actie van deze donderdag en vrijdag en vijf latere stakingsdagen in december. Het personeel krijgt er in totaal 9,5 procent loon bij, verdeeld over vier stappen, en de omstreden bezuinigingen zijn geschrapt.",
+          "why": "De leden moeten nog instemmen; FNV adviseert positief. Het gaat om ruim 13.000 medewerkers, vooral buschauffeurs.",
+          "sources": [
+            {
+              "name": "NL Times",
+              "url": "https://nltimes.nl/2026/12/01/dutch-public-transport-unions-reach-deal-cancelling-planned-strikes"
+            }
+          ]
         },
         {
           "topic": "Economie & geld",
-          "title": "Inflatie zakt naar 3,4 procent",
-          "text": "Prijzen lagen in november 3,4 procent hoger dan een jaar eerder, tegen 3,7 procent in oktober (eerste schatting van het CBS). Energie, inclusief brandstof, is nog wel 11,4 procent duurder dan vorig jaar.",
-          "why": "Voeding, drank en tabak werden juist iets goedkoper dan een jaar geleden.",
-          "sources": [{"name": "NL Times", "url": "https://nltimes.nl/2026/12/01/dutch-inflation-eases-34-november"}]
+          "title": "Inflatie zakt naar 3,4 procent, in januari weer omhoog",
+          "text": "Prijzen lagen in november 3,4 procent hoger dan een jaar eerder, tegen 3,7 procent in oktober (eerste schatting van het CBS). Brandstof werd iets goedkoper maar is nog ruim 11 procent duurder dan vorig jaar; voeding, drank en tabak werden juist iets goedkoper. Rabobank verwacht dat de inflatie in januari weer richting 4 procent gaat, omdat hogere olie- en gasprijzen en duurdere inkoop bij supermarkten doorwerken.",
+          "why": "Op 1 januari stijgt het minimumloon voor 21-plussers van €14,99 naar €15,29 per uur.",
+          "sources": [
+            {
+              "name": "DutchNews",
+              "url": "https://www.dutchnews.nl/2026/12/inflation-eases-to-3-4-but-prices-likely-to-rise-in-january/"
+            },
+            {
+              "name": "NL Times",
+              "url": "https://nltimes.nl/2026/12/01/dutch-inflation-eases-34-november"
+            }
+          ]
         },
         {
           "topic": "Economie & geld",
-          "title": "Hybride warmtepomp vanaf 2029 de norm",
-          "text": "Wie vanaf 2029 een cv-ketel vervangt, moet in veel woningen minimaal een slimme hybride warmtepomp nemen. Het Hoornsdagblad rekende uit dat het in Noord-Holland om 18.300 cv-ketels gaat die aan vervanging toe zijn. Flats en monumenten vallen voorlopig buiten de norm.",
-          "why": "Wie er precies onder valt, wordt volgend jaar pas duidelijk.",
-          "sources": [{"name": "Hoornsdagblad", "url": "https://www.hoornsdagblad.nl/"}, {"name": "Solar Magazine", "url": "https://solarmagazine.nl/nieuws-zonne-energie/i45012/warmtepomp-verplicht-in-2029-installateurs-moeten-klaarstaan-maar-wie-er-precies-onder-valt-wordt-volgend-jaar-pas-duidelijk"}]
+          "title": "Drinkwater PWN iets duurder in 2027",
+          "text": "PWN rekent vanaf 1 januari €2,04 per kuub (1.000 liter) drinkwater en €100,30 vastrecht per jaar. Een gemiddeld huishouden van twee personen betaalt daardoor ongeveer €1,75 per maand meer dan dit jaar, inclusief de verwachte hogere belasting op leidingwater.",
+          "why": "PWN levert het drinkwater in heel Noord-Holland, dus ook in West-Friesland.",
+          "sources": [
+            {
+              "name": "Stede Broecs Dagblad",
+              "url": "https://www.stedebroecsdagblad.nl/regio/nieuwe-drinkwatertarieven-pwn-in-2027"
+            }
+          ]
         },
         {
           "topic": "Tech & AI",
-          "title": "EU steunt Nederland tegen Amerikaanse 'anti-ASML-wet'",
-          "text": "De EU staat achter Nederland in het verzet tegen de Amerikaanse MATCH Act. Dat wetsvoorstel wil bondgenoten dwingen hun exportregels voor chipmachines van ASML binnen 150 dagen gelijk te trekken met de Amerikaanse. Doen ze dat niet, dan handhaven de VS de regels zelf.",
-          "why": "ASML haalde in 2025 een derde van zijn omzet uit China. Het kabinet wees de wet half november al formeel af.",
-          "sources": [{"name": "NOS via Stadindex", "url": "https://www.stadindex.nl/nederland/3638224-noord-holland-blaast-concurrentie-weg-met-midwinterhoorn-van-75-meter"}, {"name": "IO+", "url": "https://ioplus.nl/nl/posts/kabinet-wijst-amerikaanse-match-act-over-asml-export-af"}]
-        },
-        {
-          "topic": "Tech & AI",
-          "title": "Anthropic stelt training van nieuw AI-model uit",
-          "text": "Anthropic, het bedrijf achter Claude, begint pas in januari met het trainen van zijn volgende grote model, minstens zes weken later dan gepland. Het wil eerst de beveiliging en de controle over het gedrag van het model verbeteren. Ook nieuw: Nvidia wil bij cloudbedrijven buiten de VS gaan nagaan waar zijn chips staan.",
-          "why": "",
-          "sources": [{"name": "AIwereld", "url": "https://aiwereld.nl/nieuws/de-dag-in-ai-30-november-2026"}]
+          "title": "AI-bedrijven trappen op de rem",
+          "text": "Anthropic, het bedrijf achter Claude, begint pas in januari met het trainen van zijn volgende grote model, minstens zes weken later dan gepland, om eerst beveiliging en controle te verbeteren. Kort daarna stelde OpenAI voor om grenzen te stellen aan hoe ver toekomstige 'superintelligente' AI de mens mag overtreffen, met veiligheidseisen per stap. Een manier om dat af te dwingen noemde OpenAI niet.",
+          "why": "Ook speelt: vanaf 2 december moeten bestaande AI-systemen in de EU hun gegenereerde inhoud machineleesbaar markeren (AI Act).",
+          "sources": [
+            {
+              "name": "AIwereld",
+              "url": "https://aiwereld.nl/nieuws/de-dag-in-ai-30-november-2026"
+            },
+            {
+              "name": "DEV Community",
+              "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
+            }
+          ]
         },
         {
           "topic": "Regio West-Friesland",
           "title": "Vanaf 18 december ook op vrijdag direct naar Utrecht",
           "text": "Reizigers uit Enkhuizen, Bovenkarspel, Hoogkarspel en Hoorn krijgen op vrijdag weer een rechtstreekse trein naar Utrecht. Die rijdt nu alleen maandag tot en met donderdag overdag. Het hoort bij de nieuwe NS-dienstregeling, die op 13 december ingaat. NS voert daarbij ook lijnnummers in.",
           "why": "",
-          "sources": [{"name": "OnsWestfriesland", "url": "https://onswestfriesland.nl/2026/gemeente-hoorn/hoorn-en-enkhuizen-krijgen-weer-rechtstreekse-trein-naar-utrecht-op-vrijdag-ns-introduceert-ook-lijnnummers/"}]
+          "sources": [
+            {
+              "name": "OnsWestfriesland",
+              "url": "https://onswestfriesland.nl/2026/gemeente-hoorn/hoorn-en-enkhuizen-krijgen-weer-rechtstreekse-trein-naar-utrecht-op-vrijdag-ns-introduceert-ook-lijnnummers/"
+            }
+          ]
         },
         {
           "topic": "Regio West-Friesland",
           "title": "Ruim 1.100 opvangplekken voor asielzoekers in West-Friesland",
           "text": "De West-Friese gemeenten bieden samen ruim 1.100 plekken aan. Medemblik (263) en Hoorn (232, waarvan 43 voor minderjarigen) nemen het grootste deel. Stede Broec biedt 125 plekken aan, Enkhuizen 102.",
           "why": "De definitieve verdeling volgt eind december.",
-          "sources": [{"name": "OnsWestfriesland", "url": "https://onswestfriesland.nl/2026/gemeente-hoorn/westfriesland-biedt-ruim-1-100-opvangplekken-voor-asielzoekers-aan-hoorn-vangt-ook-minderjarige-vluchtelingen-op/"}]
+          "sources": [
+            {
+              "name": "OnsWestfriesland",
+              "url": "https://onswestfriesland.nl/2026/gemeente-hoorn/westfriesland-biedt-ruim-1-100-opvangplekken-voor-asielzoekers-aan-hoorn-vangt-ook-minderjarige-vluchtelingen-op/"
+            }
+          ]
         }
       ],
       "brief": []
