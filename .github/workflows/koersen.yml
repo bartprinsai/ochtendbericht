@@ -30,7 +30,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Koersen ophalen
-        run: python scripts/koersen.py
+        run: python scripts/probe.py; python scripts/koersen.py
       - name: Opslaan
         run: |
           git config user.name "koersen-bot"
