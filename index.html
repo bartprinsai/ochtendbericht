@@ -72,10 +72,15 @@ article p{margin:0 0 10px}
 .mk-c{text-align:right;font:600 13px/1.4 "Public Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
 .mk-svg{grid-column:1/-1;height:54px;width:100%;margin-top:6px}
 .mk-meta{grid-column:1/-1;display:flex;justify-content:space-between;font:400 12.5px/1.3 "Public Sans",system-ui,sans-serif;color:var(--soft)}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-left:auto}
-.seg button{font:600 13px/1 "Public Sans",system-ui,sans-serif;background:none;border:0;color:var(--soft);padding:0 14px;min-height:36px;cursor:pointer}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:0 0 14px}
+.seg button{font:600 13px/1 "Public Sans",system-ui,sans-serif;background:none;border:0;color:var(--soft);padding:0 4px;min-height:38px;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .card-h{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.db{margin-top:10px}
+.db-track{position:relative;height:10px;border-radius:999px;background:var(--band);border:1px solid var(--line);margin:8px 6px}
+.db-now{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--ink);border:2px solid var(--bg)}
+.db-open{position:absolute;top:-5px;bottom:-5px;width:2px;margin-left:-1px;background:var(--soft)}
+.db-l{display:flex;justify-content:space-between;gap:8px;font:400 12.5px/1.3 "Public Sans",system-ui,sans-serif;color:var(--soft);flex-wrap:wrap}
 .card-h h2{margin:0;flex:1}
 .note{font:400 12px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin:12px 0 0}
 .days{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:32px 0 8px}
@@ -212,7 +217,7 @@ function loadWx(){
 }
 
 // ---------- Koersen (koersen.json, bijgewerkt via GitHub) ----------
-let mk=null,range='1m';
+let mk=null,range='1m';try{const v=localStorage.getItem('ob-range');if(['1d','5d','1m','1j'].includes(v))range=v}catch(e){}
 const eur=n=>n==null?'–':n.toLocaleString('nl-NL',{minimumFractionDigits:2,maximumFractionDigits:2});
 function spark(r){
   if(r.length<2)return '';
@@ -221,21 +226,30 @@ function spark(r){
   const d=pts.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join('');
   return '<svg class="mk-svg" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true"><path d="'+d+'L'+W+' '+H+'L0 '+H+'Z" fill="var(--band)"/><path d="'+d+'" fill="none" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>';
 }
+const RANGES=[['1d','1 dag'],['5d','5 dagen'],['1m','1 mnd'],['1j','1 jaar']];
+function dayBar(f){
+  if(f.laag==null||f.hoog==null||f.koers==null)return '<p class="note">Het dagverloop is nog niet beschikbaar.</p>';
+  const lo=f.laag,hi=f.hoog,w=x=>((x-lo)/((hi-lo)||1)*100).toFixed(1)+'%';
+  return '<div class="db"><div class="db-track">'+(f.open!=null?'<span class="db-open" style="left:'+w(f.open)+'" title="Opening"></span>':'')+'<span class="db-now" style="left:'+w(f.koers)+'"></span></div>'
+   +'<div class="db-l"><span>Laag € '+eur(lo)+'</span>'+(f.open!=null?'<span>Open € '+eur(f.open)+'</span>':'')+'<span>Hoog € '+eur(hi)+'</span></div></div>';
+}
 function drawMk(){
   const el=$('koersen');if(!el||!mk||!(mk.fondsen||[]).length)return;
-  const days=range==='1m'?23:260;
-  el.innerHTML='<div class="card-h"><h2>Koersen</h2><div class="seg ui" role="group" aria-label="Periode"><button type="button" data-r="1m" aria-pressed="'+(range==='1m')+'">1 mnd</button><button type="button" data-r="1j" aria-pressed="'+(range==='1j')+'">1 jaar</button></div></div><div class="mk">'
+  const n={'5d':6,'1m':23,'1j':260}[range];
+  const lbl={'1d':'vandaag','5d':'5 dagen','1m':'1 maand','1j':'1 jaar'}[range];
+  const arrow=x=>x==null?'':(x>0?'▲ +':x<0?'▼ −':'■ ');
+  el.innerHTML='<div class="card-h"><h2>Koersen</h2></div><div class="seg ui" role="group" aria-label="Periode">'
+   +RANGES.map(([k,t])=>'<button type="button" data-r="'+k+'" aria-pressed="'+(range===k)+'">'+t+'</button>').join('')+'</div><div class="mk">'
    +mk.fondsen.map(f=>{
       const ch=f.koers!=null&&f.vorige_slot?f.koers-f.vorige_slot:null,pc=ch!=null?ch/f.vorige_slot*100:null;
-      const r=(f.reeks||[]).slice(-days),first=r.length?r[0][1]:null,per=first&&f.koers!=null?(f.koers-first)/first*100:null;
+      const r=(f.reeks||[]).slice(-n||-1),first=r.length?r[0][1]:null,per=first&&f.koers!=null?(f.koers-first)/first*100:null;
       const t=new Date(f.tijd);
-      const arrow=x=>x==null?'':(x>0?'▲ +':x<0?'▼ −':'■ ');
       return '<div class="mk-row"><div class="mk-n">'+esc(f.ticker)+'<small>'+esc(f.naam)+'</small></div>'
        +'<div><div class="mk-p">€ '+eur(f.koers)+'</div><div class="mk-c">'+(pc==null?'':arrow(pc)+eur(Math.abs(pc))+'% vandaag')+'</div></div>'
-       +spark(r)
-       +'<div class="mk-meta"><span>'+(per==null?'':(range==='1m'?'1 maand ':'1 jaar ')+arrow(per)+eur(Math.abs(per))+'%')+'</span><span>'+(f.tijd?t.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'}):'')+'</span></div></div>';
-    }).join('')+'</div><p class="note">Koersen van Euronext Amsterdam via Google Finance, tot 20 minuten vertraagd. Geen advies.</p>';
-  el.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{range=b.dataset.r;drawMk()});
+       +(range==='1d'?'<div style="grid-column:1/-1">'+dayBar(f)+'</div>':spark(r))
+       +'<div class="mk-meta"><span>'+(range==='1d'?(f.vorige_slot?'Vorige slot € '+eur(f.vorige_slot):''):(per==null?'':lbl+' '+arrow(per)+eur(Math.abs(per))+'%'))+'</span><span>'+(f.tijd?t.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'}):'')+'</span></div></div>';
+    }).join('')+'</div><p class="note">Koersen van Euronext Amsterdam via Google Finance, tot 20 minuten vertraagd. 5 dagen, 1 maand en 1 jaar tonen slotkoersen per dag. Geen advies.</p>';
+  el.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{range=b.dataset.r;try{localStorage.setItem('ob-range',range)}catch(e){};drawMk()});
   el.hidden=false;
 }
 const SHEET_CSV='https://docs.google.com/spreadsheets/d/e/2PACX-1vQ_5Y8OqkCgU9qcTKR_rTt8xjXotdJ4eZq-3o0hA5upcwQxaql5gXSnDBaGm7YzTZGiwpzfQZdUvxQs/pub?output=csv';
@@ -249,7 +263,8 @@ function parseSheet(txt){
     const tijd=min>0?new Date(Date.UTC(1899,11,30)+min*6e4).toISOString():null;
     let reeks=hist(cd,cp);const dag=tijd?tijd.slice(0,10):null;
     if(dag){reeks=reeks.filter(x=>x[0]<dag);reeks.push([dag,+r[1]/100]);}
-    return {ticker:r[0],naam,koers:+r[1]/100,vorige_slot:+r[2]>0?+r[2]/100:null,tijd,reeks};
+    const c=i=>+r[i]>0?+r[i]/100:null;
+    return {ticker:r[0],naam,koers:+r[1]/100,vorige_slot:c(2),tijd,reeks,open:c(10),hoog:c(11),laag:c(12)};
   });
   return {fondsen};
 }
