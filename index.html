@@ -355,7 +355,9 @@ function loadMk(){
       const own=rows.filter(x=>String(x[0])>=grens);
       const hs=own.map(x=>x[hc]).filter(x=>x>0).concat(f.hoog?[f.hoog*100]:[]),ls=own.map(x=>x[hc+1]).filter(x=>x>0).concat(f.laag?[f.laag*100]:[]);
       const st=sw.trim().split(/\r?\n/).map(l=>l.split(',')).find(x=>x[0]===f.ticker);
-      if(st&&String(+st[3])>=grens){if(+st[1]>0)hs.push(+st[1]);if(+st[2]>0)ls.push(+st[2]);}
+      const vroegst=rows.filter(x=>x[hc]>0).map(x=>String(x[0])).sort()[0];
+      const gedekt=vroegst&&vroegst<=String(+grens+4); // eigen gegevens reiken tot (bijna) 30 dagen terug
+      if(!gedekt&&st&&String(+st[3])>=grens){if(+st[1]>0)hs.push(+st[1]);if(+st[2]>0)ls.push(+st[2]);}
       f.h30=hs.length?Math.max(...hs)/100:null;f.l30=ls.length?Math.min(...ls)/100:null;
     }
     if(cur===0)drawMk();
