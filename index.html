@@ -277,7 +277,7 @@ function drawMk(){
        +'<div><div class="mk-p">€ '+eur(f.koers)+'</div><div class="mk-c">'+(pc==null?'':arrow(pc)+eur(Math.abs(pc))+'% vandaag')+'</div></div>'
        +(range==='1d'?'<div style="grid-column:1/-1">'+intraChart(f)+dayBar(f)+'</div>':spark(r))
        +'<div class="mk-meta"><span>'+(range==='1d'?(f.vorige_slot?'Vorige slot € '+eur(f.vorige_slot):''):(per==null?'':lbl+' '+arrow(per)+eur(Math.abs(per))+'%'))+'</span><span>'+(f.tijd?t.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'}):'')+'</span></div></div>';
-    }).join('')+'</div><p class="note">Koersen van Euronext Amsterdam via Google Finance, tot 20 minuten vertraagd. 1 dag toont de koers per 10 minuten (stippellijn: vorige slot); 5 dagen, 1 maand en 1 jaar tonen slotkoersen per dag. Geen advies.</p>';
+    }).join('')+'</div>';
   el.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{range=b.dataset.r;try{localStorage.setItem('ob-range',range)}catch(e){};drawMk()});
   el.hidden=false;
 }
