@@ -89,8 +89,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const order=['Nederland & politiek','Wereld','Economie & geld','Tech & AI','Regio West-Friesland'];
-const short={'Nederland & politiek':'Nederland','Wereld':'Wereld','Economie & geld':'Economie','Tech & AI':'Tech & AI','Regio West-Friesland':'Regio'};
+const order=['Nederland & politiek','Wereld','Economie & geld','Tech & AI','Regio West-Friesland','Geschiedenis'];
+const short={'Nederland & politiek':'Nederland','Wereld':'Wereld','Economie & geld':'Economie','Tech & AI':'Tech & AI','Regio West-Friesland':'Regio','Geschiedenis':'Geschiedenis'};
 const slug=t=>t.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const dt=d=>new Date(d+'T12:00:00');
 const fmt=d=>dt(d).toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});
