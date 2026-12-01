@@ -303,7 +303,7 @@ function parseSheet(txt){
 }
 let intra=null;
 function loadIntra(){
-  if(!SHEET_CSV)return;
+  if(API_URL||!SHEET_CSV)return;
   const u=SHEET_CSV.replace('output=csv','gid=777&single=true&output=csv');
   fetch(u+'&t='+Date.now()).then(r=>r.ok?r.text():Promise.reject()).then(t=>{
     const rows=t.trim().split(/\r?\n/).slice(1).map(l=>l.split(',').map(Number)).filter(r=>r[0]>2e11&&r[1]>0&&r[2]>0);
@@ -325,8 +325,47 @@ function intraChart(f){
   return '<svg class="mk-svg" style="height:64px" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true">'+base+'<path d="'+d+'L'+X(pts[pts.length-1][0]).toFixed(1)+' '+H+'L'+X(pts[0][0]).toFixed(1)+' '+H+'Z" fill="var(--band)"/><path d="'+d+'" fill="none" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'
    +'<div class="db-l" style="margin-top:2px"><span>09:00</span><span>13:00</span><span>17:30</span></div>';
 }
+const API_URL='';
+function stats(f,rows,dag){
+  // rows: [jjjjmmdd, vusa, vwrl, vusaHoog, vusaLaag, vwrlHoog, vwrlLaag] in cent
+  const hc=f.ticker==='VUSA'?3:5,sc=f.ticker==='VUSA'?1:2;
+  const iso=n=>String(n).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3');
+  const win=d=>{const g=new Date(Date.now()-d*864e5).toISOString().slice(0,10).replace(/-/g,'');return rows.filter(x=>String(x[0])>=g)};
+  const range=(rs)=>{const hs=rs.map(x=>x[hc]||x[sc]).filter(x=>x>0),ls=rs.map(x=>x[hc+1]||x[sc]).filter(x=>x>0);
+    if(f.hoog)hs.push(f.hoog*100);if(f.laag)ls.push(f.laag*100);
+    return hs.length&&ls.length?[Math.min(...ls)/100,Math.max(...hs)/100]:[null,null]};
+  [f.l30,f.h30]=range(win(30));
+  const oudste=rows.length?String(rows[0][0]):'';
+  const g365=new Date(Date.now()-358*864e5).toISOString().slice(0,10).replace(/-/g,'');
+  if(oudste&&oudste<=g365){[f.l52,f.h52]=range(win(365));}
+  let r=rows.filter(x=>x[sc]>0).map(x=>[iso(x[0]),x[sc]/100]);
+  if(dag){r=r.filter(x=>x[0]<dag);r.push([dag,f.koers]);}
+  f.reeks=r;
+  if(f.vorige_slot==null&&r.length>=2)f.vorige_slot=r[r.length-2][1];
+}
+function fromApi(j){
+  const t=String(j.bijgewerkt||'');
+  const tijd=t.length>=12?t.replace(/(\d{4})(\d\d)(\d\d)(\d\d)(\d\d).*/,'$1-$2-$3T$4:$5:00.000Z'):null;
+  const c=x=>x>0?x/100:null;
+  const fondsen=(j.fondsen||[]).filter(f=>f.koers>0).map(f=>({ticker:f.ticker,naam:f.naam,koers:f.koers/100,vorige_slot:c(f.vorige_slot),tijd,open:c(f.open),hoog:c(f.hoog),laag:c(f.laag),h52:c(f.h52),l52:c(f.l52)}));
+  const dag=tijd?tijd.slice(0,10):null;
+  for(const f of fondsen)stats(f,j.slot||[],dag);
+  const d=(j.dag||[]).filter(r=>r[0]>2e11);
+  if(d.length){const ld=Math.floor(d[d.length-1][0]/1e4);intra={dag:String(ld).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3'),pts:d.filter(r=>Math.floor(r[0]/1e4)===ld).map(r=>({m:Math.floor(r[0]%1e4/100)*60+r[0]%100,VUSA:r[1]/100,VWRL:r[2]/100}))};}
+  return {fondsen};
+}
 let mkTries=0;
 function loadMk(){
+  if(API_URL){
+    fetch(API_URL+(API_URL.includes('?')?'&':'?')+'t='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(j=>{
+      const p=fromApi(j);if(!p.fondsen.length)return Promise.reject();
+      mk=p;if(cur===0)drawMk();
+    }).catch(()=>loadCsv());
+    return;
+  }
+  loadCsv();
+}
+function loadCsv(){
   if(!SHEET_CSV)return;
   const get=u=>fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now()).then(r=>r.ok?r.text():Promise.reject());
   Promise.all([get(SHEET_CSV),get(SHEET_CSV.replace('output=csv','gid=778&single=true&output=csv')).catch(()=>''),get(SHEET_CSV.replace('output=csv','gid=779&single=true&output=csv')).catch(()=>'')]).then(([t,sl,sw])=>{
