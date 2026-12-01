@@ -233,15 +233,30 @@ function drawMk(){
       return '<div class="mk-row"><div class="mk-n">'+esc(f.ticker)+'<small>'+esc(f.naam)+'</small></div>'
        +'<div><div class="mk-p">€ '+eur(f.koers)+'</div><div class="mk-c">'+(pc==null?'':arrow(pc)+eur(Math.abs(pc))+'% vandaag')+'</div></div>'
        +spark(r)
-       +'<div class="mk-meta"><span>'+(per==null?'':(range==='1m'?'1 maand ':'1 jaar ')+arrow(per)+eur(Math.abs(per))+'%')+'</span><span>'+t.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit'})+'</span></div></div>';
-    }).join('')+'</div><p class="note">Koersen van Euronext Amsterdam, een paar keer per werkdag bijgewerkt. Geen advies.</p>';
+       +'<div class="mk-meta"><span>'+(per==null?'':(range==='1m'?'1 maand ':'1 jaar ')+arrow(per)+eur(Math.abs(per))+'%')+'</span><span>'+(f.tijd?t.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'}):'')+'</span></div></div>';
+    }).join('')+'</div><p class="note">Koersen van Euronext Amsterdam via Google Finance, tot 20 minuten vertraagd. Geen advies.</p>';
   el.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{range=b.dataset.r;drawMk()});
   el.hidden=false;
 }
+const SHEET_CSV='';
+function parseSheet(txt){
+  const rows=txt.trim().split(/\r?\n/).map(l=>l.split(','));
+  const toDate=d=>new Date(Date.UTC(1899,11,30)+d*864e5).toISOString().slice(0,10);
+  const hist=(cd,cp)=>rows.slice(1).map(r=>[+r[cd],+r[cp]]).filter(x=>x[0]>0&&x[1]>0).map(x=>[toDate(x[0]),x[1]/100]);
+  const meta={VUSA:['Vanguard S&P 500',5,6],VWRL:['Vanguard FTSE All-World',7,8]};
+  const fondsen=rows.slice(1,3).filter(r=>meta[r[0]]&&+r[1]>0).map(r=>{
+    const [naam,cd,cp]=meta[r[0]],min=+r[3];
+    const tijd=min>0?new Date(Date.UTC(1899,11,30)+min*6e4).toISOString():null;
+    let reeks=hist(cd,cp);const dag=tijd?tijd.slice(0,10):null;
+    if(dag){reeks=reeks.filter(x=>x[0]<dag);reeks.push([dag,+r[1]/100]);}
+    return {ticker:r[0],naam,koers:+r[1]/100,vorige_slot:+r[2]>0?+r[2]/100:null,tijd,reeks};
+  });
+  return {fondsen};
+}
 function loadMk(){
-  fetch('https://raw.githubusercontent.com/bartprinsai/ochtendbericht/main/koersen.json',{cache:'no-store'})
-   .then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('koersen.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()))
-   .then(j=>{mk=j;if(cur===0)drawMk()}).catch(()=>{});
+  if(!SHEET_CSV)return;
+  fetch(SHEET_CSV+(SHEET_CSV.includes('?')?'&':'?')+'t='+Date.now()).then(r=>r.ok?r.text():Promise.reject())
+   .then(t=>{mk=parseSheet(t);if(cur===0)drawMk()}).catch(()=>{});
 }
 loadWx();loadMk();
 
