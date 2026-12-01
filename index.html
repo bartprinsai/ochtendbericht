@@ -246,9 +246,9 @@ function drawMk(){
       const t=new Date(f.tijd);
       return '<div class="mk-row"><div class="mk-n">'+esc(f.ticker)+'<small>'+esc(f.naam)+'</small></div>'
        +'<div><div class="mk-p">€ '+eur(f.koers)+'</div><div class="mk-c">'+(pc==null?'':arrow(pc)+eur(Math.abs(pc))+'% vandaag')+'</div></div>'
-       +(range==='1d'?'<div style="grid-column:1/-1">'+dayBar(f)+'</div>':spark(r))
+       +(range==='1d'?'<div style="grid-column:1/-1">'+intraChart(f)+dayBar(f)+'</div>':spark(r))
        +'<div class="mk-meta"><span>'+(range==='1d'?(f.vorige_slot?'Vorige slot € '+eur(f.vorige_slot):''):(per==null?'':lbl+' '+arrow(per)+eur(Math.abs(per))+'%'))+'</span><span>'+(f.tijd?t.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'}):'')+'</span></div></div>';
-    }).join('')+'</div><p class="note">Koersen van Euronext Amsterdam via Google Finance, tot 20 minuten vertraagd. 5 dagen, 1 maand en 1 jaar tonen slotkoersen per dag. Geen advies.</p>';
+    }).join('')+'</div><p class="note">Koersen van Euronext Amsterdam via Google Finance, tot 20 minuten vertraagd. 1 dag toont de koers per 10 minuten (stippellijn: vorige slot); 5 dagen, 1 maand en 1 jaar tonen slotkoersen per dag. Geen advies.</p>';
   el.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{range=b.dataset.r;try{localStorage.setItem('ob-range',range)}catch(e){};drawMk()});
   el.hidden=false;
 }
@@ -268,12 +268,36 @@ function parseSheet(txt){
   });
   return {fondsen};
 }
+let intra=null;
+function loadIntra(){
+  if(!SHEET_CSV)return;
+  const u=SHEET_CSV.replace('output=csv','gid=777&single=true&output=csv');
+  fetch(u+'&t='+Date.now()).then(r=>r.ok?r.text():Promise.reject()).then(t=>{
+    const rows=t.trim().split(/\r?\n/).slice(1).map(l=>l.split(',').map(Number)).filter(r=>r[0]>2e11&&r[1]>0&&r[2]>0);
+    if(!rows.length)return;
+    const lastDay=Math.floor(rows[rows.length-1][0]/1e4);
+    intra={dag:String(lastDay).replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3'),pts:rows.filter(r=>Math.floor(r[0]/1e4)===lastDay).map(r=>({m:Math.floor(r[0]%1e4/100)*60+r[0]%100,VUSA:r[1]/100,VWRL:r[2]/100}))};
+    if(cur===0&&range==='1d')drawMk();
+  }).catch(()=>{});
+}
+function intraChart(f){
+  if(!intra||!f.tijd||intra.dag!==f.tijd.slice(0,10))return '';
+  const pts=intra.pts.map(p=>[p.m,p[f.ticker]]).filter(p=>p[1]>0);
+  if(pts.length<2)return '';
+  const W=300,H=64,pad=4,m0=540,m1=1065;
+  const vals=pts.map(p=>p[1]).concat(f.vorige_slot?[f.vorige_slot]:[]),lo=Math.min(...vals),hi=Math.max(...vals);
+  const X=m=>((m-m0)/(m1-m0))*W,Y=v=>H-pad-((v-lo)/((hi-lo)||1))*(H-2*pad);
+  const d=pts.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('');
+  const base=f.vorige_slot?'<line x1="0" x2="'+W+'" y1="'+Y(f.vorige_slot).toFixed(1)+'" y2="'+Y(f.vorige_slot).toFixed(1)+'" stroke="var(--soft)" stroke-width="1" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/>':'';
+  return '<svg class="mk-svg" style="height:64px" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true">'+base+'<path d="'+d+'L'+X(pts[pts.length-1][0]).toFixed(1)+' '+H+'L'+X(pts[0][0]).toFixed(1)+' '+H+'Z" fill="var(--band)"/><path d="'+d+'" fill="none" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'
+   +'<div class="db-l" style="margin-top:2px"><span>09:00</span><span>13:00</span><span>17:30</span></div>';
+}
 function loadMk(){
   if(!SHEET_CSV)return;
   fetch(SHEET_CSV+(SHEET_CSV.includes('?')?'&':'?')+'t='+Date.now()).then(r=>r.ok?r.text():Promise.reject())
    .then(t=>{mk=parseSheet(t);if(cur===0)drawMk()}).catch(()=>{});
 }
-loadWx();loadMk();
+loadWx();loadMk();loadIntra();
 
 fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
   days=(j.days||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
