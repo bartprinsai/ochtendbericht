@@ -324,7 +324,13 @@ function intraChart(f){
 function loadMk(){
   if(!SHEET_CSV)return;
   fetch(SHEET_CSV+(SHEET_CSV.includes('?')?'&':'?')+'t='+Date.now()).then(r=>r.ok?r.text():Promise.reject())
-   .then(t=>{mk=parseSheet(t);if(cur===0)drawMk()}).catch(()=>{});
+   .then(t=>{mk=parseSheet(t);
+     for(const f of mk.fondsen){
+       const key='ob-reeks-'+f.ticker;
+       if(f.reeks.length>=3){try{localStorage.setItem(key,JSON.stringify(f.reeks.slice(0,-1)))}catch(e){}}
+       else{try{const old=JSON.parse(localStorage.getItem(key)||'[]');const dag=f.tijd?f.tijd.slice(0,10):null;if(old.length){f.reeks=old.filter(x=>!dag||x[0]<dag);if(dag)f.reeks.push([dag,f.koers]);}}catch(e){}}
+     }
+     if(cur===0)drawMk()}).catch(()=>{});
 }
 loadWx();loadMk();loadIntra();
 
