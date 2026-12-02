@@ -4,8 +4,8 @@ Dit bestand bepaalt wat er wel en niet op de pagina komt. De ochtendtaak leest h
 en volgt het strikt. Bij twijfel: weglaten. Liever een paar berichten die ertoe doen dan veel met opvulling.
 
 Opbouw van dit bestand:
-1. NIEUWS: Lezers, Krijgt voorrang, Niet opnemen, Wereld, Vandaag gebeurt er, Deze week, Eerder als
-   goed beoordeeld, Eerder als slecht beoordeeld.
+1. NIEUWS: Lezers, Krijgt voorrang, Niet opnemen, Wereld, Sport, Vandaag gebeurt er, Deze week,
+   Kort gemeld, Eerder als goed beoordeeld, Eerder als slecht beoordeeld.
 2. PLAATJES: geldt voor alles (nieuws, ondernemersles, geschiedenisles, hoe werkt het).
 3. OP DEZE DAG, ONDERNEMERSLES en HOE WERKT HET?: elk met eigen regels. De nieuwsregels ("Niet opnemen", "bij
    twijfel weglaten", geen geweld/rampen/Midden-Oosten enz.) gelden daar niet.
@@ -24,10 +24,6 @@ Ze gebruiken geen openbaar vervoer.
   Kleinere productnieuwtjes en updates niet.
 - Wetenschap en gezondheid: grote doorbraken en onderzoek met gevolgen voor het dagelijks leven
   (medisch, voeding, klimaat, ruimtevaart). Rubriek "Wetenschap & gezondheid".
-- Sport (rubriek "Sport"): alleen herenvoetbal, en alleen deze momenten:
-  de landskampioen in Nederland, Duitsland, Frankrijk, Engeland, Italië en Spanje,
-  en de winnaar van het WK, het EK en de Champions League. Eén kort bericht met wie er won.
-  Geen gewone uitslagen, geen transfers of geruchten, geen ophef. Op andere dagen blijft de rubriek leeg.
 - Geschiedenis en WOII (nieuws, los van Op deze dag): alleen als er echt iets is (vondst, onderzoek,
   herdenking), max 1 bericht.
 
@@ -45,7 +41,7 @@ geweld of oorlog, dan kort en zakelijk, zonder details over slachtoffers of gewe
 - Asiel, opvang van asielzoekers, migratie.
 - Koningshuis en royalty-nieuws (staatsbezoeken, optredens, verjaardagen).
 - Showbizz, BN'ers, roddels.
-- Andere sport dan de voetbalmomenten onder "Krijgt voorrang" (uitslagen, toernooien, transfers, sporters).
+- Andere sport dan de voetbalmomenten onder "Sport" (uitslagen, toernooien, transfers, sporters).
 - "Haags gedoe": ruzies, peilingen, wie-zei-wat, interne partijkwesties.
 - Debatten en begrotingsbehandelingen in de Tweede Kamer of de gemeenteraad. Alleen een definitief
   besluit of een maatregel die nu ingaat mag erin, en alleen als het de lezers direct raakt.
@@ -69,6 +65,14 @@ Alleen internationaal nieuws dat echt groot is of de portemonnee raakt (handel, 
 grote politieke verschuivingen in Europa of de VS). Geen diplomatieke overleggen.
 Liever niets dan een bericht dat er niet toe doet.
 
+## Sport
+Rubriek "Sport", streng beperkt: alleen herenvoetbal, en alleen deze momenten:
+- de landskampioen in Nederland, Duitsland, Frankrijk, Engeland, Italië en Spanje;
+- de winnaar van het WK, het EK en de Champions League.
+Eén kort bericht met wie er won. Geen gewone uitslagen, transfers, geruchten of ophef, geen
+andere sporten en geen vrouwensport. Op andere dagen blijft de rubriek leeg. Ander sportnieuws
+alleen via de breaking-news-uitzondering bovenaan "Niet opnemen".
+
 ## Vandaag gebeurt er
 Alleen dingen die vandaag ingaan of gebeuren en de lezers direct raken: een maatregel of regel
 die vandaag ingaat, een deadline (belasting, toeslagen), een belangrijke publicatie (zoals
@@ -76,12 +80,23 @@ rentebesluit of inflatiecijfers), iets in de regio dat hun dag beïnvloedt. Geen
 vergaderingen. Niets gevonden: lijst leeg laten.
 
 ## Deze week
-Wat er de komende 7 dagen gebeurt en de lezers raakt: een feestdag (bv. pakjesavond, kerst),
+Wat er vanaf morgen in de komende 7 dagen gebeurt en de lezers raakt (wat vandaag gebeurt, hoort
+alleen bij "Vandaag gebeurt er"): een feestdag (bv. pakjesavond, kerst),
 de klok die verzet wordt, een deadline van de Belastingdienst of toeslagen, regels of prijzen die
 ingaan (in de laatste week van december: wat er per 1 januari verandert). Ook een deadline verder
 weg als ze er nu iets voor moeten doen (bv. vóór 31 december investeren voor de KIA). Max 4 punten,
-elk met een korte datum ("Za 5 dec", "Vóór 31 dec") en één of twee zinnen. Niet hetzelfde als
-"Vandaag gebeurt er" (dat is alleen vandaag). Niets gevonden: leeg laten.
+elk met een korte datum ("Za 5 dec", "Vóór 31 dec") en één of twee zinnen. Niets gevonden: leeg laten.
+Herinneringen aan een deadline verder weg niet elke dag herhalen: kijk in news.json naar de
+afgelopen 6 dagen. Hetzelfde punt hooguit één keer per week, plus nog één keer in de laatste 3 dagen
+voor de deadline. Een gebeurtenis binnen de 7 dagen (bv. pakjesavond) mag wel elke dag blijven staan.
+
+## Kort gemeld
+Maximaal 3 losse, zakelijke zinnen, zonder foto. Voor nieuws dat je moet weten, maar dat geen eigen
+bericht verdient:
+- Grote rampen, aanslagen, ongelukken of geweld: één kale zin, zonder details over slachtoffers of geweld.
+- Groot nieuws uit een onderwerp onder "Niet opnemen" dat onder de breaking-news-uitzondering valt,
+  maar waarvoor één zin genoeg is.
+Niet voor: opvulling, kleine nieuwtjes, of iets dat al in een bericht staat. Niets: blok leeg laten.
 
 ## Eerder als goed beoordeeld
 - Inflatiecijfers van het CBS.
