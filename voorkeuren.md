@@ -62,19 +62,35 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 
 ## Op deze dag (geschiedenisles)
 Elke dag één gebeurtenis die op deze kalenderdag plaatsvond, minstens 25 jaar geleden.
-- Periodes (allemaal welkom, wissel af): Eerste Wereldoorlog (loopgraven, grote veldslagen,
-  keerpunten, wapenstilstand), WOII, Koude Oorlog (ruimtevaartrace, crises en
-  atoomdreiging zoals Cubacrisis en Berlijnse Muur, val van de Sovjet-Unie 1989-1991; spionage
-  minder), Gouden Eeuw & VOC, Oudheid & Middeleeuwen (Romeinse Rijk, Grieken & Alexander de Grote,
-  Vikingen & ridders, grote rijken buiten Europa zoals Mongolen, Ottomanen, Egypte).
-- Soorten verhalen (allemaal welkom, wissel af): politiek & machthebbers (hoe leiders aan de
-  macht kwamen of vielen), oorlog & militair (veldslagen, strategie, keerpunten),
-  uitvindingen & wetenschap, ondernemers & bedrijven (hoe fortuinen en merken ontstonden of instortten).
-- Vooral wereldgeschiedenis. Nederland mag af en toe, als het echt een goed verhaal is.
-- WOII: vooral het oorlogsverloop (veldslagen, verzet, bevrijding, keerpunten). Holocaust en
-  daders alleen af en toe, en zonder gruwelijke details.
-- Liefst iets met een verhaal, geen droge feitjes.
-- Opbouw: het verhaal (±150 woorden), plus "Nu nog te merken" (wat je er vandaag nog van merkt),
-  plus "Wist je dat?" (één verrassend detail), plus een historische foto (via Wikipedia).
-- Wissel periode en soort af: niet twee dagen achter elkaar dezelfde periode.
+Wissel periode en soort verhaal af: niet twee dagen achter elkaar dezelfde periode.
+Mix van grote, bekende momenten en minder bekende gebeurtenissen.
+
+Periodes en wat daarbinnen het meest interesseert:
+- Oudheid & Middeleeuwen: Romeinse Rijk, Grieken & Alexander de Grote, Vikingen & ridders,
+  grote rijken buiten Europa (Mongolen, Ottomanen, Egypte).
+- Gouden Eeuw & VOC: de VOC als bedrijf (eerste aandelen, winsten, handelsposten), zeeslagen
+  en ontdekkers (De Ruyter, Tasman, Barentsz), Hoorn en Enkhuizen als VOC-steden (Coen,
+  Schouten), en ook de schaduwkant (slavenhandel, geweld in de koloniën).
+- Eerste Wereldoorlog: loopgraven en veldslagen (Somme, Verdun, Ieper), nieuwe wapens (gas,
+  tanks, vliegtuigen, U-boten), hoe het begon en eindigde (Sarajevo, wapenstilstand, Versailles).
+- Tweede Wereldoorlog: vooral het oorlogsverloop. Grote veldslagen (Stalingrad, D-Day, Midway,
+  Ardennen), leiders en hun beslissingen, Nederland in de oorlog (mei '40, Hongerwinter,
+  Market Garden). Holocaust en daders alleen af en toe, zonder gruwelijke details.
+- Koude Oorlog: ruimtevaartrace, crises en atoomdreiging (Cubacrisis, Berlijnse Muur), val van
+  de Sovjet-Unie 1989-1991. Spionage minder.
+
+Soorten verhalen (alle welkom):
+- Machthebbers: opkomst naar de macht, val en ondergang, moorden en staatsgrepen, grote
+  veroveraars (Alexander, Napoleon, Dzjengis Khan).
+- Ondernemers & bedrijven: oprichting van grote merken, beurscrashes en bubbels (tulpenmanie,
+  1929, dotcom), grote fortuinen (Rockefeller, Carnegie, Rothschild), faillissementen en schandalen.
+- Uitvindingen & wetenschap: ruimtevaart, computers en internet, vervoer (auto, vliegtuig,
+  stoommachine), medische doorbraken.
+
+Overig:
+- Vooral wereldgeschiedenis. Nederland af en toe; Hoorn/Enkhuizen/West-Friesland mag als het past.
+- Toon: zakelijk en feitelijk, zoals een goede encyclopedie. Geen opgeklopte spanning.
+- Opbouw: het verhaal (±150 woorden), "Nu nog te merken" (wat je er vandaag nog van merkt),
+  "Wist je dat?" (één verrassend detail) en een historische foto (via Wikipedia).
+- Geweld en oorlog mogen, maar zonder gruwelijke details.
 - Geen herhaling van een gebeurtenis die de afgelopen 14 dagen al op de pagina stond.
