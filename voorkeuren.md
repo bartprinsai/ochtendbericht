@@ -24,6 +24,10 @@ Ze gebruiken geen openbaar vervoer.
   Kleinere productnieuwtjes en updates niet.
 - Wetenschap en gezondheid: grote doorbraken en onderzoek met gevolgen voor het dagelijks leven
   (medisch, voeding, klimaat, ruimtevaart). Rubriek "Wetenschap & gezondheid".
+- Sport (rubriek "Sport"): alleen herenvoetbal, en alleen deze momenten:
+  de landskampioen in Nederland, Duitsland, Frankrijk, Engeland, Italië en Spanje,
+  en de winnaar van het WK, het EK en de Champions League. Eén kort bericht met wie er won.
+  Geen gewone uitslagen, geen transfers of geruchten, geen ophef. Op andere dagen blijft de rubriek leeg.
 - Geschiedenis en WOII (nieuws, los van Op deze dag): alleen als er echt iets is (vondst, onderzoek,
   herdenking), max 1 bericht.
 
@@ -41,7 +45,7 @@ geweld of oorlog, dan kort en zakelijk, zonder details over slachtoffers of gewe
 - Asiel, opvang van asielzoekers, migratie.
 - Koningshuis en royalty-nieuws (staatsbezoeken, optredens, verjaardagen).
 - Showbizz, BN'ers, roddels.
-- Sport, in welke vorm dan ook (uitslagen, toernooien, transfers, sporters).
+- Andere sport dan de voetbalmomenten onder "Krijgt voorrang" (uitslagen, toernooien, transfers, sporters).
 - "Haags gedoe": ruzies, peilingen, wie-zei-wat, interne partijkwesties.
 - Debatten en begrotingsbehandelingen in de Tweede Kamer of de gemeenteraad. Alleen een definitief
   besluit of een maatregel die nu ingaat mag erin, en alleen als het de lezers direct raakt.
