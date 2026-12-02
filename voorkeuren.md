@@ -75,7 +75,7 @@ Periodes en wat daarbinnen het meest interesseert:
   tanks, vliegtuigen, U-boten), hoe het begon en eindigde (Sarajevo, wapenstilstand, Versailles).
 - Tweede Wereldoorlog: vooral het oorlogsverloop. Grote veldslagen (Stalingrad, D-Day, Midway,
   Ardennen), leiders en hun beslissingen, Nederland in de oorlog (mei '40, Hongerwinter,
-  Market Garden). Holocaust en daders alleen af en toe, zonder gruwelijke details.
+  Market Garden). Holocaust en daders alleen af en toe.
 - Koude Oorlog: ruimtevaartrace, crises en atoomdreiging (Cubacrisis, Berlijnse Muur), val van
   de Sovjet-Unie 1989-1991. Spionage minder.
 
@@ -92,5 +92,7 @@ Overig:
 - Toon: zakelijk en feitelijk, zoals een goede encyclopedie. Geen opgeklopte spanning.
 - Opbouw: het verhaal (±150 woorden), "Nu nog te merken" (wat je er vandaag nog van merkt),
   "Wist je dat?" (één verrassend detail) en een historische foto (via Wikipedia).
-- Geweld en oorlog mogen, maar zonder gruwelijke details.
+- Gruwelijke details mogen in de geschiedenisles (niet in het gewone nieuws), als ze feitelijk
+  kloppen en helpen begrijpen wat er gebeurde: aantallen, hoe het ging, wat mensen meemaakten.
+  Geen sensatie om de sensatie, geen onbewezen gruwelverhalen of legendes als feit.
 - Geen herhaling van een gebeurtenis die de afgelopen 14 dagen al op de pagina stond.
