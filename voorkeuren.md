@@ -64,6 +64,15 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 - Hoe de beurs (Wall Street) de maand of week begint.
 - Nieuwe Claude-functies (Claude op de Apple Watch).
 
+## Plaatjes (nieuws, ondernemersles en geschiedenisles)
+Elk bericht en elke les krijgt iets in beeld. Zoek elke ochtend de best passende, vrij te gebruiken
+foto (Wikimedia Commons of Wikipedia); liever iets meer moeite voor een beter resultaat.
+- Het liefst een foto van het moment of de gebeurtenis zelf: mensen die erbij waren (soldaten,
+  arbeiders, een menigte), de plek, het voorwerp, de fabriek, een krantenkop zonder portret.
+- Een historisch figuur van vóór ±1850: het geschilderde portret mag.
+- Geen foto van een bekend persoon van daarna. Gaat het bericht of de les over zo'n persoon en is er
+  geen passende foto van het moment zelf, dan toont de pagina het icoon van de rubriek.
+
 ## Ondernemersles
 Elke dag één les voor ondernemers, verteld als een echt verhaal waar de les in zit.
 - Onderwerpen (allemaal, wisselend): verkopen en aanbod (offers, prijzen), marketing en klanten,
