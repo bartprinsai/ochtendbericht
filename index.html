@@ -232,7 +232,7 @@ function histImg(h){
     f.querySelector('img').onerror=()=>{f.hidden=true};f.hidden=false;return;
   }
   let lang='',title='';
-  const src=h.wiki?('https://en.wikipedia.org/wiki/'+h.wiki):((h.sources||[]).map(x=>x.url).find(u=>/^https:\/\/[a-z]+\.wikipedia\.org\/wiki\//.test(u))||'');
+  const src=h.wiki?('https://en.wikipedia.org/wiki/'+h.wiki):'';
   const m=src.match(/^https:\/\/([a-z]+)\.wikipedia\.org\/wiki\/([^#?]+)/);if(!m)return;
   lang=m[1];title=m[2];
   fetch('https://'+lang+'.wikipedia.org/api/rest_v1/page/summary/'+title).then(r=>r.ok?r.json():null).then(j=>{
