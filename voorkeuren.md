@@ -95,4 +95,5 @@ Overig:
 - Gruwelijke details mogen in de geschiedenisles (niet in het gewone nieuws), als ze feitelijk
   kloppen en helpen begrijpen wat er gebeurde: aantallen, hoe het ging, wat mensen meemaakten.
   Geen sensatie om de sensatie, geen onbewezen gruwelverhalen of legendes als feit.
+- Historische foto's van slachtoffers of oorlogsleed mogen ook. Kies het onderwerp niet om de foto te vermijden.
 - Geen herhaling van een gebeurtenis die de afgelopen 14 dagen al op de pagina stond.
