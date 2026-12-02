@@ -87,7 +87,8 @@ article p{margin:0 0 10px}
 .mk{display:grid;gap:16px}
 .mk-st{grid-column:1/-1;order:9;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .mk-st div{background:var(--band);border-radius:10px;padding:8px 10px;font:400 12.5px/1.35 "Public Sans",system-ui,sans-serif;color:var(--soft)}
-.mk-st b{display:block;color:var(--ink);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mk-st b{display:block;color:var(--ink);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums}
+.mk-st b span{white-space:nowrap}
 .d5-l{position:relative;height:18px;margin-top:2px;font:400 12.5px/1.3 "Public Sans",system-ui,sans-serif;color:var(--soft)}
 .d5-l span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
 .mk-row+.mk-row{border-top:1px solid var(--line);padding-top:16px}
@@ -281,7 +282,7 @@ function drawMk(){
       return '<div class="mk-row"><div class="mk-n">'+esc(f.ticker)+'<small>'+esc(f.naam)+'</small></div>'
        +'<div><div class="mk-p">€ '+eur(f.koers)+'</div><div class="mk-c">'+(pc==null?'':arrow(pc)+eur(Math.abs(pc))+'% vandaag')+'</div></div>'
        +(range==='1d'?'<div style="grid-column:1/-1">'+intraChart(f)+dayBar(f)+'</div>':'<div style="grid-column:1/-1">'+chart5(f)+'</div>')
-       +'<div class="mk-st">'+(f.l30!=null?'<div><span>30 dagen</span><b>€ '+eur(f.l30)+' – € '+eur(f.h30)+'</b></div>':'')+(f.l52!=null?'<div><span>52 weken</span><b>€ '+eur(f.l52)+' – € '+eur(f.h52)+'</b></div>':'')+'</div>'
+       +'<div class="mk-st">'+(f.l30!=null?'<div><span>30 dagen</span><b><span>€ '+eur(f.l30)+' –</span> <span>€ '+eur(f.h30)+'</span></b></div>':'')+(f.l52!=null?'<div><span>52 weken</span><b><span>€ '+eur(f.l52)+' –</span> <span>€ '+eur(f.h52)+'</span></b></div>':'')+'</div>'
        +'<div class="mk-meta"><span>'+(range==='1d'?(f.vorige_slot?'Vorige slot € '+eur(f.vorige_slot):''):(((range==='5d'&&f._per5!=null)?f._per5:per)==null?'':lbl+' '+arrow((range==='5d'&&f._per5!=null)?f._per5:per)+eur(Math.abs((range==='5d'&&f._per5!=null)?f._per5:per))+'%'))+'</span><span>'+(f.tijd?t.toLocaleString('nl-NL',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'}):'')+'</span></div></div>';
     }).join('')+'</div>';
   el.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{range=b.dataset.r;try{localStorage.setItem('ob-range',range)}catch(e){};drawMk()});
@@ -328,7 +329,9 @@ function chart5(f){
     const rows=intraAll.filter(r=>Math.floor(r[0]/1e4)===dn&&r[col]>0);
     ticks.push([pts.length,d]);
     if(rows.length){
-      const h={};for(const r of rows){h[Math.floor(r[0]%1e4/100)]=r[col]/100;}
+      const prev=(f.reeks||[]).filter(x=>x[0]<d).slice(-1)[0];let fresh=false;const h={};
+      for(const r of rows){const m=Math.floor(r[0]%1e4/100)*60+r[0]%100,v=r[col]/100;
+        if(!fresh&&m<600&&prev&&Math.abs(v-prev[1])<0.005)continue;fresh=true;h[Math.floor(m/60)]=v;}
       Object.keys(h).map(Number).sort((a,b)=>a-b).forEach(k=>pts.push(h[k]));
       const sl=(f.reeks||[]).find(x=>x[0]===d);if(sl&&d!==days[days.length-1])pts.push(sl[1]);
     }else{const sl=(f.reeks||[]).find(x=>x[0]===d);if(sl)pts.push(sl[1]);}
@@ -345,7 +348,11 @@ function chart5(f){
 }
 function intraChart(f){
   if(!intra||!f.tijd||intra.dag!==f.tijd.slice(0,10))return '';
-  const q={};for(const p of intra.pts){if(p[f.ticker]>0)q[Math.floor(p.m/15)*15]=p[f.ticker];}
+  const q={};let fresh=false;
+  for(const p of intra.pts){const v=p[f.ticker];if(!(v>0))continue;
+    // de eerste metingen na opening zijn vaak nog de slotkoers van gisteren (vertraging): overslaan
+    if(!fresh&&p.m<600&&f.vorige_slot&&Math.abs(v-f.vorige_slot)<0.005)continue;fresh=true;
+    q[Math.floor(p.m/15)*15]=v;}
   const pts=Object.keys(q).map(Number).sort((a,b)=>a-b).map(m=>[m,q[m]]);
   if(pts.length<2)return '';
   const W=300,H=64,pad=4,m0=540,m1=1065;
