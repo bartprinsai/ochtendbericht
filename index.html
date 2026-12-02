@@ -61,6 +61,13 @@ article p{margin:0 0 10px}
 .biz{margin:28px 0 0;padding:18px 18px 8px;border:1px solid var(--line);border-radius:12px}
 .biz .who{font:700 13px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin:12px 0 2px}
 .biz .les{border-left:4px solid var(--ink);padding:2px 0 2px 12px;margin:4px 0 12px;font-weight:600}
+.thumb{float:right;width:88px;height:88px;margin:4px 0 8px 14px;border-radius:10px;overflow:hidden;background:var(--band)}
+.thumb img,.wfig img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.thumb.logo img,.wfig.logo img{object-fit:contain;padding:8px;box-sizing:border-box;background:#fff}
+article::after{content:"";display:block;clear:both}
+.wfig{margin:4px 0 14px}
+.wfig img{height:200px;border-radius:10px;background:var(--band)}
+.wfig figcaption,.thumb-cap{font:400 12.5px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin-top:6px}
 .brief{background:var(--band);border-radius:12px;padding:18px 18px 12px;margin:28px 0 0}
 .brief ul{margin:12px 0 0;padding-left:20px}
 .brief li{margin:0 0 8px}
@@ -200,6 +207,24 @@ function histMap(p){
   return '<div class="map"><iframe loading="lazy" title="Kaart: '+esc(p.name||'')+'" src="https://www.openstreetmap.org/export/embed.html?bbox='+bb+'&amp;layer=mapnik&amp;marker='+lat.toFixed(4)+','+lon.toFixed(4)+'"></iframe>'
     +'<div><span>📍 '+esc(p.name||'')+'</span><a href="https://www.openstreetmap.org/?mlat='+lat.toFixed(4)+'&amp;mlon='+lon.toFixed(4)+'#map='+z+'/'+lat.toFixed(4)+'/'+lon.toFixed(4)+'" target="_blank" rel="noopener">Grotere kaart ↗</a></div></div>';
 }
+function wikiImgs(){
+  document.querySelectorAll('[data-wiki]').forEach(el=>{
+    const t=el.dataset.wiki;if(!t)return;
+    fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t.replace(/ /g,'_')).replace(/%2F/g,'/')).then(r=>r.ok?r.json():null).then(j=>{
+      const im=j&&(j.thumbnail||j.originalimage);if(!im)return;
+      const big=el.tagName==='FIGURE',w=big?960:330;
+      const o=j.originalimage;
+      const url=(o&&o.width<=w)?o.source:im.source.replace(/\/(\d+)px-/,'/'+w+'px-');
+      const logo=/logo|\.svg/i.test(im.source);
+      el.classList.toggle('logo',logo);
+      const page='https://en.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_'));
+      el.innerHTML='<img src="'+esc(url)+'" alt="'+esc(el.dataset.alt||'')+'" loading="lazy">'+(big?'<figcaption>Beeld: <a href="'+esc(page)+'" target="_blank" rel="noopener" style="color:inherit">Wikipedia</a></figcaption>':'');
+      const img=el.querySelector('img');let tried=false;
+      img.onerror=()=>{if(!tried&&im.source!==url){tried=true;img.src=im.source}else el.hidden=true};
+      el.hidden=false;
+    }).catch(()=>{});
+  });
+}
 function histImg(h){
   let lang='',title='';
   const src=h.wiki?('https://en.wikipedia.org/wiki/'+h.wiki):((h.sources||[]).map(x=>x.url).find(u=>/^https:\/\/[a-z]+\.wikipedia\.org\/wiki\//.test(u))||'');
@@ -234,12 +259,12 @@ function render(idx){
   $('main').innerHTML=(today.length?'<div class="today" id="vandaag"><h2>Vandaag gebeurt er</h2><ol>'+today.map(t=>'<li><time>'+esc(t.time||'Hele dag')+'</time><span>'+esc(t.text)+(t.source&&/^https:\/\//.test(t.source.url)?' <a href="'+esc(t.source.url)+'" target="_blank" rel="noopener" class="ui" style="font-size:13px">'+esc(t.source.name)+' ↗</a>':'')+'</span></li>').join('')+'</ol></div>':'')
     +(idx===0?'<div class="card" id="weer" hidden></div><div class="card" id="verkeer" hidden></div><div class="card" id="koersen" hidden></div>':'')
     +groups.map(g=>'<section id="'+slug(g.t)+'"><h2>'+esc(g.t)+'</h2>'+g.items.map(i=>
-      '<article><h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'
+      '<article>'+(i.wiki?'<div class="thumb" data-wiki="'+esc(i.wiki)+'" data-alt="'+esc(i.title)+'" hidden></div>':'')+'<h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'
       +(i.why?'<p class="why">'+esc(i.why)+'</p>':'')
       +'<div class="src ui">'+(i.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article>'
     ).join('')+'</section>').join('')
     +(biz?'<section class="biz" id="ondernemersles"><h2>Ondernemersles</h2>'+(biz.who?'<div class="who">'+esc(biz.who)+'</div>':'')
-      +'<article style="border:0;padding-top:4px"><h3>'+esc(biz.title)+'</h3>'+String(biz.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
+      +'<article style="border:0;padding-top:4px"><h3>'+esc(biz.title)+'</h3>'+(biz.wiki?'<figure class="wfig" data-wiki="'+esc(biz.wiki)+'" data-alt="'+esc(biz.title)+'" hidden></figure>':'')+String(biz.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
       +(biz.lesson?'<p class="les"><span class="lbl" style="font:700 12px/1.4 \'Public Sans\',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);display:block">De les</span>'+esc(biz.lesson)+'</p>':'')
       +'<div class="src ui">'+(biz.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article></section>':'')
     +(hist?'<section class="hist" id="op-deze-dag"><h2>Op deze dag</h2><div class="yr"><b>'+(+hist.year<0?esc(-hist.year)+' v.Chr.':esc(hist.year))+'</b>'+(+hist.year?(+day.date.slice(0,4)-hist.year-(+hist.year<0?1:0))+' jaar geleden':'')+'</div>'
@@ -259,6 +284,7 @@ function render(idx){
   watch();
   if(idx===0){drawWx();drawVk();drawMk();}
   if(hist)histImg(hist);
+  wikiImgs();
 }
 
 function go(i){if(i<0||i>=days.length)return;render(i);window.scrollTo({top:0});try{history.replaceState(null,'',i?'#'+days[i].date:location.pathname)}catch(e){}}
