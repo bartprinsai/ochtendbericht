@@ -75,6 +75,8 @@ vrij te gebruiken foto (Wikimedia Commons of Wikipedia); liever iets meer moeite
   persoon, kies dan de best passende foto van het moment, de plek of de organisatie eromheen
   (bv. bij Buffett de aandeelhoudersvergadering van Berkshire).
 - Geen door AI gemaakte afbeeldingen.
+- Eerst het onderwerp en de tekst, daarna pas de foto. Kies of verander nooit een bericht, les of
+  formulering omdat er een betere foto bij past.
 
 ## Ondernemersles
 Elke dag één les voor ondernemers, verteld als een echt verhaal waar de les in zit.
