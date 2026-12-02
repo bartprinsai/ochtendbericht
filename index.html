@@ -69,6 +69,16 @@ article p{margin:0 0 10px}
 .today a{color:var(--acc)}
 .card{margin:16px 0 0;padding:16px 18px;border:1px solid var(--line);border-radius:12px}
 .card h2{margin-bottom:12px}
+.vk{list-style:none;margin:0;padding:0}
+.vk li{padding:10px 0;border-top:1px solid var(--line)}
+.vk li:first-child{border-top:0;padding-top:0}
+.vk .t{font:700 15px/1.35 "Public Sans",system-ui,sans-serif;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.vk .rd{font:700 12px/1 "Public Sans",system-ui,sans-serif;border:1.5px solid var(--ink);border-radius:5px;padding:3px 5px}
+.vk .w{font:400 14px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin-top:3px}
+.vk .d{font:600 14px/1.4 "Public Sans",system-ui,sans-serif;margin-top:3px;font-variant-numeric:tabular-nums}
+.vk-ok{font:600 15px/1.4 "Public Sans",system-ui,sans-serif;margin:0}
+.vk-meta{font:400 12.5px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin:10px 0 0}
+
 .wx-now{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}
 .wx-now svg{width:52px;height:52px;grid-row:span 2}
 .wx-t{font:800 40px/1 "Newsreader",Georgia,serif;font-variant-numeric:tabular-nums}
@@ -217,7 +227,7 @@ function render(idx){
     +(brief.length?'<a href="#kort-gemeld">Kort gemeld <span>'+brief.length+'</span></a>':'');
   const prev=days[idx+1],next=days[idx-1];
   $('main').innerHTML=(today.length?'<div class="today" id="vandaag"><h2>Vandaag gebeurt er</h2><ol>'+today.map(t=>'<li><time>'+esc(t.time||'Hele dag')+'</time><span>'+esc(t.text)+(t.source&&/^https:\/\//.test(t.source.url)?' <a href="'+esc(t.source.url)+'" target="_blank" rel="noopener" class="ui" style="font-size:13px">'+esc(t.source.name)+' ↗</a>':'')+'</span></li>').join('')+'</ol></div>':'')
-    +(idx===0?'<div class="card" id="weer" hidden></div><div class="card" id="koersen" hidden></div>':'')
+    +(idx===0?'<div class="card" id="weer" hidden></div><div class="card" id="verkeer" hidden></div><div class="card" id="koersen" hidden></div>':'')
     +groups.map(g=>'<section id="'+slug(g.t)+'"><h2>'+esc(g.t)+'</h2>'+g.items.map(i=>
       '<article><h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'
       +(i.why?'<p class="why">'+esc(i.why)+'</p>':'')
@@ -238,7 +248,7 @@ function render(idx){
   $('next').onclick=()=>go(cur-1);
   $('top').onclick=()=>window.scrollTo({top:0});
   watch();
-  if(idx===0){drawWx();drawMk();}
+  if(idx===0){drawWx();drawVk();drawMk();}
   if(hist)histImg(hist);
 }
 
@@ -488,7 +498,37 @@ function loadCsv(){
     if(cur===0)drawMk();
   }).catch(()=>{});
 }
-loadWx();loadMk();loadIntra();
+// ---------- Verkeer naar Lelystad (via eigen Google-script + TomTom) ----------
+let vk=null;
+const vkTijd=()=>{const n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes();return d>=1&&d<=5&&m>=360&&m<=570};
+const VK_SOORT={1:'Ongeluk',2:'Mist',3:'Gevaarlijke situatie',4:'Regen',5:'Gladheid',6:'File',7:'Rijstrook dicht',8:'Weg afgesloten',9:'Werkzaamheden',10:'Harde wind',11:'Wateroverlast',14:'Pechgeval'};
+const VK_ERNST={1:'kleine vertraging',2:'vertraging',3:'flinke vertraging',4:'afgesloten'};
+function drawVk(){
+  const el=$('verkeer');if(!el)return;
+  if(!vkTijd()||!vk||!vk.actief){el.hidden=true;return}
+  const m=vk.meldingen||[];
+  el.innerHTML='<h2>Verkeer naar '+esc(vk.naar||'Lelystad')+'</h2>'
+   +(m.length?'<ul class="vk">'+m.map(x=>{
+      const soort=VK_SOORT[x.soort]||'Melding',det=[];
+      if(x.min>0)det.push('+'+x.min+' min');
+      if(x.km>0)det.push(String(x.km).replace('.',',')+' km');
+      if(VK_ERNST[x.ernst]&&!(x.ernst===4&&x.soort===8))det.push(VK_ERNST[x.ernst]);
+      const waar=[x.van,x.naar].filter(Boolean).join(' → ');
+      return '<li><div class="t">'+(x.weg?'<span class="rd">'+esc(x.weg)+'</span>':'')+'<span>'+esc(soort)+'</span></div>'
+        +(waar?'<div class="w">'+esc(waar)+'</div>':'')
+        +(x.tekst&&x.tekst.toLowerCase()!==soort.toLowerCase()?'<div class="w">'+esc(x.tekst)+'</div>':'')
+        +(det.length?'<div class="d">'+esc(det.join(' · '))+'</div>':'')+'</li>'}).join('')+'</ul>'
+     :'<p class="vk-ok">✓ Geen meldingen op de route</p>')
+   +'<p class="vk-meta">'+esc((vk.van||'Hoogkarspel')+' → '+(vk.naar||'Lelystad'))+' · bijgewerkt '+esc(vk.bijgewerkt||'')+' · bron: TomTom</p>';
+  el.hidden=false;
+}
+function loadVk(){
+  if(!API_URL||!vkTijd()){vk=null;if(cur===0)drawVk();return}
+  fetch(API_URL+(API_URL.includes('?')?'&':'?')+'v=verkeer&t='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(j=>{vk=j;if(cur===0)drawVk()}).catch(()=>{});
+}
+setInterval(loadVk,5*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadVk()});
+loadWx();loadVk();loadMk();loadIntra();
 
 fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
   days=(j.days||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
