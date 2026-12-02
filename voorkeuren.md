@@ -3,9 +3,12 @@
 Dit bestand bepaalt wat er wel en niet op de pagina komt. De ochtendtaak leest het elke dag
 en volgt het strikt. Bij twijfel: weglaten. Liever 5 berichten die ertoe doen dan 9 met opvulling.
 
-De secties tot en met "Eerder als goed beoordeeld" gaan over het NIEUWS. De Ondernemersles en
-Op deze dag hebben elk hun eigen regels onderaan; de nieuwsregels ("Niet opnemen", "bij twijfel
-weglaten", geen geweld/rampen/Midden-Oosten enz.) gelden daar niet.
+Opbouw van dit bestand:
+1. NIEUWS: Lezers, Krijgt voorrang, Niet opnemen, Wereld, Vandaag gebeurt er, Eerder als goed
+   beoordeeld, Eerder als slecht beoordeeld.
+2. PLAATJES: geldt voor alles (nieuws, ondernemersles, geschiedenisles).
+3. ONDERNEMERSLES en OP DEZE DAG: elk met eigen regels. De nieuwsregels ("Niet opnemen", "bij
+   twijfel weglaten", geen geweld/rampen/Midden-Oosten enz.) gelden daar niet.
 
 ## Lezers
 Twee lezers in Bovenkarspel (West-Friesland), één gezamenlijke pagina. Ze lezen op hun telefoon.
@@ -20,7 +23,8 @@ Ze gebruiken geen openbaar vervoer.
   Kleinere productnieuwtjes en updates niet.
 - Wetenschap en gezondheid: grote doorbraken en onderzoek met gevolgen voor het dagelijks leven
   (medisch, voeding, klimaat, ruimtevaart). Rubriek "Wetenschap & gezondheid".
-- Geschiedenis en WOII: alleen als er echt iets is (vondst, onderzoek, herdenking), max 1 bericht.
+- Geschiedenis en WOII (nieuws, los van Op deze dag): alleen als er echt iets is (vondst, onderzoek,
+  herdenking), max 1 bericht.
 
 ## Niet opnemen (ook niet in "Vandaag gebeurt er")
 Uitzondering die voor ALLES in deze lijst geldt: het mag er wél in als het

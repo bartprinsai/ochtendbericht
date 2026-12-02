@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-02",
-      "intro": "Beleggingslegende Warren Buffett is op 96-jarige leeftijd overleden, Wall Street begint december met winst dankzij chip- en AI-aandelen, en Claude werkt nu ook op de Apple Watch.",
+      "intro": "Beleggingslegende Warren Buffett is op 96-jarige leeftijd overleden, en Wall Street begint december met winst dankzij chip- en AI-aandelen.",
       "today": [],
       "items": [
         {
@@ -30,7 +30,7 @@
           "topic": "Economie & geld",
           "title": "Wall Street begint december met winst",
           "text": "Na een zwakke novembermaand sloten de Amerikaanse beurzen dinsdag hoger. De S&P 500 won 0,8 procent tot ongeveer 7.405 punten, de Nasdaq 1,3 procent en de Dow Jones 0,2 procent. Chip- en AI-aandelen leidden het herstel. Sterke cijfers over de industrie en het aantal vacatures wijzen op een stevige economie, waardoor de Fed voorzichtig kan blijven met renteverlagingen.",
-          "why": "",
+          "why": "Goed nieuws voor VUSA, dat de S&P 500 volgt; ook VWRL profiteert, want Amerikaanse aandelen zijn zo'n 60 procent van dat fonds.",
           "sources": [
             {
               "name": "The Motley Fool",
@@ -40,22 +40,6 @@
           "wiki": "New_York_Stock_Exchange",
           "img": {
             "commons": "File:New York Stock Exchange trading floor on Wall Street, New York, New York LCCN2011634218.tif"
-          }
-        },
-        {
-          "topic": "Tech & AI",
-          "title": "Claude nu ook op de Apple Watch",
-          "text": "Anthropic heeft een eigen Claude-app voor de Apple Watch uitgebracht waarmee je met de AI-assistent kunt praten. De app werkt met alle abonnementen en vraagt om watchOS 26 en een gekoppelde iPhone met de nieuwste Claude-app. Gebruikers kunnen onder meer taal, stem en toegang tot agenda, herinneringen en locatie instellen.",
-          "why": "",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
-            }
-          ],
-          "wiki": "Apple_Watch",
-          "img": {
-            "commons": "File:Black Apple Watch on my wrist -jcutrer (35908678402).jpg"
           }
         }
       ],
