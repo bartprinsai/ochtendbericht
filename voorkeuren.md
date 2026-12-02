@@ -69,6 +69,11 @@ van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) to
 - Favoriet: Eerste en Tweede Wereldoorlog, samen ongeveer 2 keer per week (kijk in news.json naar
   de afgelopen 7 dagen). Wijk daar gerust van af: vallen er die week veel grote WO-datums, dan
   vaker; is er nauwelijks iets goeds, dan minder en kies je de beste gebeurtenis uit een andere periode.
+- Keerpunten van WOI en WOII (het begin, de omslag of het einde, bv. Pearl Harbor, Midway, Stalingrad,
+  D-Day, Hiroshima, de wapenstilstand van 1918) gaan voor de verdeling: die worden ook gekozen als er
+  die week al 2 WO-lessen waren. Valt er op dezelfde datum een echt grote andere gebeurtenis (bv.
+  Tiananmen 1989 tegenover Midway 1942), weeg dan af welke het belangrijkst is. Voor keerpunten in
+  andere oorlogen (Waterloo, Austerlitz e.d.) geldt deze voorrang niet: die worden normaal afgewogen.
 - De andere dagen: wissel zo breed mogelijk af tussen tijdperken, werelddelen en soorten verhalen.
   Niet twee dagen achter elkaar dezelfde periode.
 - Mix van grote, bekende momenten en minder bekende gebeurtenissen.
