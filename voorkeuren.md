@@ -121,11 +121,8 @@ van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) to
 - Gruwelijke details mogen (niet in het gewone nieuws), als ze feitelijk kloppen en helpen
   begrijpen wat er gebeurde. Geen sensatie om de sensatie, geen legendes of onbewezen
   gruwelverhalen als feit.
-- Historische foto's van slachtoffers of oorlogsleed mogen ook. Kies het onderwerp niet om de foto te vermijden.
-- Opbouw: het verhaal (±200 woorden; 150 bij een klein onderwerp, tot 250 bij een groot), "Nu nog te merken", "Wist je dat?" (één verrassend detail),
-  een historische foto (via Wikipedia) en een kaartje als de plek ertoe doet.
+- Opbouw: het verhaal (±200 woorden; 150 bij een klein onderwerp, tot 250 bij een groot), "Nu nog te merken", "Wist je dat?" (één verrassend detail)
+  en een kaartje als de plek ertoe doet.
 - Geen 'wat als'-speculatie, geen reeksen over meerdere dagen, geen quiz, geen lees-/kijktips.
 - Geen gebeurtenis die al in archief.json staat (dus ook volgend jaar op dezelfde datum niet nog eens).
-- Een gebeurtenis zonder eigen Wikipedia-artikel mag ook: dan een foto van de hoofdpersoon, het schip
-  of de plek, en anders zonder foto. Het verhaal gaat voor de foto.
 - De nieuwsrubriek "Geschiedenis" (nieuws over geschiedenis, zoals vondsten) staat hier los van.

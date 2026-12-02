@@ -200,27 +200,6 @@ function histMap(p){
   return '<div class="map"><iframe loading="lazy" title="Kaart: '+esc(p.name||'')+'" src="https://www.openstreetmap.org/export/embed.html?bbox='+bb+'&amp;layer=mapnik&amp;marker='+lat.toFixed(4)+','+lon.toFixed(4)+'"></iframe>'
     +'<div><span>📍 '+esc(p.name||'')+'</span><a href="https://www.openstreetmap.org/?mlat='+lat.toFixed(4)+'&amp;mlon='+lon.toFixed(4)+'#map='+z+'/'+lat.toFixed(4)+'/'+lon.toFixed(4)+'" target="_blank" rel="noopener">Grotere kaart ↗</a></div></div>';
 }
-function histImg(h){
-  if(h.img&&/^https:\/\/upload\.wikimedia\.org\//.test(h.img.url||'')){
-    const f=document.getElementById('hist-img');if(!f)return;
-    f.innerHTML='<img src="'+esc(h.img.url)+'" alt="'+esc(h.title)+'" loading="lazy"><figcaption>Beeld: '+(h.img.page?'<a href="'+esc(h.img.page)+'" target="_blank" rel="noopener">':'')+esc(h.img.credit||'Wikimedia Commons')+(h.img.page?'</a>':'')+'</figcaption>';
-    f.querySelector('img').onerror=()=>{f.hidden=true};f.hidden=false;return;
-  }
-  let lang='',title='';
-  const src=h.wiki?('https://en.wikipedia.org/wiki/'+h.wiki):((h.sources||[]).map(x=>x.url).find(u=>/^https:\/\/[a-z]+\.wikipedia\.org\/wiki\//.test(u))||'');
-  const m=src.match(/^https:\/\/([a-z]+)\.wikipedia\.org\/wiki\/([^#?]+)/);if(!m)return;
-  lang=m[1];title=m[2];
-  fetch('https://'+lang+'.wikipedia.org/api/rest_v1/page/summary/'+title).then(r=>r.ok?r.json():null).then(j=>{
-    const im=j&&(j.thumbnail||j.originalimage);const f=document.getElementById('hist-img');
-    if(!im||!f)return;
-    const url=(j.originalimage&&j.originalimage.width<=1280?j.originalimage.source:im.source.replace(/\/(\d+)px-/,'/960px-'));
-    f.innerHTML='<img src="'+esc(url)+'" alt="'+esc(h.title)+'" loading="lazy"><figcaption>Beeld: <a href="'+esc(src)+'" target="_blank" rel="noopener">Wikipedia</a></figcaption>';
-    const el=f.querySelector('img');let tried=false;
-    el.onerror=()=>{if(!tried&&im.source!==url){tried=true;el.src=im.source}else f.hidden=true};
-    f.hidden=false;
-  }).catch(()=>{});
-}
-
 function render(idx){
   cur=idx;const day=days[idx];
   if(!day){$('main').innerHTML='<p class="state">Er is nog geen nieuws voor deze dag.</p>';return}
@@ -248,7 +227,7 @@ function render(idx){
       +(biz.lesson?'<p class="les"><span class="lbl" style="font:700 12px/1.4 \'Public Sans\',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);display:block">De les</span>'+esc(biz.lesson)+'</p>':'')
       +'<div class="src ui">'+(biz.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article></section>':'')
     +(hist?'<section class="hist" id="op-deze-dag"><h2>Op deze dag</h2><div class="yr"><b>'+(+hist.year<0?esc(-hist.year)+' v.Chr.':esc(hist.year))+'</b>'+(+hist.year?(+day.date.slice(0,4)-hist.year-(+hist.year<0?1:0))+' jaar geleden':'')+'</div>'
-      +'<article style="border:0;padding-top:4px"><h3>'+esc(hist.title)+'</h3><figure id="hist-img" hidden></figure>'+String(hist.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
+      +'<article style="border:0;padding-top:4px"><h3>'+esc(hist.title)+'</h3>'+String(hist.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
       +histMap(hist.place)
       +(hist.now?'<div class="box"><span class="lbl">Nu nog te merken</span><p>'+esc(hist.now)+'</p></div>':'')
       +(hist.fact?'<div class="box"><span class="lbl">Wist je dat?</span><p>'+esc(hist.fact)+'</p></div>':'')
@@ -263,7 +242,6 @@ function render(idx){
   $('top').onclick=()=>window.scrollTo({top:0});
   watch();
   if(idx===0){drawWx();drawVk();drawMk();}
-  if(hist)histImg(hist);
 }
 
 function go(i){if(i<0||i>=days.length)return;render(i);window.scrollTo({top:0});try{history.replaceState(null,'',i?'#'+days[i].date:location.pathname)}catch(e){}}
