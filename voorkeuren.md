@@ -62,6 +62,8 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 
 ## Op deze dag (geschiedenisles)
 Elke dag één gebeurtenis die op deze kalenderdag plaatsvond, minstens 25 jaar geleden.
+LET OP: de regels hierboven ("Niet opnemen", "bij twijfel weglaten", geen geweld/rampen/Midden-Oosten
+enz.) gelden alleen voor het NIEUWS. Voor de geschiedenisles gelden alleen de regels in deze sectie.
 Het doel is van alles wat leren: de lezers zijn in bijna alle geschiedenis geïnteresseerd,
 van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) tot 25 jaar geleden.
 
@@ -76,9 +78,12 @@ van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) to
   die week al 2 WO-lessen waren. Valt er op dezelfde datum een echt grote andere gebeurtenis (bv.
   Tiananmen 1989 tegenover Midway 1942), weeg dan af welke het belangrijkst is. Voor keerpunten in
   andere oorlogen (Waterloo, Austerlitz e.d.) geldt deze voorrang niet: die worden normaal afgewogen.
+  Een groot keerpunt gaat ook voor de regel 'niet twee dagen achter elkaar dezelfde periode'.
 - De andere dagen: wissel zo breed mogelijk af tussen tijdperken, werelddelen en soorten verhalen.
   Niet twee dagen achter elkaar dezelfde periode.
 - Mix van grote, bekende momenten en minder bekende gebeurtenissen.
+- Twee even goede kandidaten? Dan wint een rond jubileum (precies 50, 75, 100, 150, 200, 250 ... jaar
+  geleden). Noem dat dan ook in de les.
 - Vooral wereldgeschiedenis. Nederland af en toe; Hoorn/Enkhuizen/West-Friesland mag als het past.
 
 ### Wat ze graag lezen (voorbeelden, geen afvinklijst)
