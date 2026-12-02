@@ -226,6 +226,11 @@ function wikiImgs(){
   });
 }
 function histImg(h){
+  if(h.img&&/^https:\/\/upload\.wikimedia\.org\//.test(h.img.url||'')){
+    const f=document.getElementById('hist-img');if(!f)return;
+    f.innerHTML='<img src="'+esc(h.img.url)+'" alt="'+esc(h.title)+'" loading="lazy"><figcaption>Beeld: '+(h.img.page?'<a href="'+esc(h.img.page)+'" target="_blank" rel="noopener">':'')+esc(h.img.credit||'Wikimedia Commons')+(h.img.page?'</a>':'')+'</figcaption>';
+    f.querySelector('img').onerror=()=>{f.hidden=true};f.hidden=false;return;
+  }
   let lang='',title='';
   const src=h.wiki?('https://en.wikipedia.org/wiki/'+h.wiki):((h.sources||[]).map(x=>x.url).find(u=>/^https:\/\/[a-z]+\.wikipedia\.org\/wiki\//.test(u))||'');
   const m=src.match(/^https:\/\/([a-z]+)\.wikipedia\.org\/wiki\/([^#?]+)/);if(!m)return;
