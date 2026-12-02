@@ -70,7 +70,6 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 - Ontwikkelingen bij grote AI-bedrijven.
 - Overlijden van een bekende belegger/zakenman (Warren Buffett, 2 dec 2026).
 - Hoe de beurs (Wall Street) de maand of week begint.
-- Nieuwe Claude-functies (Claude op de Apple Watch).
 
 ## Eerder als slecht beoordeeld (zulke berichten niet meer)
 - Ov-staking en alles met treinen en bussen.
@@ -82,6 +81,7 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 - Drinkwater van PWN een paar euro duurder.
 - Asiel en opvang.
 - Olieprijs omhoog door mijnen bij de Straat van Hormuz.
+- Kleine productnieuwtjes in tech, zoals een nieuwe Claude-app op de Apple Watch.
 
 ## Plaatjes (nieuws, ondernemersles en geschiedenisles)
 ALTIJD een foto bij elk bericht en elke les; geen icoontjes. Zoek elke ochtend de best passende,
