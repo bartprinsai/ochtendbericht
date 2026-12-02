@@ -71,7 +71,8 @@ Elke dag één les voor ondernemers, verteld als een echt verhaal waar de les in
 - Opbouw: het verhaal (±150 woorden, met concrete cijfers) en daarna "De les" in 1 à 2 zinnen.
 - Zakelijk en feitelijk. Alleen gecontroleerde feiten; geen verzonnen anekdotes of citaten.
 - Sluit aan bij het nieuws als dat kan (bv. een ondernemer die in het nieuws is).
-- Geen herhaling van een verhaal of les uit de afgelopen 30 dagen.
+- Geen verhaal dat al in archief.json staat. Dezelfde persoon, hetzelfde bedrijf of boek mag wel
+  terugkomen met een ander verhaal en een andere les, maar niet binnen 30 dagen.
 - De regels voor het nieuws ("Niet opnemen" enz.) gelden hier niet.
 
 ## Op deze dag (geschiedenisles)
@@ -124,7 +125,7 @@ van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) to
 - Opbouw: het verhaal (±200 woorden; 150 bij een klein onderwerp, tot 250 bij een groot), "Nu nog te merken", "Wist je dat?" (één verrassend detail),
   een historische foto (via Wikipedia) en een kaartje als de plek ertoe doet.
 - Geen 'wat als'-speculatie, geen reeksen over meerdere dagen, geen quiz, geen lees-/kijktips.
-- Geen herhaling van een gebeurtenis die de afgelopen 14 dagen al op de pagina stond.
+- Geen gebeurtenis die al in archief.json staat (dus ook volgend jaar op dezelfde datum niet nog eens).
 - Een gebeurtenis zonder eigen Wikipedia-artikel mag ook: dan een foto van de hoofdpersoon, het schip
   of de plek, en anders zonder foto. Het verhaal gaat voor de foto.
 - De nieuwsrubriek "Geschiedenis" (nieuws over geschiedenis, zoals vondsten) staat hier los van.

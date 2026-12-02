@@ -1,0 +1,27 @@
+{
+ "uitleg": "Alle ondernemerslessen en geschiedenislessen die al op de pagina stonden. Wordt elke ochtend aangevuld; nooit inkorten.",
+ "business": [
+  {
+   "date": "2026-12-01",
+   "who": "Pieter Zwart · Coolblue",
+   "title": "Coolblue: van één mp3-winkeltje naar 2,3 miljard"
+  },
+  {
+   "date": "2026-12-02",
+   "who": "Warren Buffett · See's Candies",
+   "title": "Buffett en de snoepwinkel van 25 miljoen"
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-01",
+   "year": 1955,
+   "title": "Rosa Parks blijft zitten"
+  },
+  {
+   "date": "2026-12-02",
+   "year": 1942,
+   "title": "Eerste kettingreactie: het begin van het atoomtijdperk"
+  }
+ ]
+}
