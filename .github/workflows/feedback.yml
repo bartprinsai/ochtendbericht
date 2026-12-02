@@ -1,0 +1,31 @@
+name: Duimpjes ophalen
+
+# Haalt elke nacht de duimpjes (👍/👎) van Bart en Anne op uit het eigen Google-script
+# en zet ze in feedback.json, zodat het ochtendbericht ervan kan leren.
+on:
+  schedule:
+    - cron: '17 3 * * *'      # 04:17 Nederlandse wintertijd, ruim voor het ochtendbericht
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ophalen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stemmen ophalen
+        run: |
+          URL=$(grep -o "https://script.google.com/macros/s/[^']*/exec" index.html | head -1)
+          curl -sSL --retry 3 "$URL?v=feedback&dagen=60" -o nieuw.json
+          jq -e '.stemmen | type == "array"' nieuw.json > /dev/null
+          jq '{uitleg: "Duimpjes van Bart en Anne (laatste 60 dagen). stem 1 = goed, -1 = minder. Wordt elke nacht automatisch bijgewerkt.", stemmen: (.stemmen | sort_by(.dag, .soort, .titel))}' nieuw.json > feedback.json
+          rm nieuw.json
+          echo "$(jq '.stemmen | length' feedback.json) stemmen"
+      - name: Opslaan
+        run: |
+          git add feedback.json
+          if git diff --cached --quiet; then echo "Geen nieuwe stemmen."; exit 0; fi
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -m "Duimpjes bijgewerkt"
+          git push

@@ -43,6 +43,7 @@ article p{margin:0 0 10px}
 .src{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .src a{font:600 14px/1 "Public Sans",system-ui,sans-serif;color:var(--acc);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:36px;display:inline-flex;align-items:center;gap:6px}
 .src a::after{content:"↗";font-weight:400}
+.duim{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}.duim button{font:600 14px/1 "Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}.duim button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--bg)}.duim small{font:400 13px/1.3 "Public Sans",system-ui,sans-serif;color:var(--soft)}
 .hist{margin:28px 0 0;padding:18px 18px 8px;border:1px solid var(--line);border-radius:12px}
 .hist .yr{font:700 13px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin:12px 0 4px;font-variant-numeric:tabular-nums}
 .hist .yr b{font-size:28px;color:var(--ink);margin-right:8px;letter-spacing:-.01em}
@@ -261,6 +262,36 @@ function histMap(p){
   return '<div class="map"><iframe loading="lazy" title="Kaart: '+esc(p.name||'')+'" src="https://www.openstreetmap.org/export/embed.html?bbox='+bb+'&amp;layer=mapnik&amp;marker='+lat.toFixed(4)+','+lon.toFixed(4)+'"></iframe>'
     +'<div><span>📍 '+esc(p.name||'')+'</span><a href="https://www.openstreetmap.org/?mlat='+lat.toFixed(4)+'&amp;mlon='+lon.toFixed(4)+'#map='+z+'/'+lat.toFixed(4)+'/'+lon.toFixed(4)+'" target="_blank" rel="noopener">Grotere kaart ↗</a></div></div>';
 }
+function duim(dag,soort,o){
+  const id=soort+'|'+String(o.title||'').slice(0,120);
+  return '<div class="duim ui" data-dag="'+esc(dag)+'" data-soort="'+soort+'" data-rub="'+esc(o.topic||(soort==='biz'?'Ondernemersles':'Op deze dag'))+'" data-titel="'+esc(o.title||'')+'" data-id="'+esc(id)+'"></div>';
+}
+function lezer(){try{return localStorage.getItem('ob-lezer')||''}catch(e){return ''}}
+function stemmen(){try{return JSON.parse(localStorage.getItem('ob-stem')||'{}')}catch(e){return {}}}
+function tekenDuim(el,msg){
+  const l=lezer();
+  if(el.dataset.kies){
+    el.innerHTML='<small>Wie ben jij?</small><button type="button" data-l="Bart">Bart</button><button type="button" data-l="Anne">Anne</button>';
+    el.querySelectorAll('button').forEach(b=>b.onclick=()=>{try{localStorage.setItem('ob-lezer',b.dataset.l)}catch(e){};const s=+el.dataset.kies;delete el.dataset.kies;stem(el,s)});
+    return;
+  }
+  const v=stemmen()[l+'|'+el.dataset.dag+'|'+el.dataset.id]||0;
+  el.innerHTML='<button type="button" data-s="1" aria-pressed="'+(v===1)+'" aria-label="Goed bericht">👍 Goed</button><button type="button" data-s="-1" aria-pressed="'+(v===-1)+'" aria-label="Minder goed bericht">👎 Minder</button>'
+    +(msg?'<small>'+esc(msg)+'</small>':'');
+  el.querySelectorAll('button').forEach(b=>b.onclick=()=>stem(el,+b.dataset.s));
+}
+function stem(el,s){
+  const l=lezer();
+  if(!l){el.dataset.kies=s;tekenDuim(el);return}
+  const st=stemmen(),k=l+'|'+el.dataset.dag+'|'+el.dataset.id,nieuw=(st[k]===s)?0:s;
+  if(nieuw)st[k]=nieuw;else delete st[k];
+  try{localStorage.setItem('ob-stem',JSON.stringify(st))}catch(e){}
+  tekenDuim(el,nieuw?'Opgeslagen ('+l+')':'Stem ingetrokken');
+  if(!API_URL)return;
+  const q=new URLSearchParams({v:'stem',dag:el.dataset.dag,id:el.dataset.id,soort:el.dataset.soort,rubriek:el.dataset.rub,titel:el.dataset.titel,lezer:l,stem:String(nieuw)});
+  fetch(API_URL+(API_URL.includes('?')?'&':'?')+q.toString()).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(!j||j.ok!==true)return Promise.reject()}).catch(()=>tekenDuim(el,'Niet opgeslagen, probeer later opnieuw'));
+}
+function wisselLezer(){try{localStorage.removeItem('ob-lezer')}catch(e){};render(cur)}
 function render(idx){
   cur=idx;const day=days[idx];
   if(!day){$('main').innerHTML='<p class="state">Er is nog geen nieuws voor deze dag.</p>';return}
@@ -281,26 +312,28 @@ function render(idx){
     +groups.map(g=>'<section id="'+slug(g.t)+'"><h2>'+esc(g.t)+'</h2>'+g.items.map(i=>
       '<article><div class="thumb"'+imgAttrs(i,i.topic)+' data-alt="'+esc(i.title)+'"></div><h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'
       +(i.why?'<p class="why">'+esc(i.why)+'</p>':'')
-      +'<div class="src ui">'+(i.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article>'
+      +'<div class="src ui">'+(i.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div>'+duim(day.date,'nieuws',i)+'</article>'
     ).join('')+'</section>').join('')
     +(biz?'<section class="biz" id="ondernemersles"><h2>Ondernemersles</h2>'+(biz.who?'<div class="who">'+esc(biz.who)+'</div>':'')
       +'<article style="border:0;padding-top:4px"><h3>'+esc(biz.title)+'</h3><figure class="wfig"'+imgAttrs(biz,'biz')+' data-alt="'+esc(biz.title)+'"><div class="box-img"></div></figure>'+String(biz.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
       +(biz.lesson?'<p class="les"><span class="lbl" style="font:700 12px/1.4 \'Public Sans\',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);display:block">De les</span>'+esc(biz.lesson)+'</p>':'')
-      +'<div class="src ui">'+(biz.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article></section>':'')
+      +'<div class="src ui">'+(biz.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div>'+duim(day.date,'biz',biz)+'</article></section>':'')
     +(hist?'<section class="hist" id="op-deze-dag"><h2>Op deze dag</h2><div class="yr"><b>'+(+hist.year<0?esc(-hist.year)+' v.Chr.':esc(hist.year))+'</b>'+(+hist.year?(+day.date.slice(0,4)-hist.year-(+hist.year<0?1:0))+' jaar geleden':'')+'</div>'
       +'<article style="border:0;padding-top:4px"><h3>'+esc(hist.title)+'</h3><figure class="wfig"'+imgAttrs(hist,'hist')+' data-alt="'+esc(hist.title)+'"><div class="box-img"></div></figure>'+String(hist.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
       +histMap(hist.place)
       +(hist.now?'<div class="box"><span class="lbl">Nu nog te merken</span><p>'+esc(hist.now)+'</p></div>':'')
       +(hist.fact?'<div class="box"><span class="lbl">Wist je dat?</span><p>'+esc(hist.fact)+'</p></div>':'')
-      +'<div class="src ui">'+(hist.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article></section>':'')
+      +'<div class="src ui">'+(hist.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div>'+duim(day.date,'hist',hist)+'</article></section>':'')
     +(brief.length?'<div class="brief" id="kort-gemeld"><h2>Kort gemeld</h2><ul>'+brief.map(b=>'<li>'+esc(b)+'</li>').join('')+'</ul></div>':'')
     +'<div class="days ui"><button type="button" id="prev"'+(prev?'':' disabled')+'>← Eerder<small>'+(prev?esc(fmtShort(prev.date)):'Geen eerdere')+'</small></button>'
     +'<button type="button" id="next"'+(next?'':' disabled')+'>Later →<small>'+(next?esc(fmtShort(next.date)):'Dit is de nieuwste')+'</small></button></div>'
     +'<button type="button" class="top ui" id="top">↑ Terug naar boven</button>'
-    +'<footer>Samengesteld door Claude uit openbare nieuwsbronnen. Elk bericht linkt naar de bron; check die bij twijfel.</footer>';
+    +'<footer>Samengesteld door Claude uit openbare nieuwsbronnen. Elk bericht linkt naar de bron; check die bij twijfel.'+(lezer()?'<br>Je stemt als '+esc(lezer())+' · <a href="#" id="wissel" style="color:var(--acc)">wissel</a>':'')+'</footer>';
   $('prev').onclick=()=>go(cur+1);
   $('next').onclick=()=>go(cur-1);
   $('top').onclick=()=>window.scrollTo({top:0});
+  document.querySelectorAll('.duim').forEach(el=>tekenDuim(el));
+  if($('wissel'))$('wissel').onclick=e=>{e.preventDefault();wisselLezer()};
   watch();
   fillImgs();
   if(idx===0){drawWx();drawVk();drawMk();}
