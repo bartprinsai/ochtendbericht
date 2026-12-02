@@ -47,6 +47,13 @@ article p{margin:0 0 10px}
 .hist .yr{font:700 13px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin:12px 0 4px;font-variant-numeric:tabular-nums}
 .hist .yr b{font-size:28px;color:var(--ink);margin-right:8px;letter-spacing:-.01em}
 .hist h3{margin-top:2px}
+.hist figure{margin:4px 0 14px}
+.hist figure img{display:block;width:100%;max-height:260px;object-fit:cover;border-radius:10px;background:var(--band)}
+.hist figcaption{font:400 12.5px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin-top:6px}
+.hist figcaption a{color:inherit}
+.hist .lbl{font:700 12px/1.4 "Public Sans",system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);display:block;margin-bottom:2px}
+.hist .box{background:var(--band);border-radius:10px;padding:10px 12px;margin:0 0 10px}
+.hist .box p{margin:0}
 .brief{background:var(--band);border-radius:12px;padding:18px 18px 12px;margin:28px 0 0}
 .brief ul{margin:12px 0 0;padding-left:20px}
 .brief li{margin:0 0 8px}
@@ -163,8 +170,23 @@ function words(day){
   let t=day.intro||'';
   for(const i of day.items||[])t+=' '+i.title+' '+i.text+' '+(i.why||'');
   for(const b of day.brief||[])t+=' '+b;
-  if(day.history)t+=' '+(day.history.title||'')+' '+(day.history.text||'');
+  if(day.history)t+=' '+(day.history.title||'')+' '+(day.history.text||'')+' '+(day.history.now||'')+' '+(day.history.fact||'');
   return t.split(/\s+/).length;
+}
+
+function histImg(h){
+  let lang='',title='';
+  const src=h.wiki?('https://en.wikipedia.org/wiki/'+h.wiki):((h.sources||[]).map(x=>x.url).find(u=>/^https:\/\/[a-z]+\.wikipedia\.org\/wiki\//.test(u))||'');
+  const m=src.match(/^https:\/\/([a-z]+)\.wikipedia\.org\/wiki\/([^#?]+)/);if(!m)return;
+  lang=m[1];title=m[2];
+  fetch('https://'+lang+'.wikipedia.org/api/rest_v1/page/summary/'+title).then(r=>r.ok?r.json():null).then(j=>{
+    const im=j&&(j.thumbnail||j.originalimage);const f=document.getElementById('hist-img');
+    if(!im||!f)return;
+    const url=(j.originalimage&&j.originalimage.width<=1200?j.originalimage.source:im.source.replace(/\/(\d+)px-/,'/800px-'));
+    f.innerHTML='<img src="'+esc(url)+'" alt="'+esc(h.title)+'" loading="lazy"><figcaption>Beeld: <a href="'+esc(src)+'" target="_blank" rel="noopener">Wikipedia</a></figcaption>';
+    f.querySelector('img').onerror=()=>{f.hidden=true};
+    f.hidden=false;
+  }).catch(()=>{});
 }
 
 function render(idx){
@@ -189,7 +211,9 @@ function render(idx){
       +'<div class="src ui">'+(i.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article>'
     ).join('')+'</section>').join('')
     +(hist?'<section class="hist" id="op-deze-dag"><h2>Op deze dag</h2><div class="yr"><b>'+esc(hist.year)+'</b>'+(+hist.year?(+day.date.slice(0,4)-hist.year)+' jaar geleden':'')+'</div>'
-      +'<article style="border:0;padding-top:4px"><h3>'+esc(hist.title)+'</h3>'+String(hist.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
+      +'<article style="border:0;padding-top:4px"><h3>'+esc(hist.title)+'</h3><figure id="hist-img" hidden></figure>'+String(hist.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
+      +(hist.now?'<div class="box"><span class="lbl">Nu nog te merken</span><p>'+esc(hist.now)+'</p></div>':'')
+      +(hist.fact?'<div class="box"><span class="lbl">Wist je dat?</span><p>'+esc(hist.fact)+'</p></div>':'')
       +'<div class="src ui">'+(hist.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article></section>':'')
     +(brief.length?'<div class="brief" id="kort-gemeld"><h2>Kort gemeld</h2><ul>'+brief.map(b=>'<li>'+esc(b)+'</li>').join('')+'</ul></div>':'')
     +'<div class="days ui"><button type="button" id="prev"'+(prev?'':' disabled')+'>← Eerder<small>'+(prev?esc(fmtShort(prev.date)):'Geen eerdere')+'</small></button>'
@@ -201,6 +225,7 @@ function render(idx){
   $('top').onclick=()=>window.scrollTo({top:0});
   watch();
   if(idx===0){drawWx();drawMk();}
+  if(hist)histImg(hist);
 }
 
 function go(i){if(i<0||i>=days.length)return;render(i);window.scrollTo({top:0});try{history.replaceState(null,'',i?'#'+days[i].date:location.pathname)}catch(e){}}

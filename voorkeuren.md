@@ -62,14 +62,18 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 
 ## Op deze dag (geschiedenisles)
 Elke dag één gebeurtenis die op deze kalenderdag plaatsvond, minstens 25 jaar geleden.
-- Periodes (allemaal welkom, wissel af): WOII, Koude Oorlog (Muur, ruimtevaart, spionage,
-  atoomdreiging), Gouden Eeuw & VOC, Oudheid & Middeleeuwen.
+- Periodes (allemaal welkom, wissel af): WOII, Koude Oorlog (ruimtevaartrace, crises en
+  atoomdreiging zoals Cubacrisis en Berlijnse Muur, val van de Sovjet-Unie 1989-1991; spionage
+  minder), Gouden Eeuw & VOC, Oudheid & Middeleeuwen (Romeinse Rijk, Grieken & Alexander de Grote,
+  Vikingen & ridders, grote rijken buiten Europa zoals Mongolen, Ottomanen, Egypte).
 - Soorten verhalen (allemaal welkom, wissel af): politiek & machthebbers (hoe leiders aan de
   macht kwamen of vielen), oorlog & militair (veldslagen, strategie, keerpunten),
   uitvindingen & wetenschap, ondernemers & bedrijven (hoe fortuinen en merken ontstonden of instortten).
 - Vooral wereldgeschiedenis. Nederland mag af en toe, als het echt een goed verhaal is.
 - WOII: vooral het oorlogsverloop (veldslagen, verzet, bevrijding, keerpunten). Holocaust en
   daders alleen af en toe, en zonder gruwelijke details.
-- Liefst iets met een verhaal of verrassend detail, geen droge feitjes.
+- Liefst iets met een verhaal, geen droge feitjes.
+- Opbouw: het verhaal (±150 woorden), plus "Nu nog te merken" (wat je er vandaag nog van merkt),
+  plus "Wist je dat?" (één verrassend detail), plus een historische foto (via Wikipedia).
 - Wissel periode en soort af: niet twee dagen achter elkaar dezelfde periode.
 - Geen herhaling van een gebeurtenis die de afgelopen 14 dagen al op de pagina stond.
