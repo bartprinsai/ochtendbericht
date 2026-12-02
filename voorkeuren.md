@@ -13,8 +13,13 @@ Ze gebruiken geen openbaar vervoer.
 
 ## Krijgt voorrang
 - Ondernemen, zzp en MKB: regels, belasting, kansen, wetgeving voor ondernemers.
-- Geld en beleggen: rente, beurs, vastgoed, sparen, inflatie, koopkracht.
-- Tech en AI: grote ontwikkelingen.
+- Geld en beleggen: rente, beurs, vastgoed, sparen, inflatie, koopkracht. Bij nieuws over de
+  Amerikaanse beurs (S&P 500) of de wereldwijde aandelenmarkt: zeg in één zin wat het betekent voor
+  hun ETF's VUSA (S&P 500) en VWRL (wereldwijd).
+- Tech en AI: alleen echt grote ontwikkelingen (doorbraken, grote lanceringen, grote overnames).
+  Kleinere productnieuwtjes en updates niet.
+- Wetenschap en gezondheid: grote doorbraken en onderzoek met gevolgen voor het dagelijks leven
+  (medisch, voeding, klimaat, ruimtevaart). Rubriek "Wetenschap & gezondheid".
 - Geschiedenis en WOII: alleen als er echt iets is (vondst, onderzoek, herdenking), max 1 bericht.
 
 ## Niet opnemen (ook niet in "Vandaag gebeurt er")
@@ -44,7 +49,10 @@ geweld of oorlog, dan kort en zakelijk, zonder details over slachtoffers of gewe
   olietankers en olieprijsbewegingen door die conflicten. Ook niet via Wereld of Economie.
 - Geweld, misdaad, ongelukken, rampen en aanslagen als gewoon bericht. Alleen als iets echt groot
   is: één kale, zakelijke zin onder "Kort gemeld", zonder details over slachtoffers of geweld.
-  Lokale misdaad en ongevallen helemaal weglaten.
+  Lokale misdaad en ongevallen helemaal weglaten, tenzij ze hun dag praktisch raken (bv. een
+  afgesloten weg op hun route of een gaslek in Bovenkarspel): dan één praktische zin, zonder details.
+- Regionaal nieuws uit West-Friesland, tenzij het hen direct raakt (hun woonplaats, hun route,
+  hun belasting of voorzieningen). De rubriek Regio blijft meestal leeg.
 
 ## Wereld
 Alleen internationaal nieuws dat echt groot is of de portemonnee raakt (handel, rente,
@@ -63,6 +71,17 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 - Overlijden van een bekende belegger/zakenman (Warren Buffett, 2 dec 2026).
 - Hoe de beurs (Wall Street) de maand of week begint.
 - Nieuwe Claude-functies (Claude op de Apple Watch).
+
+## Eerder als slecht beoordeeld (zulke berichten niet meer)
+- Ov-staking en alles met treinen en bussen.
+- Plannen voor een eigen bijdrage in de jeugdzorg.
+- Een debat in de Tweede Kamer.
+- Gemeenteraad Hoorn over huisvesting van doelgroepen.
+- Estland en andere buurlanden van Rusland die grensmaatregelen nemen.
+- Europese leiders (Meloni, Merz) over Rusland en Oekraïne.
+- Drinkwater van PWN een paar euro duurder.
+- Asiel en opvang.
+- Olieprijs omhoog door mijnen bij de Straat van Hormuz.
 
 ## Plaatjes (nieuws, ondernemersles en geschiedenisles)
 ALTIJD een foto bij elk bericht en elke les; geen icoontjes. Zoek elke ochtend de best passende,
