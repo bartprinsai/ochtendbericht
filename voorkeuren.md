@@ -63,6 +63,9 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 ## Op deze dag (geschiedenisles)
 Elke dag één gebeurtenis die op deze kalenderdag plaatsvond, minstens 25 jaar geleden.
 Wissel periode en soort verhaal af: niet twee dagen achter elkaar dezelfde periode.
+Doel is van alles wat leren. WOI en WOII zijn favoriet: ongeveer 2 keer per week (kijk in news.json
+naar de afgelopen 7 dagen). Is er op een WO-dag niets goeds uit WOI/WOII op die datum, kies dan de
+beste gebeurtenis uit een andere periode.
 Mix van grote, bekende momenten en minder bekende gebeurtenissen.
 
 Periodes en wat daarbinnen het meest interesseert:
@@ -102,6 +105,14 @@ Soorten verhalen (alle welkom):
 - Spionage en geld/munten: zelden.
 
 Overig:
+- Personen: dictators, oorlogsleiders, generaals, keizers en koningen.
+- Oorlogen: alle fronten (oostfront, westfront, Pacific, lucht en zee). Vooral het grote plaatje:
+  strategie, beslissingen, gevolgen. Laat ook zien hoe de andere kant het zag (bv. de Duitse of
+  Japanse kant: hun motieven en beslissingen).
+- Veel cijfers: aantallen, kosten, afstanden, verhoudingen. Schattingen als bandbreedte.
+- Geen 'wat als'-speculatie, geen reeksen over meerdere dagen, geen quiz, geen lees-/kijktips.
+- Kaartje bij de les als de plek ertoe doet (veldslag, ontdekkingsreis, ramp).
+- De nieuwsrubriek "Geschiedenis" (nieuws over geschiedenis, zoals vondsten) blijft los hiervan bestaan.
 - Vooral wereldgeschiedenis. Nederland af en toe; Hoorn/Enkhuizen/West-Friesland mag als het past.
 - Toon: zakelijk en feitelijk, zoals een goede encyclopedie. Geen opgeklopte spanning.
 - Opbouw: het verhaal (±150 woorden), "Nu nog te merken" (wat je er vandaag nog van merkt),

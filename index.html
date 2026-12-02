@@ -52,6 +52,10 @@ article p{margin:0 0 10px}
 .hist figcaption{font:400 12.5px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin-top:6px}
 .hist figcaption a{color:inherit}
 .hist .lbl{font:700 12px/1.4 "Public Sans",system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);display:block;margin-bottom:2px}
+.hist .map{margin:0 0 12px}
+.hist .map iframe{display:block;width:100%;height:210px;border:0;border-radius:10px;background:var(--band)}
+.hist .map div{display:flex;justify-content:space-between;gap:8px;font:400 12.5px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin-top:6px}
+.hist .map a{color:inherit;white-space:nowrap}
 .hist .box{background:var(--band);border-radius:10px;padding:10px 12px;margin:0 0 10px}
 .hist .box p{margin:0}
 .brief{background:var(--band);border-radius:12px;padding:18px 18px 12px;margin:28px 0 0}
@@ -174,6 +178,14 @@ function words(day){
   return t.split(/\s+/).length;
 }
 
+function histMap(p){
+  if(!p||!isFinite(p.lat)||!isFinite(p.lon))return '';
+  const lat=+p.lat,lon=+p.lon,d=isFinite(p.span)&&p.span>0?+p.span:3,dx=d/Math.max(.2,Math.cos(lat*Math.PI/180));
+  const bb=[lon-dx,lat-d/2,lon+dx,lat+d/2].map(v=>v.toFixed(4)).join(',');
+  const z=Math.max(2,Math.min(16,Math.round(Math.log2(360/d))));
+  return '<div class="map"><iframe loading="lazy" title="Kaart: '+esc(p.name||'')+'" src="https://www.openstreetmap.org/export/embed.html?bbox='+bb+'&amp;layer=mapnik&amp;marker='+lat.toFixed(4)+','+lon.toFixed(4)+'"></iframe>'
+    +'<div><span>📍 '+esc(p.name||'')+'</span><a href="https://www.openstreetmap.org/?mlat='+lat.toFixed(4)+'&amp;mlon='+lon.toFixed(4)+'#map='+z+'/'+lat.toFixed(4)+'/'+lon.toFixed(4)+'" target="_blank" rel="noopener">Grotere kaart ↗</a></div></div>';
+}
 function histImg(h){
   let lang='',title='';
   const src=h.wiki?('https://en.wikipedia.org/wiki/'+h.wiki):((h.sources||[]).map(x=>x.url).find(u=>/^https:\/\/[a-z]+\.wikipedia\.org\/wiki\//.test(u))||'');
@@ -213,6 +225,7 @@ function render(idx){
     ).join('')+'</section>').join('')
     +(hist?'<section class="hist" id="op-deze-dag"><h2>Op deze dag</h2><div class="yr"><b>'+esc(hist.year)+'</b>'+(+hist.year?(+day.date.slice(0,4)-hist.year)+' jaar geleden':'')+'</div>'
       +'<article style="border:0;padding-top:4px"><h3>'+esc(hist.title)+'</h3><figure id="hist-img" hidden></figure>'+String(hist.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
+      +histMap(hist.place)
       +(hist.now?'<div class="box"><span class="lbl">Nu nog te merken</span><p>'+esc(hist.now)+'</p></div>':'')
       +(hist.fact?'<div class="box"><span class="lbl">Wist je dat?</span><p>'+esc(hist.fact)+'</p></div>':'')
       +'<div class="src ui">'+(hist.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article></section>':'')

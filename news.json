@@ -59,7 +59,13 @@
           }
         ],
         "now": "Elke kerncentrale werkt nog steeds volgens hetzelfde principe als die stapel grafiet in Chicago, ook de centrale in Borssele.",
-        "fact": "Het geslaagde experiment werd in code doorgebeld: 'De Italiaanse zeevaarder is in de Nieuwe Wereld geland.'"
+        "fact": "Het geslaagde experiment werd in code doorgebeld: 'De Italiaanse zeevaarder is in de Nieuwe Wereld geland.'",
+        "place": {
+          "name": "Chicago, Verenigde Staten",
+          "lat": 41.7925,
+          "lon": -87.601,
+          "span": 0.6
+        }
       }
     },
     {
