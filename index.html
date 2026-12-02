@@ -223,7 +223,7 @@ function render(idx){
       +(i.why?'<p class="why">'+esc(i.why)+'</p>':'')
       +'<div class="src ui">'+(i.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article>'
     ).join('')+'</section>').join('')
-    +(hist?'<section class="hist" id="op-deze-dag"><h2>Op deze dag</h2><div class="yr"><b>'+esc(hist.year)+'</b>'+(+hist.year?(+day.date.slice(0,4)-hist.year)+' jaar geleden':'')+'</div>'
+    +(hist?'<section class="hist" id="op-deze-dag"><h2>Op deze dag</h2><div class="yr"><b>'+(+hist.year<0?esc(-hist.year)+' v.Chr.':esc(hist.year))+'</b>'+(+hist.year?(+day.date.slice(0,4)-hist.year-(+hist.year<0?1:0))+' jaar geleden':'')+'</div>'
       +'<article style="border:0;padding-top:4px"><h3>'+esc(hist.title)+'</h3><figure id="hist-img" hidden></figure>'+String(hist.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
       +histMap(hist.place)
       +(hist.now?'<div class="box"><span class="lbl">Nu nog te merken</span><p>'+esc(hist.now)+'</p></div>':'')
