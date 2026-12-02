@@ -16,9 +16,10 @@ Ze gebruiken geen openbaar vervoer.
 
 ## Krijgt voorrang
 - Ondernemen, zzp en MKB: regels, belasting, kansen, wetgeving voor ondernemers.
-- Geld en beleggen: rente, beurs, vastgoed, sparen, inflatie, koopkracht. Bij nieuws over de
-  Amerikaanse beurs (S&P 500) of de wereldwijde aandelenmarkt: zeg in één zin wat het betekent voor
-  hun ETF's VUSA (S&P 500) en VWRL (wereldwijd).
+- Geld en wereldeconomie: rente, inflatie, koopkracht, sparen, vastgoed en grote verschuivingen in
+  de wereldeconomie. Gewoon beursnieuws (een dag of week winst of verlies) niet; alleen echt grote
+  bewegingen zoals een crash of een historisch record. Dan in één zin wat het betekent voor hun
+  ETF's VUSA (S&P 500) en VWRL (wereldwijd). De koersen zelf volgen ze via de grafieken op de pagina.
 - Tech en AI: alleen echt grote ontwikkelingen (doorbraken, grote lanceringen, grote overnames).
   Kleinere productnieuwtjes en updates niet.
 - Wetenschap en gezondheid: grote doorbraken en onderzoek met gevolgen voor het dagelijks leven
@@ -73,7 +74,6 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 - Inflatiecijfers van het CBS.
 - Ontwikkelingen bij grote AI-bedrijven.
 - Overlijden van een bekende belegger/zakenman (Warren Buffett, 2 dec 2026).
-- Hoe de beurs (Wall Street) de maand of week begint.
 
 ## Eerder als slecht beoordeeld (zulke berichten niet meer)
 - Ov-staking en alles met treinen en bussen.
