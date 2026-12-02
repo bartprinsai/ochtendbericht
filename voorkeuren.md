@@ -65,13 +65,16 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 - Nieuwe Claude-functies (Claude op de Apple Watch).
 
 ## Plaatjes (nieuws, ondernemersles en geschiedenisles)
-Elk bericht en elke les krijgt iets in beeld. Zoek elke ochtend de best passende, vrij te gebruiken
-foto (Wikimedia Commons of Wikipedia); liever iets meer moeite voor een beter resultaat.
+ALTIJD een foto bij elk bericht en elke les; geen icoontjes. Zoek elke ochtend de best passende,
+vrij te gebruiken foto (Wikimedia Commons of Wikipedia); liever iets meer moeite voor een beter resultaat.
 - Het liefst een foto van het moment of de gebeurtenis zelf: mensen die erbij waren (soldaten,
-  arbeiders, een menigte), de plek, het voorwerp, de fabriek, een krantenkop zonder portret.
+  arbeiders, een menigte, aandeelhouders), de plek, het voorwerp, de winkel of fabriek, een
+  schilderij van het moment, een krantenkop zonder portret.
 - Een historisch figuur van vóór ±1850: het geschilderde portret mag.
-- Geen foto van een bekend persoon van daarna. Gaat het bericht of de les over zo'n persoon en is er
-  geen passende foto van het moment zelf, dan toont de pagina het icoon van de rubriek.
+- Geen foto waarop een bekend persoon van na ±1850 het onderwerp is. Gaat het verhaal over zo'n
+  persoon, kies dan de best passende foto van het moment, de plek of de organisatie eromheen
+  (bv. bij Buffett de aandeelhoudersvergadering van Berkshire).
+- Geen door AI gemaakte afbeeldingen.
 
 ## Ondernemersles
 Elke dag één les voor ondernemers, verteld als een echt verhaal waar de les in zit.
