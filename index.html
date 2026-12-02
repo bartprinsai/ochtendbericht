@@ -182,9 +182,10 @@ function histImg(h){
   fetch('https://'+lang+'.wikipedia.org/api/rest_v1/page/summary/'+title).then(r=>r.ok?r.json():null).then(j=>{
     const im=j&&(j.thumbnail||j.originalimage);const f=document.getElementById('hist-img');
     if(!im||!f)return;
-    const url=(j.originalimage&&j.originalimage.width<=1200?j.originalimage.source:im.source.replace(/\/(\d+)px-/,'/800px-'));
+    const url=(j.originalimage&&j.originalimage.width<=1280?j.originalimage.source:im.source.replace(/\/(\d+)px-/,'/960px-'));
     f.innerHTML='<img src="'+esc(url)+'" alt="'+esc(h.title)+'" loading="lazy"><figcaption>Beeld: <a href="'+esc(src)+'" target="_blank" rel="noopener">Wikipedia</a></figcaption>';
-    f.querySelector('img').onerror=()=>{f.hidden=true};
+    const el=f.querySelector('img');let tried=false;
+    el.onerror=()=>{if(!tried&&im.source!==url){tried=true;el.src=im.source}else f.hidden=true};
     f.hidden=false;
   }).catch(()=>{});
 }
