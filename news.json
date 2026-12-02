@@ -20,7 +20,11 @@
               "name": "Business Wire (Berkshire Hathaway)",
               "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
             }
-          ]
+          ],
+          "img": {
+            "commons": "File:Berkshire Hathaway Annual Meeting 2025.jpg"
+          },
+          "wiki": "Berkshire_Hathaway"
         },
         {
           "topic": "Economie & geld",
@@ -33,7 +37,10 @@
               "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
             }
           ],
-          "wiki": "New_York_Stock_Exchange"
+          "wiki": "New_York_Stock_Exchange",
+          "img": {
+            "commons": "File:New York Stock Exchange trading floor on Wall Street, New York, New York LCCN2011634218.tif"
+          }
         },
         {
           "topic": "Tech & AI",
@@ -46,7 +53,10 @@
               "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
             }
           ],
-          "wiki": "Apple_Watch"
+          "wiki": "Apple_Watch",
+          "img": {
+            "commons": "File:Black Apple Watch on my wrist -jcutrer (35908678402).jpg"
+          }
         }
       ],
       "brief": [],
@@ -68,7 +78,10 @@
           "lon": -87.601,
           "span": 0.6
         },
-        "wiki": "Chicago_Pile-1"
+        "wiki": "Chicago_Pile-1",
+        "img": {
+          "commons": "File:Time, 3-22 p.m, December 2, 1942. Place, Racquets Court under West Stands of Stagg Field, University of Chicago.... - NARA - 542144.tif"
+        }
       },
       "business": {
         "title": "Buffett en de snoepwinkel van 25 miljoen",
@@ -85,7 +98,10 @@
             "url": "https://www.morningstar.com/columns/rekenthaler-report/not-all-great-stocks-are-hares"
           }
         ],
-        "wiki": "See's_Candies"
+        "wiki": "See's_Candies",
+        "img": {
+          "commons": "File:See's Candies headquarters - December 2025 - Sarah Stierch 01.jpg"
+        }
       }
     },
     {
@@ -121,7 +137,10 @@
               "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
             }
           ],
-          "wiki": "Statistics_Netherlands"
+          "wiki": "Statistics_Netherlands",
+          "img": {
+            "commons": "File:Price comparisons of supermarkets, Hillegersberg, Rotterdam (2023).jpg"
+          }
         },
         {
           "topic": "Economie & geld",
@@ -151,7 +170,10 @@
               "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
             }
           ],
-          "wiki": "Anthropic"
+          "wiki": "Data_center",
+          "img": {
+            "commons": "File:Virginia Tech - data center.jpg"
+          }
         }
       ],
       "brief": [],
@@ -175,7 +197,8 @@
         ],
         "img": {
           "commons": "File:Rosa Parks bus full shot by femaletrumpet02.jpg"
-        }
+        },
+        "wiki": "Montgomery_bus_boycott"
       },
       "business": {
         "title": "Coolblue: van één mp3-winkeltje naar 2,3 miljard",
@@ -196,7 +219,10 @@
             "url": "https://mtsprout.nl/lijsten/ondernemers/pieter-zwart"
           }
         ],
-        "wiki": "Coolblue"
+        "wiki": "Coolblue",
+        "img": {
+          "commons": "File:Coolblue Oostplein.jpg"
+        }
       }
     }
   ]
