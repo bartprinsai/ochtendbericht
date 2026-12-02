@@ -85,8 +85,6 @@ prehistorie liever niet.
 - Ontdekkingsreizen en expedities, revoluties en opstanden, rampen, bijzondere mensen.
 - Koloniale geschiedenis, inclusief de schaduwkant (slavenhandel, geweld).
 - Sport alleen bij historisch grote momenten (bv. Jesse Owens 1936). Spionage en geld/munten zelden.
-- WOII: vooral het oorlogsverloop, de leiders en hun beslissingen, techniek, Nederland in de
-  oorlog. Holocaust en daders af en toe.
 
 ### Hoe
 - Toon: zakelijk en feitelijk, zoals een goede encyclopedie. Geen opgeklopte spanning.
