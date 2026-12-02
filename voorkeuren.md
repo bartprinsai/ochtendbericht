@@ -126,6 +126,6 @@ van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) to
   een historische foto (via Wikipedia) en een kaartje als de plek ertoe doet.
 - Geen 'wat als'-speculatie, geen reeksen over meerdere dagen, geen quiz, geen lees-/kijktips.
 - Geen gebeurtenis die al in archief.json staat (dus ook volgend jaar op dezelfde datum niet nog eens).
-- Een gebeurtenis zonder eigen Wikipedia-artikel mag ook. Het verhaal gaat voor de foto, maar kies dan
-  een andere foto die goed bij het verhaal past (bv. het schip, de stad, het gebouw of het slagveld).
+- Een gebeurtenis zonder eigen Wikipedia-artikel mag ook: dan een foto van de hoofdpersoon, het schip
+  of de plek, en anders zonder foto. Het verhaal gaat voor de foto.
 - De nieuwsrubriek "Geschiedenis" (nieuws over geschiedenis, zoals vondsten) staat hier los van.
