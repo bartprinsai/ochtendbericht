@@ -47,10 +47,6 @@ article p{margin:0 0 10px}
 .hist .yr{font:700 13px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin:12px 0 4px;font-variant-numeric:tabular-nums}
 .hist .yr b{font-size:28px;color:var(--ink);margin-right:8px;letter-spacing:-.01em}
 .hist h3{margin-top:2px}
-.hist figure{margin:4px 0 14px}
-.hist figure img{display:block;width:100%;max-height:260px;object-fit:cover;border-radius:10px;background:var(--band)}
-.hist figcaption{font:400 12.5px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin-top:6px}
-.hist figcaption a{color:inherit}
 .hist .lbl{font:700 12px/1.4 "Public Sans",system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);display:block;margin-bottom:2px}
 .hist .map{margin:0 0 12px}
 .hist .map iframe{display:block;width:100%;height:210px;border:0;border-radius:10px;background:var(--band)}
@@ -300,7 +296,7 @@ function loadWx(){
   fetch(u).then(r=>r.ok?r.json():Promise.reject()).then(j=>{wx=j;if(cur===0)drawWx()}).catch(()=>{});
 }
 
-// ---------- Koersen (koersen.json, bijgewerkt via GitHub) ----------
+// ---------- Koersen (eigen Google-script; gepubliceerde sheet als reserve) ----------
 let mk=null,range='1d';try{const v=localStorage.getItem('ob-range');if(['1d','5d'].includes(v))range=v}catch(e){}
 const eur=n=>n==null?'–':n.toLocaleString('nl-NL',{minimumFractionDigits:2,maximumFractionDigits:2});
 function spark(r){
@@ -319,8 +315,8 @@ function dayBar(f){
 }
 function drawMk(){
   const el=$('koersen');if(!el||!mk||!(mk.fondsen||[]).length)return;
-  const n={'5d':6,'1m':23,'1j':260}[range];
-  const lbl={'1d':'vandaag','5d':'5 dagen','1m':'1 maand','1j':'1 jaar'}[range];
+  const n={'5d':6}[range];
+  const lbl={'1d':'vandaag','5d':'5 dagen'}[range];
   const arrow=x=>x==null?'':(x>0?'▲ +':x<0?'▼ −':'■ ');
   el.innerHTML='<div class="card-h"><h2>Koersen</h2></div><div class="seg ui" role="group" aria-label="Periode">'
    +RANGES.map(([k,t])=>'<button type="button" data-r="'+k+'" aria-pressed="'+(range===k)+'">'+t+'</button>').join('')+'</div><div class="mk">'

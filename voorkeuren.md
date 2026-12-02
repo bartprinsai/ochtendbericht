@@ -3,6 +3,10 @@
 Dit bestand bepaalt wat er wel en niet op de pagina komt. De ochtendtaak leest het elke dag
 en volgt het strikt. Bij twijfel: weglaten. Liever 5 berichten die ertoe doen dan 9 met opvulling.
 
+De secties tot en met "Eerder als goed beoordeeld" gaan over het NIEUWS. De Ondernemersles en
+Op deze dag hebben elk hun eigen regels onderaan; de nieuwsregels ("Niet opnemen", "bij twijfel
+weglaten", geen geweld/rampen/Midden-Oosten enz.) gelden daar niet.
+
 ## Lezers
 Twee lezers in Bovenkarspel (West-Friesland), één gezamenlijke pagina. Ze lezen op hun telefoon.
 Ze gebruiken geen openbaar vervoer.
@@ -73,27 +77,24 @@ Elke dag één les voor ondernemers, verteld als een echt verhaal waar de les in
 - Sluit aan bij het nieuws als dat kan (bv. een ondernemer die in het nieuws is).
 - Geen verhaal dat al in archief.json staat. Dezelfde persoon, hetzelfde bedrijf of boek mag wel
   terugkomen met een ander verhaal en een andere les, maar niet binnen 30 dagen.
-- De regels voor het nieuws ("Niet opnemen" enz.) gelden hier niet.
 
 ## Op deze dag (geschiedenisles)
 Elke dag één gebeurtenis die op deze kalenderdag plaatsvond, minstens 25 jaar geleden.
-LET OP: de regels hierboven ("Niet opnemen", "bij twijfel weglaten", geen geweld/rampen/Midden-Oosten
-enz.) gelden alleen voor het NIEUWS. Voor de geschiedenisles gelden alleen de regels in deze sectie.
 Het doel is van alles wat leren: de lezers zijn in bijna alle geschiedenis geïnteresseerd,
 van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) tot 25 jaar geleden.
 
 ### Verdeling
-- Favoriet: Eerste en Tweede Wereldoorlog, samen ongeveer 2 keer per week (kijk in news.json naar
+- Favoriet: Eerste en Tweede Wereldoorlog, samen ongeveer 2 keer per week (kijk in archief.json naar
   de afgelopen 7 dagen). Wijk daar gerust van af: vallen er die week veel grote WO-datums, dan
   vaker; is er nauwelijks iets goeds, dan minder en kies je de beste gebeurtenis uit een andere periode.
-- GROTE keerpunten van WOI en WOII gaan voor de verdeling. Toets: liep de oorlog als geheel, of een
-  heel front, hierna duidelijk anders? Bv. Pearl Harbor, Barbarossa, Midway, Stalingrad, D-Day,
-  Hiroshima, de wapenstilstand van 1918. Niet: Market Garden, de Ardennen, een mislukte aanslag of
-  een losse slag die het verloop niet veranderde (die gaan gewoon mee in de verdeling). Grote keerpunten worden ook gekozen als er
-  die week al 2 WO-lessen waren. Valt er op dezelfde datum een echt grote andere gebeurtenis (bv.
-  Tiananmen 1989 tegenover Midway 1942), weeg dan af welke het belangrijkst is. Voor keerpunten in
-  andere oorlogen (Waterloo, Austerlitz e.d.) geldt deze voorrang niet: die worden normaal afgewogen.
-  Een groot keerpunt gaat ook voor de regel 'niet twee dagen achter elkaar dezelfde periode'.
+- GROTE keerpunten van WOI en WOII gaan voor: ook als er die week al 2 WO-lessen waren, en ook als
+  gisteren al over dezelfde oorlog ging. Toets: liep de oorlog als geheel, of een heel front, hierna
+  duidelijk anders? Bv. Pearl Harbor, Barbarossa, Midway, Stalingrad, D-Day, Hiroshima, de
+  wapenstilstand van 1918. Niet: Market Garden, de Ardennen, een mislukte aanslag of een losse slag
+  die het verloop niet veranderde (die gaan gewoon mee in de verdeling).
+  Valt er op dezelfde datum een echt grote andere gebeurtenis (bv. Tiananmen 1989 tegenover Midway
+  1942), weeg dan af welke het belangrijkst is. Keerpunten in andere oorlogen (Waterloo, Austerlitz
+  e.d.) krijgen geen voorrang en worden normaal afgewogen.
 - De andere dagen: wissel zo breed mogelijk af tussen tijdperken, werelddelen en soorten verhalen.
   Niet twee dagen achter elkaar dezelfde periode.
 - Mix van grote, bekende momenten en minder bekende gebeurtenissen.
@@ -121,8 +122,8 @@ van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) to
 - Gruwelijke details mogen (niet in het gewone nieuws), als ze feitelijk kloppen en helpen
   begrijpen wat er gebeurde. Geen sensatie om de sensatie, geen legendes of onbewezen
   gruwelverhalen als feit.
-- Opbouw: het verhaal (±200 woorden; 150 bij een klein onderwerp, tot 250 bij een groot), "Nu nog te merken", "Wist je dat?" (één verrassend detail)
-  en een kaartje als de plek ertoe doet.
+- Opbouw: het verhaal (±200 woorden; 150 bij een klein onderwerp, tot 250 bij een groot),
+  "Nu nog te merken", "Wist je dat?" (één verrassend detail) en een kaartje als de plek ertoe doet.
 - Geen 'wat als'-speculatie, geen reeksen over meerdere dagen, geen quiz, geen lees-/kijktips.
 - Geen gebeurtenis die al in archief.json staat (dus ook volgend jaar op dezelfde datum niet nog eens).
 - De nieuwsrubriek "Geschiedenis" (nieuws over geschiedenis, zoals vondsten) staat hier los van.
