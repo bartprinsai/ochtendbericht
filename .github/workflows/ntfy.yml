@@ -1,0 +1,55 @@
+name: Melding ochtendbericht
+
+# Stuurt één ntfy-melding zodra het bericht van vandaag online komt.
+# Onderwerp en token staan als geheimen in Settings → Secrets → Actions
+# (NTFY_TOPIC en NTFY_TOKEN), dus niet zichtbaar in deze openbare repo.
+on:
+  push:
+    branches: [main]
+    paths: [news.json]
+  workflow_dispatch:
+
+jobs:
+  melding:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Nieuwe dag?
+        id: check
+        run: |
+          VANDAAG=$(TZ=Europe/Amsterdam date +%F)
+          NU=$(jq -r '.days[0].date' news.json)
+          VORIG=$(git show HEAD~1:news.json 2>/dev/null | jq -r '.days[0].date' 2>/dev/null || echo "")
+          echo "vandaag=$VANDAAG nu=$NU vorig=$VORIG"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "stuur=ja" >> "$GITHUB_OUTPUT"
+          elif [ "$NU" = "$VANDAAG" ] && [ "$VORIG" != "$VANDAAG" ]; then
+            echo "stuur=ja" >> "$GITHUB_OUTPUT"
+          else
+            echo "stuur=nee" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Melding sturen
+        if: steps.check.outputs.stuur == 'ja'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TEKST="Proefmelding: als je dit ziet, werkt het. Tik om de pagina te openen."
+          else
+            TEKST=$(jq -r '.days[0].intro // "Het nieuws van vandaag staat klaar."' news.json)
+          fi
+          for poging in 1 2 3; do
+            CODE=$(curl -s -o antwoord.txt -w '%{http_code}' \
+              -H "Authorization: Bearer $NTFY_TOKEN" \
+              -H "Title: Ochtendbericht staat klaar" \
+              -H "Click: https://nieuws.bartprins.nl" \
+              -H "Tags: newspaper" \
+              --data-binary "$TEKST" "https://ntfy.sh/$NTFY_TOPIC")
+            echo "ntfy: $CODE $(cat antwoord.txt)"
+            [ "$CODE" = "200" ] && exit 0
+            sleep 60
+          done
+          exit 1
