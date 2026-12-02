@@ -94,6 +94,12 @@ Soorten verhalen (alle welkom):
   1929, dotcom), grote fortuinen (Rockefeller, Carnegie, Rothschild), faillissementen en schandalen.
 - Uitvindingen & wetenschap: ruimtevaart, computers en internet, vervoer (auto, vliegtuig,
   stoommachine), medische doorbraken.
+- Rampen: Pompeii, Titanic, Watersnood 1953, Tsjernobyl e.d.
+- Ontdekkingen & expedities: Zuidpool, Everest, Toetanchamon e.d.
+- Revoluties & opstanden: volksopstanden, protesten, burgeroorlogen.
+- Bijzondere mensen: uitzonderlijke individuen, helden, avonturiers.
+- Sport: alleen historisch grote momenten (bv. Jesse Owens 1936), geen gewone records of clubjubilea.
+- Spionage en geld/munten: zelden.
 
 Overig:
 - Vooral wereldgeschiedenis. Nederland af en toe; Hoorn/Enkhuizen/West-Friesland mag als het past.
