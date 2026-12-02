@@ -95,7 +95,7 @@ van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) to
   begrijpen wat er gebeurde. Geen sensatie om de sensatie, geen legendes of onbewezen
   gruwelverhalen als feit.
 - Historische foto's van slachtoffers of oorlogsleed mogen ook. Kies het onderwerp niet om de foto te vermijden.
-- Opbouw: het verhaal (±200 woorden), "Nu nog te merken", "Wist je dat?" (één verrassend detail),
+- Opbouw: het verhaal (±200 woorden; 150 bij een klein onderwerp, tot 250 bij een groot), "Nu nog te merken", "Wist je dat?" (één verrassend detail),
   een historische foto (via Wikipedia) en een kaartje als de plek ertoe doet.
 - Geen 'wat als'-speculatie, geen reeksen over meerdere dagen, geen quiz, geen lees-/kijktips.
 - Geen herhaling van een gebeurtenis die de afgelopen 14 dagen al op de pagina stond.
