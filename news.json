@@ -3,7 +3,7 @@
   "days": [
     {
       "date": "2026-12-02",
-      "intro": "Beleggingslegende Warren Buffett is op 96-jarige leeftijd overleden, en Wall Street begint december met winst dankzij chip- en AI-aandelen.",
+      "intro": "Beleggingslegende Warren Buffett is op 96-jarige leeftijd overleden, Wall Street begint december met winst, en een groot Zweeds onderzoek naar alcohol en levensduur.",
       "today": [],
       "items": [
         {
@@ -41,6 +41,22 @@
           "img": {
             "commons": "File:New York Stock Exchange trading floor on Wall Street, New York, New York LCCN2011634218.tif"
           }
+        },
+        {
+          "topic": "Wetenschap & gezondheid",
+          "title": "Groot Zweeds onderzoek: matige drinkers leven langer, maar dat bewijst weinig",
+          "text": "Onderzoekers van het Karolinska Institutet en de Universiteit van Uppsala volgden ruim 81.000 Zweden van middelbare leeftijd 28 jaar lang. Wie per week 25 tot 200 gram alcohol dronk (grofweg 2,5 tot 20 Nederlandse glazen), overleed ongeveer een vijfde minder vaak dan lichte drinkers. Mensen die nooit dronken, overleden juist minder vaak aan hart- en vaatziekten en aan kanker, en zware drinkers kregen bijna drie keer zo vaak een dodelijke leverziekte. Het onderzoek toont alleen een verband aan en geen oorzaak; andere typen onderzoek vinden meestal geen gezondheidswinst van matig drinken.",
+          "why": "Het advies van de Gezondheidsraad blijft: liever niet drinken, en anders hooguit één glas per dag.",
+          "img": {
+            "commons": "File:Common alcoholic beverages.jpg"
+          },
+          "wiki": "Alcoholic_drink",
+          "sources": [
+            {
+              "name": "Welingelichte Kringen",
+              "url": "https://welingelichtekringen.nl/gezondheid/alcohol-drinkadvies-mannen-sterfte"
+            }
+          ]
         }
       ],
       "brief": [],
@@ -90,7 +106,7 @@
     },
     {
       "date": "2026-12-01",
-      "intro": "De inflatie zakt naar 3,4 procent, banken lenen weer vaker kleine bedragen aan het mkb, en Anthropic en OpenAI vragen zelf om een rem op de krachtigste AI.",
+      "intro": "De inflatie zakt naar 3,4 procent, banken lenen weer vaker kleine bedragen aan het mkb, Anthropic en OpenAI vragen om een rem op AI, en op Wereldaidsdag blijkt het geld voor hiv-zorg te dalen.",
       "today": [
         {
           "time": "17:00",
@@ -158,6 +174,22 @@
           "img": {
             "commons": "File:Virginia Tech - data center.jpg"
           }
+        },
+        {
+          "topic": "Wetenschap & gezondheid",
+          "title": "Wereldaidsdag: 32 miljoen mensen in behandeling, maar geld voor hiv-zorg daalt",
+          "text": "Op Wereldaidsdag, dit jaar met het thema 'toegang', staat ook het 30-jarig bestaan van VN-programma UNAIDS centraal. Wereldwijd krijgen 32,1 miljoen mensen met hiv een levensreddende behandeling, maar bijna 9 miljoen hebben daar geen toegang toe; bij kinderen met hiv wordt maar 55 procent behandeld. Sinds 2010 daalde het aantal nieuwe infecties met 42 procent en het aantal sterfgevallen met 57 procent, maar in 2025 waren er nog 1,2 miljoen nieuwe besmettingen. De internationale financiering voor hiv-programma's daalde vorig jaar met 18 procent, de grootste daling in bijna twintig jaar, waardoor het doel om aids in 2030 te beëindigen buiten bereik raakt.",
+          "why": "",
+          "img": {
+            "commons": "File:Aids Schleife Berlin 2006.jpg"
+          },
+          "wiki": "World_AIDS_Day",
+          "sources": [
+            {
+              "name": "Suriname Times",
+              "url": "https://www.surinametimes.com/artikel/wereld-aidsdag-2026-bestrijding-van-aids-begint-met-toegang-tot-zorg"
+            }
+          ]
         }
       ],
       "brief": [],
