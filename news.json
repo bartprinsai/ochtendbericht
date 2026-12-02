@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-01T15:24:41+01:00",
+  "updated": "2026-12-02T06:24:00+01:00",
   "days": [
+    {
+      "date": "2026-12-02",
+      "intro": "Beleggingslegende Warren Buffett is op 96-jarige leeftijd overleden, Wall Street begint december met winst dankzij chip- en AI-aandelen, en Claude werkt nu ook op de Apple Watch.",
+      "today": [],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Warren Buffett (96) overleden",
+          "text": "Warren Buffett, die Berkshire Hathaway uitbouwde tot een van de grootste bedrijven ter wereld, is dinsdag op 96-jarige leeftijd overleden. Dat maakte Berkshire bekend. Buffett had de dagelijkse leiding al aan Greg Abel overgedragen en trad in september af als voorzitter; zijn zoon Howard Buffett leidt nu de raad van bestuur. Het concern bezit onder meer Duracell en Dairy Queen en heeft grote belangen in Coca-Cola en Apple.",
+          "why": "De opvolging was al geregeld, dus voor beleggers in Berkshire verandert er bestuurlijk weinig.",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2641897-bekende-amerikaanse-investeerder-en-filantroop-warren-buffett-96-overleden"
+            },
+            {
+              "name": "Business Wire (Berkshire Hathaway)",
+              "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "Wall Street begint december met winst",
+          "text": "Na een zwakke novembermaand sloten de Amerikaanse beurzen dinsdag hoger. De S&P 500 won 0,8 procent tot ongeveer 7.405 punten, de Nasdaq 1,3 procent en de Dow Jones 0,2 procent. Chip- en AI-aandelen leidden het herstel. Sterke cijfers over de industrie en het aantal vacatures wijzen op een stevige economie, waardoor de Fed voorzichtig kan blijven met renteverlagingen.",
+          "why": "",
+          "sources": [
+            {
+              "name": "The Motley Fool",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "Claude nu ook op de Apple Watch",
+          "text": "Anthropic heeft een eigen Claude-app voor de Apple Watch uitgebracht waarmee je met de AI-assistent kunt praten. De app werkt met alle abonnementen en vraagt om watchOS 26 en een gekoppelde iPhone met de nieuwste Claude-app. Gebruikers kunnen onder meer taal, stem en toegang tot agenda, herinneringen en locatie instellen.",
+          "why": "",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
+            }
+          ]
+        }
+      ],
+      "brief": []
+    },
     {
       "date": "2026-12-01",
       "intro": "De inflatie zakt naar 3,4 procent, banken lenen weer vaker kleine bedragen aan het mkb, en Anthropic en OpenAI vragen zelf om een rem op de krachtigste AI.",
