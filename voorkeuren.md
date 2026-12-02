@@ -60,6 +60,20 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 - Hoe de beurs (Wall Street) de maand of week begint.
 - Nieuwe Claude-functies (Claude op de Apple Watch).
 
+## Ondernemersles
+Elke dag één les voor ondernemers, verteld als een echt verhaal waar de les in zit.
+- Onderwerpen (allemaal, wisselend): verkopen en aanbod (offers, prijzen), marketing en klanten,
+  groeien en opschalen (systemen, personeel, delegeren), geld en mindset (cashflow, beleggen, beslissen).
+- Bronnen (allemaal, wisselend): bekende ondernemers (Hormozi, Buffett, Bezos, Jobs, Dan Martell e.d.),
+  klassieke boeken ($100M Offers, The Psychology of Money, Influence, The E-Myth e.d.), echte
+  bedrijfscases (hoe een bedrijf groot werd of de mist in ging), Nederlandse ondernemers en bedrijven
+  (Van der Valk, Coolblue, Booking, Bol e.d.).
+- Opbouw: het verhaal (±150 woorden, met concrete cijfers) en daarna "De les" in 1 à 2 zinnen.
+- Zakelijk en feitelijk. Alleen gecontroleerde feiten; geen verzonnen anekdotes of citaten.
+- Sluit aan bij het nieuws als dat kan (bv. een ondernemer die in het nieuws is).
+- Geen herhaling van een verhaal of les uit de afgelopen 30 dagen.
+- De regels voor het nieuws ("Niet opnemen" enz.) gelden hier niet.
+
 ## Op deze dag (geschiedenisles)
 Elke dag één gebeurtenis die op deze kalenderdag plaatsvond, minstens 25 jaar geleden.
 LET OP: de regels hierboven ("Niet opnemen", "bij twijfel weglaten", geen geweld/rampen/Midden-Oosten

@@ -58,6 +58,9 @@ article p{margin:0 0 10px}
 .hist .map a{color:inherit;white-space:nowrap}
 .hist .box{background:var(--band);border-radius:10px;padding:10px 12px;margin:0 0 10px}
 .hist .box p{margin:0}
+.biz{margin:28px 0 0;padding:18px 18px 8px;border:1px solid var(--line);border-radius:12px}
+.biz .who{font:700 13px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin:12px 0 2px}
+.biz .les{border-left:4px solid var(--ink);padding:2px 0 2px 12px;margin:4px 0 12px;font-weight:600}
 .brief{background:var(--band);border-radius:12px;padding:18px 18px 12px;margin:28px 0 0}
 .brief ul{margin:12px 0 0;padding-left:20px}
 .brief li{margin:0 0 8px}
@@ -184,6 +187,7 @@ function words(day){
   let t=day.intro||'';
   for(const i of day.items||[])t+=' '+i.title+' '+i.text+' '+(i.why||'');
   for(const b of day.brief||[])t+=' '+b;
+  if(day.business)t+=' '+(day.business.title||'')+' '+(day.business.text||'')+' '+(day.business.lesson||'');
   if(day.history)t+=' '+(day.history.title||'')+' '+(day.history.text||'')+' '+(day.history.now||'')+' '+(day.history.fact||'');
   return t.split(/\s+/).length;
 }
@@ -221,8 +225,9 @@ function render(idx){
   $('intro').textContent=day.intro||'';
   const groups=[...order,...new Set((day.items||[]).map(i=>i.topic).filter(t=>!order.includes(t)))]
     .map(t=>({t,items:(day.items||[]).filter(i=>i.topic===t)})).filter(g=>g.items.length);
-  const brief=day.brief||[],today=(day.today||[]).filter(t=>t&&t.text),hist=day.history&&day.history.text?day.history:null;
+  const biz=day.business&&day.business.text?day.business:null,brief=day.brief||[],today=(day.today||[]).filter(t=>t&&t.text),hist=day.history&&day.history.text?day.history:null;
   $('nav').innerHTML=groups.map(g=>'<a href="#'+slug(g.t)+'">'+esc(short[g.t]||g.t)+' <span>'+g.items.length+'</span></a>').join('')
+    +(biz?'<a href="#ondernemersles">Ondernemersles</a>':'')
     +(hist?'<a href="#op-deze-dag">Op deze dag</a>':'')
     +(brief.length?'<a href="#kort-gemeld">Kort gemeld <span>'+brief.length+'</span></a>':'');
   const prev=days[idx+1],next=days[idx-1];
@@ -233,6 +238,10 @@ function render(idx){
       +(i.why?'<p class="why">'+esc(i.why)+'</p>':'')
       +'<div class="src ui">'+(i.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article>'
     ).join('')+'</section>').join('')
+    +(biz?'<section class="biz" id="ondernemersles"><h2>Ondernemersles</h2>'+(biz.who?'<div class="who">'+esc(biz.who)+'</div>':'')
+      +'<article style="border:0;padding-top:4px"><h3>'+esc(biz.title)+'</h3>'+String(biz.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
+      +(biz.lesson?'<p class="les"><span class="lbl" style="font:700 12px/1.4 \'Public Sans\',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);display:block">De les</span>'+esc(biz.lesson)+'</p>':'')
+      +'<div class="src ui">'+(biz.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article></section>':'')
     +(hist?'<section class="hist" id="op-deze-dag"><h2>Op deze dag</h2><div class="yr"><b>'+(+hist.year<0?esc(-hist.year)+' v.Chr.':esc(hist.year))+'</b>'+(+hist.year?(+day.date.slice(0,4)-hist.year-(+hist.year<0?1:0))+' jaar geleden':'')+'</div>'
       +'<article style="border:0;padding-top:4px"><h3>'+esc(hist.title)+'</h3><figure id="hist-img" hidden></figure>'+String(hist.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
       +histMap(hist.place)
