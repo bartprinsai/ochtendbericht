@@ -63,8 +63,7 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 ## Op deze dag (geschiedenisles)
 Elke dag één gebeurtenis die op deze kalenderdag plaatsvond, minstens 25 jaar geleden.
 Het doel is van alles wat leren: de lezers zijn in bijna alle geschiedenis geïnteresseerd,
-van de vroegste beschavingen (Mesopotamië, Egypte, Perzen) tot 25 jaar geleden. Alleen de
-prehistorie liever niet.
+van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) tot 25 jaar geleden.
 
 ### Verdeling
 - Favoriet: Eerste en Tweede Wereldoorlog, samen ongeveer 2 keer per week (kijk in news.json naar
@@ -84,7 +83,8 @@ prehistorie liever niet.
 - Uitvindingen en wetenschap: ruimtevaart, computers, vervoer, medische doorbraken.
 - Ontdekkingsreizen en expedities, revoluties en opstanden, rampen, bijzondere mensen.
 - Koloniale geschiedenis, inclusief de schaduwkant (slavenhandel, geweld).
-- Sport alleen bij historisch grote momenten (bv. Jesse Owens 1936). Spionage en geld/munten zelden.
+- Ook prehistorie (vondsten als Ötzi, Lascaux), sport (kerstbestand 1914, Jesse Owens), spionage
+  (Mata Hari, Operatie Mincemeat) en geld/munten (goudstandaard, hyperinflatie).
 
 ### Hoe
 - Toon: zakelijk en feitelijk, zoals een goede encyclopedie. Geen opgeklopte spanning.
