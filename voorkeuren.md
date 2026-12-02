@@ -72,7 +72,7 @@ van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) to
 - GROTE keerpunten van WOI en WOII gaan voor de verdeling. Toets: liep de oorlog als geheel, of een
   heel front, hierna duidelijk anders? Bv. Pearl Harbor, Barbarossa, Midway, Stalingrad, D-Day,
   Hiroshima, de wapenstilstand van 1918. Niet: Market Garden, de Ardennen, een mislukte aanslag of
-  een losse slag die het verloop niet veranderde (die dingen gewoon mee in de verdeling). Grote keerpunten die worden ook gekozen als er
+  een losse slag die het verloop niet veranderde (die gaan gewoon mee in de verdeling). Grote keerpunten worden ook gekozen als er
   die week al 2 WO-lessen waren. Valt er op dezelfde datum een echt grote andere gebeurtenis (bv.
   Tiananmen 1989 tegenover Midway 1942), weeg dan af welke het belangrijkst is. Voor keerpunten in
   andere oorlogen (Waterloo, Austerlitz e.d.) geldt deze voorrang niet: die worden normaal afgewogen.
