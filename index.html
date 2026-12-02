@@ -43,7 +43,7 @@ article p{margin:0 0 10px}
 .src{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .src a{font:600 14px/1 "Public Sans",system-ui,sans-serif;color:var(--acc);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:36px;display:inline-flex;align-items:center;gap:6px}
 .src a::after{content:"↗";font-weight:400}
-.duim{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}.duim button{font:600 14px/1 "Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}.duim button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--bg)}.duim small{font:400 13px/1.3 "Public Sans",system-ui,sans-serif;color:var(--soft)}
+.duim{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}.duim button{font:600 14px/1 "Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}.duim button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--bg)}.brief .duim{margin-top:6px}.duim small{font:400 13px/1.3 "Public Sans",system-ui,sans-serif;color:var(--soft)}
 .hist{margin:28px 0 0;padding:18px 18px 8px;border:1px solid var(--line);border-radius:12px}
 .hist .yr{font:700 13px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin:12px 0 4px;font-variant-numeric:tabular-nums}
 .hist .yr b{font-size:28px;color:var(--ink);margin-right:8px;letter-spacing:-.01em}
@@ -337,7 +337,7 @@ function render(idx){
       +(hist.now?'<div class="box"><span class="lbl">Nu nog te merken</span><p>'+esc(hist.now)+'</p></div>':'')
       +(hist.fact?'<div class="box"><span class="lbl">Wist je dat?</span><p>'+esc(hist.fact)+'</p></div>':'')
       +'<div class="src ui">'+(hist.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div>'+duim(day.date,'hist',hist)+'</article></section>':'')
-    +(brief.length?'<div class="brief" id="kort-gemeld"><h2>Kort gemeld</h2><ul>'+brief.map(b=>'<li>'+esc(b)+'</li>').join('')+'</ul></div>':'')
+    +(brief.length?'<div class="brief" id="kort-gemeld"><h2>Kort gemeld</h2><ul>'+brief.map(b=>'<li>'+esc(b)+duim(day.date,'kort',{title:b,topic:'Kort gemeld'})+'</li>').join('')+'</ul></div>':'')
     +'<div class="days ui"><button type="button" id="prev"'+(prev?'':' disabled')+'>← Eerder<small>'+(prev?esc(fmtShort(prev.date)):'Geen eerdere')+'</small></button>'
     +'<button type="button" id="next"'+(next?'':' disabled')+'>Later →<small>'+(next?esc(fmtShort(next.date)):'Dit is de nieuwste')+'</small></button></div>'
     +'<button type="button" class="top ui" id="top">↑ Terug naar boven</button>'
