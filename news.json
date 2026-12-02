@@ -131,7 +131,26 @@
           ]
         }
       ],
-      "brief": []
+      "brief": [],
+      "history": {
+        "year": 1955,
+        "title": "Rosa Parks blijft zitten",
+        "text": "Op 1 december 1955 weigerde de 42-jarige naaister Rosa Parks in Montgomery, Alabama, haar plek in de bus af te staan aan een witte passagier. In de stad gold dat zwarte reizigers achterin zaten en moesten opstaan als het voorin vol was. De chauffeur, James F. Blake, liet haar door de politie arresteren. Vier dagen later werd ze veroordeeld tot 10 dollar boete plus 4 dollar proceskosten.\n\nOp de dag van het vonnis begon een busboycot. Zwarte inwoners liepen, carpoolden of namen taxi's. De boycot duurde 381 dagen en kostte het busbedrijf een groot deel van zijn inkomsten, omdat zwarte reizigers het merendeel van de klanten vormden. De leiding kwam in handen van een toen 26-jarige dominee: Martin Luther King Jr.\n\nDe stad sloeg terug. Het stadsbestuur zag de boycot als illegale chantage en klaagde tientallen leiders aan op grond van een oude anti-boycotwet; King werd veroordeeld. Ook werden huizen van leiders, onder wie dat van King, met bommen aangevallen. De beslissing kwam uiteindelijk van de rechter: in de zaak Browder v. Gayle verklaarde het Hooggerechtshof bus-segregatie ongrondwettelijk. Op 20 december 1956 stapten zwarte inwoners weer in, en gingen zitten waar ze wilden.",
+        "now": "De bus waarin Parks zat, staat nu in het Henry Ford Museum bij Detroit. Gescheiden zitplaatsen in het openbaar vervoer zijn in de VS sinds 1956 verboden.",
+        "fact": "Parks was niet de eerste: negen maanden eerder weigerde de 15-jarige scholiere Claudette Colvin precies hetzelfde in Montgomery.",
+        "place": {
+          "name": "Montgomery, Alabama, VS",
+          "lat": 32.3792,
+          "lon": -86.3077,
+          "span": 0.5
+        },
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott"
+          }
+        ]
+      }
     }
   ]
 }
