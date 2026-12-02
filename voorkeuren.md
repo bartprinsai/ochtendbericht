@@ -24,9 +24,12 @@ Ze gebruiken geen openbaar vervoer.
   Kleinere productnieuwtjes en updates niet.
 - Wetenschap en gezondheid: grote doorbraken en onderzoek met gevolgen voor het dagelijks leven
   (medisch, voeding, klimaat, ruimtevaart). Rubriek "Wetenschap & gezondheid".
-- Sport: alleen grote momenten, in elke sport: titels, finales, records, grote toernooien (WK, EK,
-  Olympische Spelen) en opvallend Nederlands succes. Geen gewone wedstrijduitslagen, transfernieuws
-  of ophef. Op gewone dagen blijft de rubriek "Sport" leeg.
+- Sport: alleen herenvoetbal, en alleen grote momenten: Oranje op een WK of EK (en kwalificatie
+  die beslist wordt), finales en titels (Champions League, Europa League, landskampioen Eredivisie),
+  records en opvallend Nederlands succes. Bij de Olympische Spelen alleen het voetbal.
+  Geen andere sporten (ook geen F1, tennis, darts, schaatsen, wielrennen), geen vrouwensport,
+  geen gewone wedstrijduitslagen, geen transfers of geruchten, geen ophef of schandalen.
+  Op gewone dagen blijft de rubriek "Sport" leeg.
 - Geschiedenis en WOII (nieuws, los van Op deze dag): alleen als er echt iets is (vondst, onderzoek,
   herdenking), max 1 bericht.
 
