@@ -76,8 +76,16 @@ Periodes en wat daarbinnen het meest interesseert:
 - Tweede Wereldoorlog: vooral het oorlogsverloop. Grote veldslagen (Stalingrad, D-Day, Midway,
   Ardennen), leiders en hun beslissingen, Nederland in de oorlog (mei '40, Hongerwinter,
   Market Garden). Holocaust en daders alleen af en toe.
+- Ontdekkingsreizen: Columbus, Magellaan, Vasco da Gama.
+- Tachtigjarige Oorlog: ontstaan van Nederland, Willem van Oranje.
+- Koloniale rijken: Brits Imperium, Belgisch Congo, dekolonisatie (o.a. Indonesië).
+- Franse Revolutie & Napoleon (1789-1815): revolutie, terreur, Napoleons oorlogen.
+- Amerikaanse geschiedenis: onafhankelijkheid, Burgeroorlog, Lincoln.
+- Industriële Revolutie: stoom, fabrieken, spoorwegen, de 19e eeuw.
+- Russische Revolutie: de tsaren, Lenin, Stalin.
 - Koude Oorlog: ruimtevaartrace, crises en atoomdreiging (Cubacrisis, Berlijnse Muur), val van
   de Sovjet-Unie 1989-1991. Spionage minder.
+- Recente geschiedenis (tot 25 jaar geleden): Golfoorlog, Joegoslavië, 9/11.
 
 Soorten verhalen (alle welkom):
 - Machthebbers: opkomst naar de macht, val en ondergang, moorden en staatsgrepen, grote
