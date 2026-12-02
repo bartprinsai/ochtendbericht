@@ -56,3 +56,6 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 ## Eerder als goed beoordeeld
 - Inflatiecijfers van het CBS.
 - Ontwikkelingen bij grote AI-bedrijven.
+- Overlijden van een bekende belegger/zakenman (Warren Buffett, 2 dec 2026).
+- Hoe de beurs (Wall Street) de maand of week begint.
+- Nieuwe Claude-functies (Claude op de Apple Watch).
