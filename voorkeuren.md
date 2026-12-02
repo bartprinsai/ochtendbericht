@@ -62,7 +62,8 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 
 ## Op deze dag (geschiedenisles)
 Elke dag één gebeurtenis die op deze kalenderdag plaatsvond, minstens 25 jaar geleden.
-- Periodes (allemaal welkom, wissel af): WOII, Koude Oorlog (ruimtevaartrace, crises en
+- Periodes (allemaal welkom, wissel af): Eerste Wereldoorlog (loopgraven, grote veldslagen,
+  keerpunten, wapenstilstand), WOII, Koude Oorlog (ruimtevaartrace, crises en
   atoomdreiging zoals Cubacrisis en Berlijnse Muur, val van de Sovjet-Unie 1989-1991; spionage
   minder), Gouden Eeuw & VOC, Oudheid & Middeleeuwen (Romeinse Rijk, Grieken & Alexander de Grote,
   Vikingen & ridders, grote rijken buiten Europa zoals Mongolen, Ottomanen, Egypte).
