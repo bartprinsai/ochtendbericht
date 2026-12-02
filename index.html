@@ -266,6 +266,16 @@ function duim(dag,soort,o){
   const id=soort+'|'+String(o.title||'').slice(0,120);
   return '<div class="duim ui" data-dag="'+esc(dag)+'" data-soort="'+soort+'" data-rub="'+esc(o.topic||(soort==='biz'?'Ondernemersles':'Op deze dag'))+'" data-titel="'+esc(o.title||'')+'" data-id="'+esc(id)+'"></div>';
 }
+let fb={};
+function fbKey(el){return el.dataset.dag+'|'+el.dataset.soort+'|'+String(el.dataset.titel||'').slice(0,200)}
+function laadFb(){
+  if(!API_URL)return;
+  fetch(API_URL+(API_URL.includes('?')?'&':'?')+'v=feedback&dagen=16&t='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(j=>{
+    if(!j||!Array.isArray(j.stemmen))return;
+    const n={};j.stemmen.forEach(x=>{const k=x.dag+'|'+x.soort+'|'+x.titel;(n[k]=n[k]||{})[x.lezer]=+x.stem});
+    fb=n;document.querySelectorAll('.duim').forEach(el=>{if(!el.dataset.kies)tekenDuim(el)});
+  }).catch(()=>{});
+}
 function lezer(){try{return localStorage.getItem('ob-lezer')||''}catch(e){return ''}}
 function stemmen(){try{return JSON.parse(localStorage.getItem('ob-stem')||'{}')}catch(e){return {}}}
 function tekenDuim(el,msg){
@@ -275,16 +285,19 @@ function tekenDuim(el,msg){
     el.querySelectorAll('button').forEach(b=>b.onclick=()=>{try{localStorage.setItem('ob-lezer',b.dataset.l)}catch(e){};const s=+el.dataset.kies;delete el.dataset.kies;stem(el,s)});
     return;
   }
-  const v=stemmen()[l+'|'+el.dataset.dag+'|'+el.dataset.id]||0;
+  const st=stemmen(),lk=l+'|'+el.dataset.dag+'|'+el.dataset.id,srv=fb[fbKey(el)]||{};
+  const v=(lk in st)?st[lk]:(l&&srv[l])||0;
+  const ander=['Bart','Anne'].filter(x=>x!==l&&srv[x]).map(x=>x+': '+(srv[x]>0?'👍':'👎')).join(' · ');
   el.innerHTML='<button type="button" data-s="1" aria-pressed="'+(v===1)+'" aria-label="Goed bericht">👍 Goed</button><button type="button" data-s="-1" aria-pressed="'+(v===-1)+'" aria-label="Minder goed bericht">👎 Minder</button>'
-    +(msg?'<small>'+esc(msg)+'</small>':'');
+    +(ander?'<small>'+esc(ander)+'</small>':'')+(msg?'<small>'+esc(msg)+'</small>':'');
   el.querySelectorAll('button').forEach(b=>b.onclick=()=>stem(el,+b.dataset.s));
 }
 function stem(el,s){
   const l=lezer();
   if(!l){el.dataset.kies=s;tekenDuim(el);return}
-  const st=stemmen(),k=l+'|'+el.dataset.dag+'|'+el.dataset.id,nieuw=(st[k]===s)?0:s;
-  if(nieuw)st[k]=nieuw;else delete st[k];
+  const st=stemmen(),k=l+'|'+el.dataset.dag+'|'+el.dataset.id,srv=fb[fbKey(el)]||(fb[fbKey(el)]={});
+  const oud=(k in st)?st[k]:(srv[l]||0),nieuw=(oud===s)?0:s;
+  st[k]=nieuw;srv[l]=nieuw;
   try{localStorage.setItem('ob-stem',JSON.stringify(st))}catch(e){}
   tekenDuim(el,nieuw?'Opgeslagen ('+l+')':'Stem ingetrokken');
   if(!API_URL)return;
@@ -614,8 +627,8 @@ function loadVk(){
   fetch(API_URL+(API_URL.includes('?')?'&':'?')+'v=verkeer&t='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(j=>{vk=j;if(cur===0)drawVk()}).catch(()=>{});
 }
 setInterval(loadVk,5*60*1000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadVk()});
-loadWx();loadVk();loadMk();loadIntra();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){loadVk();laadFb()}});
+loadWx();loadVk();loadMk();loadIntra();laadFb();
 
 fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
   days=(j.days||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
