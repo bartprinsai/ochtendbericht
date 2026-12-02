@@ -68,32 +68,47 @@ naar de afgelopen 7 dagen). Is er op een WO-dag niets goeds uit WOI/WOII op die 
 beste gebeurtenis uit een andere periode.
 Mix van grote, bekende momenten en minder bekende gebeurtenissen.
 
-Periodes en wat daarbinnen het meest interesseert:
-- Oudheid & Middeleeuwen: Romeinse Rijk, Grieken & Alexander de Grote, Vikingen & ridders,
-  grote rijken buiten Europa (Mongolen, Ottomanen, Egypte).
-- Gouden Eeuw & VOC: de VOC als bedrijf (eerste aandelen, winsten, handelsposten), zeeslagen
-  en ontdekkers (De Ruyter, Tasman, Barentsz), Hoorn en Enkhuizen als VOC-steden (Coen,
-  Schouten), en ook de schaduwkant (slavenhandel, geweld in de koloniën).
-- Eerste Wereldoorlog: loopgraven en veldslagen (Somme, Verdun, Ieper), nieuwe wapens (gas,
-  tanks, vliegtuigen, U-boten), hoe het begon en eindigde (Sarajevo, wapenstilstand, Versailles).
-- Tweede Wereldoorlog: vooral het oorlogsverloop. Grote veldslagen (Stalingrad, D-Day, Midway,
-  Ardennen), leiders en hun beslissingen, Nederland in de oorlog (mei '40, Hongerwinter,
-  Market Garden). Holocaust en daders alleen af en toe.
-- Ontdekkingsreizen: Columbus, Magellaan, Vasco da Gama.
-- Tachtigjarige Oorlog: ontstaan van Nederland, Willem van Oranje.
-- Koloniale rijken: Brits Imperium, Belgisch Congo, dekolonisatie (o.a. Indonesië).
-- Franse Revolutie & Napoleon (1789-1815): revolutie, terreur, Napoleons oorlogen.
-- Amerikaanse geschiedenis: onafhankelijkheid, Burgeroorlog, Lincoln.
-- Industriële Revolutie: stoom, fabrieken, spoorwegen, de 19e eeuw.
-- Russische Revolutie: de tsaren, Lenin, Stalin.
-- Koude Oorlog: ruimtevaartrace, crises en atoomdreiging (Cubacrisis, Berlijnse Muur), val van
-  de Sovjet-Unie 1989-1991. Spionage minder.
-- Recente geschiedenis (tot 25 jaar geleden): Golfoorlog, Joegoslavië, 9/11.
+Periodes en wat daarbinnen het meest interesseert (chronologisch):
+- Vroegste beschavingen: Mesopotamië en de Perzen (Babylon, eerste wetten, Perzische Rijk).
+  NIET: prehistorie en het oude Egypte.
+- Oude Grieken: oorlogen (Perzische oorlogen, Thermopylae, Peloponnesische oorlog), Alexander de
+  Grote, Athene en de denkers, Griekse uitvindingen (Archimedes, Antikythera-mechanisme).
+- Romeinse Rijk: keizers en intriges, legioenen en veldslagen (Hannibal, Teutoburgerwoud, Gallische
+  oorlog), de val van Rome, Romeinen in Nederland (Limes, Bataven).
+- Grote rijken buiten Europa: Mongolen, Ottomanen, China en Japan, Azteken/Maya/Inca.
+- Middeleeuwen: Vikingen, kruistochten, ridders en veldslagen (Hastings, Agincourt, Honderdjarige
+  Oorlog), Karel de Grote en koningen, de Pest, kerk en macht (pausen, inquisitie, heksenvervolging).
+- Renaissance (1400-1600): ontdekkingsreizen (Columbus, Magellaan, Vasco da Gama), uitvindingen
+  (boekdrukkunst, Da Vinci, Galilei), Reformatie, Spaanse verovering van Amerika (Cortés, Pizarro).
+- Tachtigjarige Oorlog: Willem van Oranje, belegeringen (Leiden, Haarlem, Alkmaar), de Spaanse
+  kant (Alva, Filips II), Vrede van Münster en het ontstaan van Nederland.
+- Gouden Eeuw & VOC: de VOC als bedrijf, zeeslagen en ontdekkers (De Ruyter, Tasman, Barentsz),
+  Hoorn en Enkhuizen als VOC-steden (Coen, Schouten), de schaduwkant (slavenhandel, geweld in de
+  koloniën), Rampjaar 1672, Engelse oorlogen, wetenschap en kunst, tulpenmanie en de eerste beurs.
+- 18e eeuw: Amerikaanse onafhankelijkheid, Franse Revolutie, Peter en Catharina de Grote,
+  Pruisen en Frederik de Grote.
+- Napoleon: veldslagen (Austerlitz, Borodino, Waterloo), veldtocht naar Rusland, Napoleon in
+  Nederland, zijn opkomst en val.
+- 19e eeuw: Amerikaanse Burgeroorlog, Industriële Revolutie, Wilde Westen, Duitse eenwording.
+- Koloniale tijd: Nederlands-Indië, Brits Imperium, Belgisch Congo, Opiumoorlogen en China.
+- Rusland 1900-1953: val van de tsaar, Lenin en de revolutie, Stalin, Russisch-Japanse oorlog.
+- Eerste Wereldoorlog: loopgraven en veldslagen (Somme, Verdun, Ieper), nieuwe wapens, hoe het
+  begon en eindigde, oostfront, Gallipoli en Midden-Oosten, oorlog op zee, Spaanse griep.
+- Interbellum: opkomst van Hitler, crisis van 1929 en hyperinflatie, Spaanse Burgeroorlog,
+  Mussolini en het fascisme.
+- Tweede Wereldoorlog: vooral het oorlogsverloop. Blitzkrieg 1939-40, grote veldslagen
+  (Stalingrad, D-Day, Midway, Ardennen), bombardementen, techniek en wapens (V2, radar, Enigma,
+  atoombom), leiders en hun beslissingen, Nederland in de oorlog (mei '40, Hongerwinter, Market
+  Garden), einde en nasleep (val van Berlijn, Neurenberg, Marshallplan). Holocaust en daders af en toe.
+- Koude Oorlog: ruimtevaartrace, crises en atoomdreiging, kernwapens, Korea en Vietnam, opstanden
+  in het Oostblok, Mao en China, val van de Sovjet-Unie. Spionage minder.
+- Recente geschiedenis (tot 25 jaar geleden): Golfoorlog, Joegoslavië, 9/11, Tsjernobyl en andere rampen.
 
 Soorten verhalen (alle welkom):
 - Machthebbers: opkomst naar de macht, val en ondergang, moorden en staatsgrepen, grote
   veroveraars (Alexander, Napoleon, Dzjengis Khan).
-- Ondernemers & bedrijven: oprichting van grote merken, beurscrashes en bubbels (tulpenmanie,
+- Ondernemers & bedrijven (VOC en handelshuizen, robber barons, 20e-eeuwse merken, tech-tijdperk):
+  oprichting van grote merken, beurscrashes en bubbels (tulpenmanie,
   1929, dotcom), grote fortuinen (Rockefeller, Carnegie, Rothschild), faillissementen en schandalen.
 - Uitvindingen & wetenschap: ruimtevaart, computers en internet, vervoer (auto, vliegtuig,
   stoommachine), medische doorbraken.
