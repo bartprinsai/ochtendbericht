@@ -128,6 +128,8 @@ van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) to
 - Geen gebeurtenis die al in archief.json staat (dus ook volgend jaar op dezelfde datum niet nog eens).
 - Een gebeurtenis zonder eigen Wikipedia-artikel mag ook: dan een foto van het schip, het gebouw,
   het bedrijf of de plek, en anders zonder foto. Het verhaal gaat voor de foto.
-- Plaatjes (bij nieuws, ondernemersles en geschiedenis) nooit van een portret van een echt persoon:
-  kies het bedrijf, de plek, het gebouw of het voorwerp.
+- Plaatjes (bij nieuws, ondernemersles en geschiedenis): gaat het verhaal over een persoon, dan GEEN
+  plaatje (geen vervangend gebouw of voorwerp). Uitzondering: personen die vóór ±1850 overleden; dan
+  het Wikipedia-artikel over die persoon (geschilderd portret). Gaat het over een gebeurtenis, bedrijf,
+  product of plek: de foto van dat Wikipedia-artikel. Nooit een foto van een bekend persoon.
 - De nieuwsrubriek "Geschiedenis" (nieuws over geschiedenis, zoals vondsten) staat hier los van.
