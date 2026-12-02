@@ -1,13 +1,13 @@
 # Voorkeuren Ochtendbericht
 
 Dit bestand bepaalt wat er wel en niet op de pagina komt. De ochtendtaak leest het elke dag
-en volgt het strikt. Bij twijfel: weglaten. Liever 5 berichten die ertoe doen dan 9 met opvulling.
+en volgt het strikt. Bij twijfel: weglaten. Liever een paar berichten die ertoe doen dan veel met opvulling.
 
 Opbouw van dit bestand:
-1. NIEUWS: Lezers, Krijgt voorrang, Niet opnemen, Wereld, Vandaag gebeurt er, Eerder als goed
-   beoordeeld, Eerder als slecht beoordeeld.
-2. PLAATJES: geldt voor alles (nieuws, ondernemersles, geschiedenisles).
-3. ONDERNEMERSLES en OP DEZE DAG: elk met eigen regels. De nieuwsregels ("Niet opnemen", "bij
+1. NIEUWS: Lezers, Krijgt voorrang, Niet opnemen, Wereld, Vandaag gebeurt er, Deze week, Eerder als
+   goed beoordeeld, Eerder als slecht beoordeeld.
+2. PLAATJES: geldt voor alles (nieuws, ondernemersles, geschiedenisles, hoe werkt het).
+3. OP DEZE DAG, ONDERNEMERSLES en HOE WERKT HET?: elk met eigen regels. De nieuwsregels ("Niet opnemen", "bij
    twijfel weglaten", geen geweld/rampen/Midden-Oosten enz.) gelden daar niet.
 
 ## Lezers
@@ -75,6 +75,14 @@ die vandaag ingaat, een deadline (belasting, toeslagen), een belangrijke publica
 rentebesluit of inflatiecijfers), iets in de regio dat hun dag beïnvloedt. Geen debatten of
 vergaderingen. Niets gevonden: lijst leeg laten.
 
+## Deze week
+Wat er de komende 7 dagen gebeurt en de lezers raakt: een feestdag (bv. pakjesavond, kerst),
+de klok die verzet wordt, een deadline van de Belastingdienst of toeslagen, regels of prijzen die
+ingaan (in de laatste week van december: wat er per 1 januari verandert). Ook een deadline verder
+weg als ze er nu iets voor moeten doen (bv. vóór 31 december investeren voor de KIA). Max 4 punten,
+elk met een korte datum ("Za 5 dec", "Vóór 31 dec") en één of twee zinnen. Niet hetzelfde als
+"Vandaag gebeurt er" (dat is alleen vandaag). Niets gevonden: leeg laten.
+
 ## Eerder als goed beoordeeld
 - Inflatiecijfers van het CBS.
 - Ontwikkelingen bij grote AI-bedrijven.
@@ -92,7 +100,7 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 - Olieprijs omhoog door mijnen bij de Straat van Hormuz.
 - Kleine productnieuwtjes in tech, zoals een nieuwe Claude-app op de Apple Watch.
 
-## Plaatjes (nieuws, ondernemersles en geschiedenisles)
+## Plaatjes (nieuws, geschiedenisles, ondernemersles en hoe werkt het)
 ALTIJD een foto bij elk bericht en elke les; geen icoontjes. Zoek elke ochtend de best passende,
 vrij te gebruiken foto (Wikimedia Commons of Wikipedia); liever iets meer moeite voor een beter resultaat.
 - Het liefst een foto van het moment of de gebeurtenis zelf: mensen die erbij waren (soldaten,
@@ -169,3 +177,14 @@ van de prehistorie en de vroegste beschavingen (Mesopotamië, Egypte, Perzen) to
 - Geen 'wat als'-speculatie, geen reeksen over meerdere dagen, geen quiz, geen lees-/kijktips.
 - Geen gebeurtenis die al in archief.json staat (dus ook volgend jaar op dezelfde datum niet nog eens).
 - De nieuwsrubriek "Geschiedenis" (nieuws over geschiedenis, zoals vondsten) staat hier los van.
+
+## Hoe werkt het?
+Elke dag één alledaags ding helder uitgelegd: hoe het werkt, met een paar concrete getallen.
+- Onderwerpen wisselen: techniek (GPS, wifi, een warmtepomp, een vliegtuig), natuur (onweer, getijden,
+  het noorderlicht), het lichaam (spieren, slaap, het immuunsysteem), geld en economie (hoe een bank
+  geld maakt, hoe inflatie ontstaat) en dagelijkse dingen (een magnetron, een rookmelder, een kassa).
+- Mag aansluiten bij het nieuws van de dag, maar hoeft niet.
+- Opbouw: ±150 woorden (100–200) in 2 of 3 korte alinea's, eenvoudige taal zonder vakjargon (leg een
+  vakterm meteen uit), daarna "Kort gezegd" in één zin.
+- Feiten en getallen controleren; bij twijfel weglaten of een ander onderwerp kiezen.
+- Niet herhalen: kijk in archief.json ("howto") wat er al geweest is.

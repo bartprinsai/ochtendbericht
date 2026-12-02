@@ -86,7 +86,40 @@
         "img": {
           "commons": "File:See's Candies headquarters - December 2025 - Sarah Stierch 01.jpg"
         }
-      }
+      },
+      "howto": {
+        "title": "Hoe weet je telefoon waar je bent?",
+        "text": "Rond de aarde draaien ruim dertig GPS-satellieten, op ongeveer 20.000 kilometer hoogte. Elke satelliet heeft een atoomklok aan boord en zendt steeds hetzelfde bericht uit: ik ben hier, en het is nu precies zo laat.\n\nJe telefoon vangt die signalen op en kijkt hoe lang ze onderweg waren. Het signaal reist met de lichtsnelheid, dus uit die paar honderdsten van een seconde volgt de afstand tot elke satelliet. Met drie afstanden weet je telefoon in principe waar je bent. Er is een vierde satelliet nodig, omdat de klok in je telefoon lang niet zo nauwkeurig is als een atoomklok.\n\nEr speelt nog iets mee: door Einsteins relativiteitstheorie lopen de klokken in de satellieten elke dag zo'n 38 miljoenste seconde voor. Dat klinkt als niets, maar zonder correctie zou je plaats er elke dag ongeveer 11 kilometer verder naast zitten.",
+        "short": "Je telefoon rekent uit hoe lang tijdsignalen van satellieten onderweg zijn en bepaalt zo tot op een paar meter waar je staat.",
+        "img": {
+          "commons": "File:GPS Satellite NASA art-iif.jpg"
+        },
+        "wiki": "Global_Positioning_System",
+        "sources": [
+          {
+            "name": "Wikipedia: GPS",
+            "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+          },
+          {
+            "name": "Wikipedia: foutenanalyse GPS",
+            "url": "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"
+          }
+        ]
+      },
+      "week": [
+        {
+          "when": "Za 5 dec",
+          "text": "Sinterklaasavond (pakjesavond)."
+        },
+        {
+          "when": "Vóór 31 dec",
+          "text": "Als zzp'er dit jaar nog iets zakelijks kopen? Wie in 2026 in totaal tussen € 2.901 en € 398.236 investeert, mag een deel van de winst aftrekken (KIA): tot € 71.683 aan investeringen is dat 28 procent. Losse aankopen tellen pas mee vanaf € 450.",
+          "source": {
+            "name": "Belastingdienst",
+            "url": "https://belastingdienst.nl/wps/wcm/connect/nl/ondernemers/content/ik-heb-een-investering-gedaan-heb-ik-recht-op-de-kleinschaligheidsinvesteringsaftrek-kia"
+          }
+        }
+      ]
     },
     {
       "date": "2026-12-01",
@@ -223,7 +256,40 @@
         "img": {
           "commons": "File:Coolblue Oostplein.jpg"
         }
-      }
+      },
+      "howto": {
+        "title": "Hoe haalt een warmtepomp warmte uit koude lucht?",
+        "text": "Een warmtepomp werkt als een koelkast, maar dan andersom: een koelkast pompt warmte naar buiten, een warmtepomp haalt warmte van buiten naar binnen. Zelfs lucht van een paar graden onder nul bevat nog warmte.\n\nIn de buitenunit stroomt een koudemiddel dat al bij heel lage temperatuur verdampt. Daarbij neemt het warmte op uit de lucht die de ventilator erlangs blaast. Een compressor perst dat gas samen tot ongeveer 25 bar, waardoor het heet wordt, tot zo'n 60 graden. Binnen geeft het gas die warmte af aan het water van je verwarming, koelt af en wordt weer vloeibaar. Een ventiel laat de druk daarna zakken en het rondje begint opnieuw.\n\nDe stroom is alleen nodig om de warmte te verplaatsen, niet om haar te maken. Daarom levert een warmtepomp gemiddeld zo'n 3 tot 4 kWh warmte per kWh stroom. Hoe kouder het buiten is, hoe harder de compressor moet werken en hoe lager dat rendement.",
+        "short": "Een warmtepomp maakt geen warmte maar verplaatst haar, en haalt daardoor met één kWh stroom meerdere kWh warmte uit de buitenlucht.",
+        "img": {
+          "commons": "File:Carrier Outdoor Split Air Conditioner Heat Pump System (55005181522).jpg"
+        },
+        "wiki": "Heat_pump",
+        "sources": [
+          {
+            "name": "ANWB",
+            "url": "https://www.anwb.nl/energie/welke-warmtepomp-kies-ik"
+          },
+          {
+            "name": "ID.nl",
+            "url": "https://id.nl/energie-en-klimaat/klimaat-en-luchtkwaliteit/klimaatbeheersing/de-warmtepomp-in-een-notendop"
+          }
+        ]
+      },
+      "week": [
+        {
+          "when": "Za 5 dec",
+          "text": "Sinterklaasavond (pakjesavond)."
+        },
+        {
+          "when": "Vóór 31 dec",
+          "text": "Als zzp'er dit jaar nog iets zakelijks kopen? Wie in 2026 in totaal tussen € 2.901 en € 398.236 investeert, mag een deel van de winst aftrekken (KIA): tot € 71.683 aan investeringen is dat 28 procent. Losse aankopen tellen pas mee vanaf € 450.",
+          "source": {
+            "name": "Belastingdienst",
+            "url": "https://belastingdienst.nl/wps/wcm/connect/nl/ondernemers/content/ik-heb-een-investering-gedaan-heb-ik-recht-op-de-kleinschaligheidsinvesteringsaftrek-kia"
+          }
+        }
+      ]
     }
   ]
 }
