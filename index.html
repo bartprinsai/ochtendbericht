@@ -57,6 +57,17 @@ article p{margin:0 0 10px}
 .biz{margin:28px 0 0;padding:18px 18px 8px;border:1px solid var(--line);border-radius:12px}
 .biz .who{font:700 13px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin:12px 0 2px}
 .biz .les{border-left:4px solid var(--ink);padding:2px 0 2px 12px;margin:4px 0 12px;font-weight:600}
+.thumb{float:right;width:88px;height:88px;margin:4px 0 8px 14px;border-radius:10px;overflow:hidden;background:var(--band);display:flex;align-items:center;justify-content:center}
+.thumb img,.wfig img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.thumb.logo img,.wfig.logo img{object-fit:contain;padding:8px;box-sizing:border-box;background:#fff}
+.thumb svg{width:44px;height:44px}
+article::after{content:"";display:block;clear:both}
+.wfig{margin:4px 0 14px}
+.wfig .box-img{height:210px;border-radius:10px;overflow:hidden;background:var(--band);display:flex;align-items:center;justify-content:center}
+.wfig.ico .box-img{height:110px}
+.wfig .box-img svg{width:56px;height:56px}
+.wfig figcaption{font:400 12.5px/1.4 "Public Sans",system-ui,sans-serif;color:var(--soft);margin-top:6px}
+.wfig figcaption a{color:inherit}
 .brief{background:var(--band);border-radius:12px;padding:18px 18px 12px;margin:28px 0 0}
 .brief ul{margin:12px 0 0;padding-left:20px}
 .brief li{margin:0 0 8px}
@@ -188,6 +199,62 @@ function words(day){
   return t.split(/\s+/).length;
 }
 
+// ---------- Plaatjes: eigen foto (Wikimedia Commons) of Wikipedia-hoofdfoto; anders een icoon ----------
+const ICO={
+ 'Nederland & politiek':'<path d="M8 40h32M10 36h28M12 20v16M20 20v16M28 20v16M36 20v16M8 20h32L24 9z"/>',
+ 'Wereld':'<circle cx="24" cy="24" r="15"/><path d="M9 24h30M24 9c5 5 5 25 0 30M24 9c-5 5-5 25 0 30"/>',
+ 'Economie & geld':'<path d="M9 39h30M12 33l8-9 6 5 10-13"/><path d="M30 16h6v6"/>',
+ 'Tech & AI':'<rect x="14" y="14" width="20" height="20" rx="3"/><rect x="20" y="20" width="8" height="8"/><path d="M19 9v5M24 9v5M29 9v5M19 34v5M24 34v5M29 34v5M9 19h5M9 24h5M9 29h5M34 19h5M34 24h5M34 29h5"/>',
+ 'Regio West-Friesland':'<path d="M24 41s-11-12-11-20a11 11 0 0 1 22 0c0 8-11 20-11 20z"/><circle cx="24" cy="21" r="4"/>',
+ 'Geschiedenis':'<path d="M15 9h18M15 39h18M17 9c0 9 14 9 14 15s-14 6-14 15M31 9c0 9-14 9-14 15s14 6 14 15"/>',
+ 'biz':'<path d="M18 33h12M19 37h10M24 9a10 10 0 0 0-6 18c1 1 1 3 1 6h10c0-3 0-5 1-6a10 10 0 0 0-6-18z"/>',
+ 'hist':'<path d="M15 9h18M15 39h18M17 9c0 9 14 9 14 15s-14 6-14 15M31 9c0 9-14 9-14 15s14 6 14 15"/>'
+};
+const icoSvg=k=>'<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'+(ICO[k]||ICO['Geschiedenis'])+'</svg>';
+function imgAttrs(o,ico){
+  const a=' data-ico="'+esc(ico)+'"';
+  if(o&&o.img&&o.img.commons)return a+' data-commons="'+esc(o.img.commons)+'"';
+  if(o&&o.wiki)return a+' data-wiki="'+esc(o.wiki)+'"';
+  return a;
+}
+function setIco(el){
+  el.classList.add('ico');
+  const t=el.tagName==='FIGURE'?el.querySelector('.box-img'):el;
+  t.innerHTML=icoSvg(el.dataset.ico);
+  const c=el.querySelector('figcaption');if(c)c.remove();
+}
+function fillImgs(){
+  document.querySelectorAll('[data-ico]').forEach(el=>{
+    const big=el.tagName==='FIGURE',box=big?el.querySelector('.box-img'):el,w=big?960:330;
+    const show=(url,cap,logo)=>{
+      el.classList.toggle('logo',!!logo);
+      box.innerHTML='<img src="'+esc(url)+'" alt="'+esc(el.dataset.alt||'')+'" loading="lazy">';
+      box.querySelector('img').onerror=()=>setIco(el);
+      if(big&&cap){const f=document.createElement('figcaption');f.innerHTML=cap;el.appendChild(f)}
+    };
+    if(el.dataset.commons){
+      const t=el.dataset.commons.replace(/^File:/,'');
+      fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth='+w+'&titles='+encodeURIComponent('File:'+t)).then(r=>r.json()).then(j=>{
+        const p=Object.values((j.query||{}).pages||{})[0],i=p&&p.imageinfo&&p.imageinfo[0];
+        if(!i)return setIco(el);
+        const m=i.extmetadata||{},txt=x=>String((x||{}).value||'').replace(/<[^>]+>/g,'').trim();
+        const who=txt(m.Artist),lic=txt(m.LicenseShortName);
+        show(i.thumburl||i.url,'Beeld: <a href="'+esc(i.descriptionurl)+'" target="_blank" rel="noopener">'+esc([who,lic].filter(Boolean).join(', ')||'Wikimedia Commons')+'</a>',/logo|\.svg/i.test(t));
+      }).catch(()=>setIco(el));
+      return;
+    }
+    if(el.dataset.wiki){
+      const t=el.dataset.wiki.replace(/ /g,'_');
+      fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t)).then(r=>r.ok?r.json():null).then(j=>{
+        const im=j&&(j.thumbnail||j.originalimage);if(!im)return setIco(el);
+        const o=j.originalimage,url=(o&&o.width<=w)?o.source:im.source.replace(/\/(\d+)px-/,'/'+w+'px-');
+        show(url,'Beeld: <a href="https://en.wikipedia.org/wiki/'+esc(encodeURIComponent(t))+'" target="_blank" rel="noopener">Wikipedia</a>',/logo|\.svg/i.test(im.source));
+      }).catch(()=>setIco(el));
+      return;
+    }
+    setIco(el);
+  });
+}
 function histMap(p){
   if(!p||!isFinite(p.lat)||!isFinite(p.lon))return '';
   const lat=+p.lat,lon=+p.lon,d=isFinite(p.span)&&p.span>0?+p.span:3,dx=d/Math.max(.2,Math.cos(lat*Math.PI/180));
@@ -214,16 +281,16 @@ function render(idx){
   $('main').innerHTML=(today.length?'<div class="today" id="vandaag"><h2>Vandaag gebeurt er</h2><ol>'+today.map(t=>'<li><time>'+esc(t.time||'Hele dag')+'</time><span>'+esc(t.text)+(t.source&&/^https:\/\//.test(t.source.url)?' <a href="'+esc(t.source.url)+'" target="_blank" rel="noopener" class="ui" style="font-size:13px">'+esc(t.source.name)+' ↗</a>':'')+'</span></li>').join('')+'</ol></div>':'')
     +(idx===0?'<div class="card" id="weer" hidden></div><div class="card" id="verkeer" hidden></div><div class="card" id="koersen" hidden></div>':'')
     +groups.map(g=>'<section id="'+slug(g.t)+'"><h2>'+esc(g.t)+'</h2>'+g.items.map(i=>
-      '<article><h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'
+      '<article><div class="thumb"'+imgAttrs(i,i.topic)+' data-alt="'+esc(i.title)+'"></div><h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'
       +(i.why?'<p class="why">'+esc(i.why)+'</p>':'')
       +'<div class="src ui">'+(i.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article>'
     ).join('')+'</section>').join('')
     +(biz?'<section class="biz" id="ondernemersles"><h2>Ondernemersles</h2>'+(biz.who?'<div class="who">'+esc(biz.who)+'</div>':'')
-      +'<article style="border:0;padding-top:4px"><h3>'+esc(biz.title)+'</h3>'+String(biz.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
+      +'<article style="border:0;padding-top:4px"><h3>'+esc(biz.title)+'</h3><figure class="wfig"'+imgAttrs(biz,'biz')+' data-alt="'+esc(biz.title)+'"><div class="box-img"></div></figure>'+String(biz.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
       +(biz.lesson?'<p class="les"><span class="lbl" style="font:700 12px/1.4 \'Public Sans\',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);display:block">De les</span>'+esc(biz.lesson)+'</p>':'')
       +'<div class="src ui">'+(biz.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div></article></section>':'')
     +(hist?'<section class="hist" id="op-deze-dag"><h2>Op deze dag</h2><div class="yr"><b>'+(+hist.year<0?esc(-hist.year)+' v.Chr.':esc(hist.year))+'</b>'+(+hist.year?(+day.date.slice(0,4)-hist.year-(+hist.year<0?1:0))+' jaar geleden':'')+'</div>'
-      +'<article style="border:0;padding-top:4px"><h3>'+esc(hist.title)+'</h3>'+String(hist.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
+      +'<article style="border:0;padding-top:4px"><h3>'+esc(hist.title)+'</h3><figure class="wfig"'+imgAttrs(hist,'hist')+' data-alt="'+esc(hist.title)+'"><div class="box-img"></div></figure>'+String(hist.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')
       +histMap(hist.place)
       +(hist.now?'<div class="box"><span class="lbl">Nu nog te merken</span><p>'+esc(hist.now)+'</p></div>':'')
       +(hist.fact?'<div class="box"><span class="lbl">Wist je dat?</span><p>'+esc(hist.fact)+'</p></div>':'')
@@ -237,6 +304,7 @@ function render(idx){
   $('next').onclick=()=>go(cur-1);
   $('top').onclick=()=>window.scrollTo({top:0});
   watch();
+  fillImgs();
   if(idx===0){drawWx();drawVk();drawMk();}
 }
 

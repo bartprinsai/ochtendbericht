@@ -32,7 +32,8 @@
               "name": "The Motley Fool",
               "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
             }
-          ]
+          ],
+          "wiki": "New_York_Stock_Exchange"
         },
         {
           "topic": "Tech & AI",
@@ -44,7 +45,8 @@
               "name": "TechCrunch",
               "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
             }
-          ]
+          ],
+          "wiki": "Apple_Watch"
         }
       ],
       "brief": [],
@@ -65,7 +67,8 @@
           "lat": 41.7925,
           "lon": -87.601,
           "span": 0.6
-        }
+        },
+        "wiki": "Chicago_Pile-1"
       },
       "business": {
         "title": "Buffett en de snoepwinkel van 25 miljoen",
@@ -81,7 +84,8 @@
             "name": "Morningstar",
             "url": "https://www.morningstar.com/columns/rekenthaler-report/not-all-great-stocks-are-hares"
           }
-        ]
+        ],
+        "wiki": "See's_Candies"
       }
     },
     {
@@ -116,7 +120,8 @@
               "name": "Eurostat",
               "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
             }
-          ]
+          ],
+          "wiki": "Statistics_Netherlands"
         },
         {
           "topic": "Economie & geld",
@@ -132,7 +137,8 @@
               "name": "ANP Persportaal",
               "url": "https://persportaal.anp.nl/artikel/784985b3-031d-45eb-8af7-44f1518273f8/non-bancaire-financiering-groeit-met-237-kleine-mkb-kredieten-staan-onder-druk"
             }
-          ]
+          ],
+          "wiki": "Euro"
         },
         {
           "topic": "Tech & AI",
@@ -144,7 +150,8 @@
               "name": "Insurance Journal (Bloomberg)",
               "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
             }
-          ]
+          ],
+          "wiki": "Anthropic"
         }
       ],
       "brief": [],
@@ -165,7 +172,10 @@
             "name": "Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott"
           }
-        ]
+        ],
+        "img": {
+          "commons": "File:Rosa Parks bus full shot by femaletrumpet02.jpg"
+        }
       },
       "business": {
         "title": "Coolblue: van één mp3-winkeltje naar 2,3 miljard",
@@ -185,7 +195,8 @@
             "name": "MT/Sprout",
             "url": "https://mtsprout.nl/lijsten/ondernemers/pieter-zwart"
           }
-        ]
+        ],
+        "wiki": "Coolblue"
       }
     }
   ]
