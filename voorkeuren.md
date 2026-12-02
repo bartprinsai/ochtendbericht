@@ -69,8 +69,8 @@ beste gebeurtenis uit een andere periode.
 Mix van grote, bekende momenten en minder bekende gebeurtenissen.
 
 Periodes en wat daarbinnen het meest interesseert (chronologisch):
-- Vroegste beschavingen: Mesopotamië en de Perzen (Babylon, eerste wetten, Perzische Rijk).
-  NIET: prehistorie en het oude Egypte.
+- Vroegste beschavingen: Mesopotamië (Sumeriërs, Babylon, eerste schrift en wetten), het oude
+  Egypte (farao's, piramides, Toetanchamon, Cleopatra) en de Perzen. NIET: prehistorie.
 - Oude Grieken: oorlogen (Perzische oorlogen, Thermopylae, Peloponnesische oorlog), Alexander de
   Grote, Athene en de denkers, Griekse uitvindingen (Archimedes, Antikythera-mechanisme).
 - Romeinse Rijk: keizers en intriges, legioenen en veldslagen (Hannibal, Teutoburgerwoud, Gallische
