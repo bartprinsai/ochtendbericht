@@ -59,3 +59,10 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 - Overlijden van een bekende belegger/zakenman (Warren Buffett, 2 dec 2026).
 - Hoe de beurs (Wall Street) de maand of week begint.
 - Nieuwe Claude-functies (Claude op de Apple Watch).
+
+## Op deze dag (geschiedenisles)
+Elke dag één gebeurtenis die op deze kalenderdag plaatsvond, minstens 25 jaar geleden.
+Voorkeur: WOII en Holocaust, Nederlandse geschiedenis, ondernemers/uitvindingen/economie,
+grote keerpunten. Liefst iets met een verhaal of verrassend detail, geen droge feitjes.
+Geen herhaling van een gebeurtenis die de afgelopen 14 dagen al op de pagina stond.
+Geweld en oorlog mogen hier wel, maar zonder gruwelijke details.

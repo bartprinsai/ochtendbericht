@@ -47,7 +47,18 @@
           ]
         }
       ],
-      "brief": []
+      "brief": [],
+      "history": {
+        "year": 1942,
+        "title": "Eerste kettingreactie: het begin van het atoomtijdperk",
+        "text": "Op 2 december 1942, midden in de Tweede Wereldoorlog, lukte het een team onder leiding van de Italiaanse natuurkundige Enrico Fermi voor het eerst om een kernreactie gecontroleerd op gang te brengen. Dat gebeurde in Chicago, in een squashzaal onder de tribune van een universiteitsstadion. De 'reactor' was een grote stapel grafietblokken met uranium erin, zonder koeling of afscherming. Hij draaide ongeveer vier en een half minuut, op een vermogen van nog geen watt.\n\nDe proef hoorde bij het geheime Manhattanproject. De Amerikanen vreesden dat nazi-Duitsland als eerste een atoombom zou bouwen. Na afloop werd het nieuws in code doorgebeld: 'De Italiaanse zeevaarder is in de Nieuwe Wereld geland.' Tweeënhalf jaar later vielen de bommen op Hiroshima en Nagasaki. Dezelfde techniek ligt ook aan de basis van elke kerncentrale die nu stroom levert.",
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-01",
