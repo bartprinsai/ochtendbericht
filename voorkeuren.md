@@ -62,7 +62,14 @@ vergaderingen. Niets gevonden: lijst leeg laten.
 
 ## Op deze dag (geschiedenisles)
 Elke dag één gebeurtenis die op deze kalenderdag plaatsvond, minstens 25 jaar geleden.
-Voorkeur: WOII en Holocaust, Nederlandse geschiedenis, ondernemers/uitvindingen/economie,
-grote keerpunten. Liefst iets met een verhaal of verrassend detail, geen droge feitjes.
-Geen herhaling van een gebeurtenis die de afgelopen 14 dagen al op de pagina stond.
-Geweld en oorlog mogen hier wel, maar zonder gruwelijke details.
+- Periodes (allemaal welkom, wissel af): WOII, Koude Oorlog (Muur, ruimtevaart, spionage,
+  atoomdreiging), Gouden Eeuw & VOC, Oudheid & Middeleeuwen.
+- Soorten verhalen (allemaal welkom, wissel af): politiek & machthebbers (hoe leiders aan de
+  macht kwamen of vielen), oorlog & militair (veldslagen, strategie, keerpunten),
+  uitvindingen & wetenschap, ondernemers & bedrijven (hoe fortuinen en merken ontstonden of instortten).
+- Vooral wereldgeschiedenis. Nederland mag af en toe, als het echt een goed verhaal is.
+- WOII: vooral het oorlogsverloop (veldslagen, verzet, bevrijding, keerpunten). Holocaust en
+  daders alleen af en toe, en zonder gruwelijke details.
+- Liefst iets met een verhaal of verrassend detail, geen droge feitjes.
+- Wissel periode en soort af: niet twee dagen achter elkaar dezelfde periode.
+- Geen herhaling van een gebeurtenis die de afgelopen 14 dagen al op de pagina stond.
