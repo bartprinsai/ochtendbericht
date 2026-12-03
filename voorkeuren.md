@@ -137,7 +137,7 @@ Elke dag één les voor ondernemers, verteld als een echt verhaal waar de les in
   klassieke boeken ($100M Offers, The Psychology of Money, Influence, The E-Myth e.d.), echte
   bedrijfscases (hoe een bedrijf groot werd of de mist in ging), Nederlandse ondernemers en bedrijven
   (Van der Valk, Coolblue, Booking, Bol e.d.).
-- Opbouw: het verhaal (±150 woorden, met concrete cijfers) en daarna "De les" in 1 à 2 zinnen.
+- Opbouw: het verhaal (±150 woorden (100–200), met concrete cijfers) en daarna "De les" in 1 à 2 zinnen.
 - Zakelijk en feitelijk. Alleen gecontroleerde feiten; geen verzonnen anekdotes of citaten.
 - Sluit aan bij het nieuws als dat kan (bv. een ondernemer die in het nieuws is).
 - Geen verhaal dat al in archief.json staat. Dezelfde persoon, hetzelfde bedrijf of boek mag wel
