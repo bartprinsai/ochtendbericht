@@ -76,6 +76,7 @@ article::after{content:"";display:block;clear:both}
 .brief ul{margin:12px 0 0;padding-left:20px}
 .brief li{margin:0 0 8px}
 
+.alarm{margin:22px 0 0;padding:14px 16px;border-radius:12px;border:3px solid #000;font:600 15px/1.4 "Public Sans",system-ui,sans-serif}.alarm b{display:block;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px}.alarm small{display:block;font-weight:400;margin-top:4px}.alarm+.alarm{margin-top:10px}.alarm.n2{background:#ffe14d;color:#000}.alarm.n3{background:#ff9a1f;color:#000}.alarm.n4{background:#d7191c;color:#fff;border-color:#7a0000}
 .today{margin:22px 0 0;padding:16px 18px 6px;border:1px solid var(--line);border-radius:12px}
 .today ol{list-style:none;margin:12px 0 0;padding:0}
 .today li{display:grid;grid-template-columns:3.6em 1fr;gap:10px;padding:0 0 12px;font-size:16.5px;line-height:1.45}
@@ -327,7 +328,7 @@ function render(idx){
     +(leer?'<a href="#duimpjes">Duimpjes</a>':'')
     +(brief.length?'<a href="#kort-gemeld">Kort gemeld <span>'+brief.length+'</span></a>':'');
   const prev=days[idx+1],next=days[idx-1];
-  $('main').innerHTML=(today.length?'<div class="today" id="vandaag"><h2>Vandaag gebeurt er</h2><ol>'+today.map(t=>'<li><time>'+esc(t.time||'Hele dag')+'</time><span>'+esc(t.text)+(t.source&&/^https:\/\//.test(t.source.url)?' <a href="'+esc(t.source.url)+'" target="_blank" rel="noopener" class="ui" style="font-size:13px">'+esc(t.source.name)+' ↗</a>':'')+'</span></li>').join('')+'</ol></div>':'')
+  $('main').innerHTML=(idx===0?'<div id="weeralarm"></div>':'')+(today.length?'<div class="today" id="vandaag"><h2>Vandaag gebeurt er</h2><ol>'+today.map(t=>'<li><time>'+esc(t.time||'Hele dag')+'</time><span>'+esc(t.text)+(t.source&&/^https:\/\//.test(t.source.url)?' <a href="'+esc(t.source.url)+'" target="_blank" rel="noopener" class="ui" style="font-size:13px">'+esc(t.source.name)+' ↗</a>':'')+'</span></li>').join('')+'</ol></div>':'')
     +(week.length?'<div class="today week" id="deze-week"><h2>Deze week</h2><ol>'+week.map(t=>'<li><time>'+esc(t.when||'')+'</time><span>'+esc(t.text)+(t.source&&/^https:\/\//.test(t.source.url)?' <a href="'+esc(t.source.url)+'" target="_blank" rel="noopener" class="ui" style="font-size:13px">'+esc(t.source.name)+' ↗</a>':'')+'</span></li>').join('')+'</ol></div>':'')
     +(idx===0?'<div class="card" id="weer" hidden></div><div class="card" id="verkeer" hidden></div><div class="card" id="koersen" hidden></div>':'')
     +groups.map(g=>'<section id="'+slug(g.t)+'"><h2>'+esc(g.t)+'</h2>'+g.items.map(i=>
@@ -362,7 +363,7 @@ function render(idx){
   if($('wissel'))$('wissel').onclick=e=>{e.preventDefault();wisselLezer()};
   watch();
   fillImgs();
-  if(idx===0){drawWx();drawVk();drawMk();}
+  if(idx===0){drawWx();drawVk();drawMk();drawWa();}
 }
 
 function go(i){if(i<0||i>=days.length)return;render(i);window.scrollTo({top:0});try{history.replaceState(null,'',i?'#'+days[i].date:location.pathname)}catch(e){}}
@@ -648,9 +649,21 @@ function loadVk(){
   if(!API_URL||!vkTijd()){vk=null;if(cur===0)drawVk();return}
   fetch(API_URL+(API_URL.includes('?')?'&':'?')+'v=verkeer&r='+vkTijd()+'&t='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(j=>{vk=j;if(cur===0)drawVk()}).catch(()=>{});
 }
-setInterval(loadVk,5*60*1000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){loadVk();laadFb()}});
-loadWx();loadVk();loadMk();loadIntra();laadFb();
+let wa=null;
+const WA_KLEUR={2:'Code geel',3:'Code oranje',4:'Code rood'};
+function waTijd(x){try{return new Date(x).toLocaleString('nl-NL',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}catch(e){return ''}}
+function drawWa(){
+  const el=$('weeralarm');if(!el)return;
+  const nu=Date.now(),l=((wa&&wa.waarschuwingen)||[]).filter(w=>!w.tot||new Date(w.tot).getTime()>nu);
+  el.innerHTML=l.map(w=>'<div class="alarm n'+(+w.niveau||2)+'" role="alert"><b>'+esc(WA_KLEUR[w.niveau]||'Waarschuwing')+': '+esc(w.soort||'weer')+'</b>'+esc((w.gebieden||[]).join(', '))+'<small>'+esc([waTijd(w.van),waTijd(w.tot)].filter(Boolean).join(' tot '))+' · bron: KNMI via MeteoAlarm</small></div>').join('');
+}
+function loadWa(){
+  if(!API_URL)return;
+  fetch(API_URL+(API_URL.includes('?')?'&':'?')+'v=weeralarm&t='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(j=>{wa=j;if(cur===0)drawWa()}).catch(()=>{});
+}
+setInterval(loadVk,5*60*1000);setInterval(loadWa,5*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){loadVk();loadWa();laadFb()}});
+loadWx();loadVk();loadMk();loadIntra();laadFb();loadWa();
 
 fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
   days=(j.days||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
