@@ -1,0 +1,45 @@
+name: Systeemcontrole
+
+# Eén keer per dag: werken alle onderdelen nog? Alleen bij een probleem krijgt Bart een melding
+# (eigen ntfy-onderwerp NTFY_TOPIC_BART). Handmatig starten stuurt altijd een samenvatting.
+on:
+  schedule:
+    - cron: '17 11 * * *'      # 12:17 Nederlandse wintertijd
+  workflow_dispatch:
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Controleren
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC_BART }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          HANDMATIG: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          PROBLEMEN=""
+          VANDAAG=$(TZ=Europe/Amsterdam date +%F)
+          NU=$(jq -r '.days[0].date' news.json)
+          [ "$NU" = "$VANDAAG" ] || PROBLEMEN="${PROBLEMEN}- Ochtendbericht: vandaag niet gemaakt (nieuwste is $NU)\n"
+
+          URL=$(grep -o "https://script.google.com/macros/s/[^']*/exec" index.html | head -1)
+          if curl -sSL --retry 2 -m 120 "$URL?v=status" -o status.json && jq -e '.problemen' status.json > /dev/null 2>&1; then
+            P=$(jq -r '.problemen[] | "- " + .' status.json)
+            [ -n "$P" ] && PROBLEMEN="${PROBLEMEN}${P}\n"
+          else
+            PROBLEMEN="${PROBLEMEN}- Google-script niet bereikbaar of geeft geen geldig antwoord\n"
+          fi
+
+          echo -e "Gevonden:\n${PROBLEMEN:-niets}"
+          if [ -n "$PROBLEMEN" ]; then
+            TITEL="Ochtendbericht: er werkt iets niet"; TEKST=$(echo -e "$PROBLEMEN"); TAG="rotating_light"
+          elif [ "$HANDMATIG" = "true" ]; then
+            TITEL="Ochtendbericht: alles werkt"; TEKST="Systeemcontrole: alle onderdelen in orde."; TAG="white_check_mark"
+          else
+            exit 0
+          fi
+          curl -s -o antwoord.txt -w 'ntfy: %{http_code}\n' \
+            -H "Authorization: Bearer $NTFY_TOKEN" -H "Title: $TITEL" -H "Tags: $TAG" \
+            --data-binary "$TEKST" "https://ntfy.sh/$NTFY_TOPIC"
+          cat antwoord.txt
