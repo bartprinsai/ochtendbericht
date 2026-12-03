@@ -622,12 +622,12 @@ function feestdag(n){
   if(y%5===0)lijst.push(k(5,5));
   return lijst.includes(md);
 }
-const vkTijd=()=>{const n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes();return d>=1&&d<=5&&m>=360&&m<=570&&!feestdag(n)};
+const vkTijd=()=>{const n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes();if(d<1||d>5||feestdag(n))return '';return m>=360&&m<=570?'heen':m>=930&&m<=1110?'terug':''};
 const VK_SOORT={1:'Ongeluk',2:'Mist',3:'Gevaarlijke situatie',4:'Regen',5:'Gladheid',6:'File',7:'Rijstrook dicht',8:'Weg afgesloten',9:'Werkzaamheden',10:'Harde wind',11:'Wateroverlast',14:'Pechgeval'};
 const VK_ERNST={1:'kleine vertraging',2:'vertraging',3:'flinke vertraging',4:'afgesloten'};
 function drawVk(){
   const el=$('verkeer');if(!el)return;
-  if(!vkTijd()||!vk||!vk.actief){el.hidden=true;return}
+  const r=vkTijd();if(!r||!vk||!vk.actief||(vk.richting&&vk.richting!==r)){el.hidden=true;return}
   const m=vk.meldingen||[];
   el.innerHTML='<h2>Verkeer naar '+esc(vk.naar||'Lelystad')+'</h2>'
    +(m.length?'<ul class="vk">'+m.map(x=>{
@@ -646,7 +646,7 @@ function drawVk(){
 }
 function loadVk(){
   if(!API_URL||!vkTijd()){vk=null;if(cur===0)drawVk();return}
-  fetch(API_URL+(API_URL.includes('?')?'&':'?')+'v=verkeer&t='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(j=>{vk=j;if(cur===0)drawVk()}).catch(()=>{});
+  fetch(API_URL+(API_URL.includes('?')?'&':'?')+'v=verkeer&r='+vkTijd()+'&t='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(j=>{vk=j;if(cur===0)drawVk()}).catch(()=>{});
 }
 setInterval(loadVk,5*60*1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){loadVk();laadFb()}});
