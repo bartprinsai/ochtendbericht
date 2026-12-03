@@ -1,0 +1,32 @@
+name: Verkeersmelding
+
+# Het eigen Google-script ziet een flinke file of afsluiting op Annes route en vraagt
+# GitHub om deze melding via ntfy naar de telefoons te sturen.
+on:
+  repository_dispatch:
+    types: [verkeer]
+
+jobs:
+  melding:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Melding sturen
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          TITEL: ${{ github.event.client_payload.titel }}
+          TEKST: ${{ github.event.client_payload.tekst }}
+        run: |
+          for poging in 1 2 3; do
+            CODE=$(curl -s -o antwoord.txt -w '%{http_code}' \
+              -H "Authorization: Bearer $NTFY_TOKEN" \
+              -H "Title: ${TITEL:-Verkeer}" \
+              -H "Tags: car" \
+              -H "Priority: high" \
+              -H "Click: https://nieuws.bartprins.nl/#verkeer" \
+              --data-binary "${TEKST:-Er is een melding op de route.}" "https://ntfy.sh/$NTFY_TOPIC")
+            echo "ntfy: $CODE $(cat antwoord.txt)"
+            [ "$CODE" = "200" ] && exit 0
+            sleep 20
+          done
+          exit 1
