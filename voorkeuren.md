@@ -85,7 +85,10 @@ alleen bij "Vandaag gebeurt er"): een feestdag (bv. pakjesavond, kerst),
 de klok die verzet wordt, een deadline van de Belastingdienst of toeslagen, regels of prijzen die
 ingaan (in de laatste week van december: wat er per 1 januari verandert). Ook een deadline verder
 weg als ze er nu iets voor moeten doen (bv. vóór 31 december investeren voor de KIA). Max 4 punten,
-elk met een korte datum ("Za 5 dec", "Vóór 31 dec") en één of twee zinnen. Niets gevonden: leeg laten.
+elk met een korte datum ("Za 5 dec", "Vóór 31 dec") en één of twee zinnen. Ook altijd: Fortnite. Een nieuw seizoen of hoofdstuk dat begint, of een seizoen dat afloopt
+(inclusief het afsluitende live-evenement), met de datum en zo mogelijk de tijd in Nederlandse tijd.
+Op de dag zelf hoort het bij "Vandaag gebeurt er".
+Niets gevonden: leeg laten.
 Herinneringen aan een deadline verder weg niet elke dag herhalen: kijk in news.json naar de
 afgelopen 6 dagen. Hetzelfde punt hooguit één keer per week, plus nog één keer in de laatste 3 dagen
 voor de deadline. Een gebeurtenis binnen de 7 dagen (bv. pakjesavond) mag wel elke dag blijven staan.
