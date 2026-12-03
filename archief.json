@@ -10,6 +10,11 @@
       "date": "2026-12-02",
       "who": "Warren Buffett · See's Candies",
       "title": "Buffett en de snoepwinkel van 25 miljoen"
+    },
+    {
+      "date": "2026-12-03",
+      "who": "Blockbuster en Netflix · innoveren en je verdienmodel",
+      "title": "Blockbuster lachte om Netflix van 50 miljoen"
     }
   ],
   "history": [
@@ -22,6 +27,11 @@
       "date": "2026-12-02",
       "year": 1942,
       "title": "Eerste kettingreactie: het begin van het atoomtijdperk"
+    },
+    {
+      "date": "2026-12-03",
+      "year": 1967,
+      "title": "De eerste harttransplantatie"
     }
   ],
   "howto": [
@@ -32,6 +42,10 @@
     {
       "date": "2026-12-02",
       "title": "Hoe weet je telefoon waar je bent?"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Hoe ruikt een rookmelder brand?"
     }
   ]
 }

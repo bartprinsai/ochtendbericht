@@ -1,6 +1,159 @@
 {
-  "updated": "2026-12-02T06:24:00+01:00",
+  "updated": "2026-12-03T06:22:44+01:00",
   "days": [
+    {
+      "date": "2026-12-03",
+      "intro": "Het Nederlandse bedrijf Icecat sleept OpenAI voor 155 miljoen euro voor de rechter, klantgegevens van HEMA en Hornbach zijn gelekt, en voor zzp'ers is vandaag de laatste dag om per 1 januari de KOR aan te vragen.",
+      "today": [
+        {
+          "time": "Hele dag",
+          "text": "Laatste dag om je aan te melden voor de kleineondernemersregeling (KOR) per 1 januari 2027: de aanvraag moet minstens 4 weken vooraf binnen zijn bij de Belastingdienst, anders kan het pas per het volgende kwartaal.",
+          "source": {
+            "name": "Belastingdienst",
+            "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/aanmelden-kor"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Za 5 dec",
+          "text": "Sinterklaasavond (pakjesavond)."
+        }
+      ],
+      "items": [
+        {
+          "topic": "Tech & AI",
+          "title": "Nederlands bedrijf eist 155 miljoen van OpenAI",
+          "text": "Het Amsterdamse Icecat, dat productinformatie van fabrikanten verzamelt en in licentie geeft aan webwinkels als Bol en Amazon, is als eerste Nederlandse bedrijf een rechtszaak begonnen tegen OpenAI. Volgens Icecat heeft OpenAI zijn productdata zonder licentie gebruikt om ChatGPT te trainen, deels zelfs van achter een beveiliging, en geeft ChatGPT nu gedetailleerde productspecificaties weer. Icecat eist ongeveer 155 miljoen euro, gebaseerd op gemiste licentie-inkomsten over vier jaar. OpenAI is het oneens met de claims en zegt zich aan de wet te hebben gehouden.",
+          "why": "De zaak kan bepalen of AI-bedrijven moeten betalen voor databases en teksten die ondernemers online zetten.",
+          "img": {
+            "commons": "File:Pioneer Building, San Francisco (2019) -1.jpg"
+          },
+          "wiki": "OpenAI",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2641948-voor-het-eerst-sleept-nederlands-bedrijf-openai-voor-rechter-eist-155-miljoen"
+            },
+            {
+              "name": "NL Times",
+              "url": "https://nltimes.nl/2026/12/02/amsterdam-based-icecat-sues-openai-155-million-euros-chatgpt-training-data"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "Klantgegevens HEMA en Hornbach gelekt na hack",
+          "text": "Bij het Amerikaanse Bazaarvoice, dat voor webwinkels reviewverzoeken verstuurt, is een server gehackt. Daarbij zijn gegevens van klanten van onder meer HEMA en Hornbach buitgemaakt: namen, e-mailadressen, woonplaatsen, bestelnummers, besteldata en betaalde bedragen. Bij HEMA gaat het om online bestellingen tussen 10 september en 22 oktober; wachtwoorden en betaalgegevens zijn volgens HEMA niet gelekt. Bij Hornbach is nog onduidelijk welke klanten geraakt zijn.",
+          "why": "Wie in die periode online bestelde: let extra op nepmails die echte bestelgegevens noemen en klik niet op onverwachte links.",
+          "img": {
+            "commons": "File:HEMA store.jpg"
+          },
+          "wiki": "HEMA_(store)",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2642009-gegevens-klanten-hema-en-hornbach-op-straat-na-hack-bij-softwarebedrijf"
+            }
+          ]
+        },
+        {
+          "topic": "Wetenschap & gezondheid",
+          "title": "Sanquin gooit bloed weg van donoren die afslankmiddel gebruiken",
+          "text": "Bloedbank Sanquin vernietigt bloed van donoren die pas na het doneren melden dat ze Ozempic of een vergelijkbaar GLP-1-middel gebruiken. Het gaat om ongeveer drie meldingen per maand, op zo'n 30.000 bloedzakken. Het is niet bekend of deze middelen schadelijk zijn voor ongeboren kinderen, daarom kiest Sanquin voor voorzichtigheid. Bloed wordt niet getest op medicijnen. Sanquin overweegt een extra vraag op het donorformulier. Vorig jaar gebruikten naar schatting 262.000 Nederlanders zo'n middel.",
+          "why": "Wie bloed geeft en een afslank- of diabetesmiddel gebruikt, moet dat vooraf melden.",
+          "img": {
+            "commons": "File:Packaged blood donations (MAMAS CA44-216-16), National Museum of Health and Medicine (5477416698).jpg"
+          },
+          "wiki": "Blood_donation",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2641900-bloedbank-sanquin-moet-bloed-weggooien-omdat-donoren-afslankmedicatie-gebruiken"
+            },
+            {
+              "name": "NL Times",
+              "url": "https://nltimes.nl/2026/12/02/blood-bank-sanquin-increasingly-disgarding-donated-blood-ozempic"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1967,
+        "title": "De eerste harttransplantatie",
+        "text": "In de nacht van 2 op 3 december 1967 vond in het Groote Schuur-ziekenhuis in Kaapstad de eerste transplantatie van een menselijk hart plaats. Een team van zo'n dertig chirurgen, anesthesisten, verpleegkundigen en technici onder leiding van de Zuid-Afrikaanse chirurg Christiaan Barnard begon rond 01:00 uur; de operatie duurde ongeveer zes uur. Vlak voor 06:00 uur werd het nieuwe hart met een elektrische schok aan het kloppen gebracht.\n\nDe ontvanger was Louis Washkansky, een 55-jarige zakenman met diabetes. Na drie hartaanvallen werkte nog maar ongeveer een derde van zijn hart, en ook zijn nieren en lever faalden. Het donorhart kwam van de 25-jarige Denise Darvall, die een dag eerder samen met haar moeder was aangereden; haar moeder overleed ter plekke. Haar vader gaf na een paar minuten toestemming. Haar nieren gingen naar de tienjarige Jonathan van Wyk, wat onder de apartheid omstreden was: hij was zwart, zij wit.\n\nHet nieuwe hart werkte, maar om afstoting te voorkomen kreeg Washkansky middelen die zijn afweer onderdrukten. Hij overleed op 21 december aan een longontsteking, achttien dagen na de operatie. Ook een vraag die toen nog niet geregeld was speelde mee: hersendood als criterium bestond nog niet; de Harvard-criteria kwamen pas in 1968.",
+        "now": "Wereldwijd worden nu elk jaar duizenden harttransplantaties gedaan, en de discussie over hersendood en donorregistratie die toen begon, loopt nog steeds.",
+        "fact": "Darvalls vader zei later dat hij ongeveer vier minuten nodig had om te beslissen.",
+        "place": {
+          "name": "Kaapstad, Zuid-Afrika",
+          "lat": -33.9411,
+          "lon": 18.4627,
+          "span": 0.5
+        },
+        "img": {
+          "commons": "File:Groote Schuur Hospital, Observatory, Cape Town, Western Cape. 05.JPG"
+        },
+        "wiki": "Groote_Schuur_Hospital",
+        "sources": [
+          {
+            "name": "Wikipedia (Louis Washkansky)",
+            "url": "https://en.wikipedia.org/wiki/Louis_Washkansky"
+          },
+          {
+            "name": "Wikipedia (Denise Darvall)",
+            "url": "https://en.wikipedia.org/wiki/Denise_Darvall"
+          },
+          {
+            "name": "University of Cape Town",
+            "url": "https://health.uct.ac.za/node/127576"
+          }
+        ]
+      },
+      "business": {
+        "title": "Blockbuster lachte om Netflix van 50 miljoen",
+        "who": "Blockbuster en Netflix · innoveren en je verdienmodel",
+        "text": "In 2000 vlogen de oprichters van Netflix, Reed Hastings en Marc Randolph, naar Dallas om hun bedrijf voor 50 miljoen dollar aan Blockbuster te verkopen. Netflix verloor toen geld met het verhuren van dvd's per post. Blockbuster wees het aanbod af. Dat leek logisch: de keten had op zijn hoogtepunt zo'n 9.000 winkels en ongeveer 6 miljard dollar omzet per jaar. Alleen al aan boetes voor te laat ingeleverde films haalde Blockbuster in 2000 rond de 800 miljoen dollar binnen.\n\nJuist dat verdienmodel werd een blok aan het been. Klanten ergerden zich aan de boetes, en Netflix werkte met een abonnement zonder boetes. Blockbuster begon pas in 2004 een eigen online dienst, die eind 2006 2 miljoen abonnees had, maar intern botste dat met de winkels en de boete-inkomsten. In 2010 vroeg Blockbuster met ongeveer 1 miljard dollar schuld faillissement aan. Netflix had later meer dan 183 miljoen abonnees en ruim 20 miljard dollar omzet.",
+        "lesson": "Een winstgevende inkomstenbron die klanten ergert, maakt je kwetsbaar voor een concurrent die het probleem wegneemt. Durf je eigen verdienmodel aan te vallen voordat een ander het doet.",
+        "img": {
+          "commons": "File:2008-09-24 Blockbuster in Durham.jpg"
+        },
+        "wiki": "Blockbuster_LLC",
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html"
+          },
+          {
+            "name": "Fortune",
+            "url": "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe ruikt een rookmelder brand?",
+        "text": "Een rookmelder ruikt niet echt: hij kijkt. In de gangbare optische rookmelder zit een klein donker kamertje met een lampje dat een lichtbundel uitzendt. Zolang de lucht schoon is, gaat het licht er gewoon langs. Komen er rookdeeltjes in het kamertje, dan verstoren die de lichtbundel en slaat de melder alarm. Het oudere type, de ionisatiemelder, is in Nederland sinds 2005 niet meer te koop.\n\nRook stijgt eerst op en vult een kamer van boven naar beneden, daarom hoort een melder aan het plafond. Sinds 1 juli 2022 is in elke Nederlandse woning minstens één rookmelder per verdieping verplicht. Een ingebouwde lithiumbatterij gaat vijf tot tien jaar mee.\n\nDe melder is vooral belangrijk omdat je 's nachts rook niet ruikt. In een brandproef was in een kamer naast de brand al na ongeveer 3,5 minuut geen overleven meer mogelijk als de binnendeuren openstonden; met gesloten deuren was dat meer dan 10 minuten.",
+        "short": "Een rookmelder slaat alarm zodra rookdeeltjes een lichtstraal in de melder verstoren, en geeft je zo de paar minuten die je nodig hebt om naar buiten te gaan.",
+        "img": {
+          "commons": "File:Smoke detector.jpg"
+        },
+        "wiki": "Smoke_detector",
+        "sources": [
+          {
+            "name": "Lemonade",
+            "url": "https://www.lemonade.com/nl/inboedel/uitgelegd/rookmelder-verplicht/"
+          },
+          {
+            "name": "Kassa (BNNVARA)",
+            "url": "https://www.bnnvara.nl/kassa/artikelen/wat-moet-je-weten-over-rookmelders-lees-het-hier"
+          },
+          {
+            "name": "Omgevingsweb",
+            "url": "https://omgevingsweb.nl/nieuws/proef-laat-zien-gesloten-binnendeuren-verdubbelen-je-vluchttijd/"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-02",
       "intro": "Beleggingslegende Warren Buffett is op 96-jarige leeftijd overleden, en een groot Zweeds onderzoek laat zien dat matige drinkers langer leven, al bewijst dat weinig.",
