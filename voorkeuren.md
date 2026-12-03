@@ -7,7 +7,7 @@ Opbouw van dit bestand:
 1. NIEUWS: Lezers, Krijgt voorrang, Niet opnemen, Wereld, Sport, Vandaag gebeurt er, Deze week,
    Kort gemeld, Eerder als goed beoordeeld, Eerder als slecht beoordeeld.
 2. PLAATJES: geldt voor alles (nieuws, ondernemersles, geschiedenisles, hoe werkt het).
-3. OP DEZE DAG, ONDERNEMERSLES en HOE WERKT HET?: elk met eigen regels. De nieuwsregels ("Niet opnemen", "bij
+3. OP DEZE DAG, ONDERNEMERSLES, HOE WERKT HET? en (op zondag) WAT IK LEERDE VAN JULLIE DUIMPJES: elk met eigen regels. De nieuwsregels ("Niet opnemen", "bij
    twijfel weglaten", geen geweld/rampen/Midden-Oosten enz.) gelden daar niet.
 
 ## Lezers
@@ -203,3 +203,11 @@ Elke dag één alledaags ding helder uitgelegd: hoe het werkt, met een paar conc
   vakterm meteen uit), daarna "Kort gezegd" in één zin.
 - Feiten en getallen controleren; bij twijfel weglaten of een ander onderwerp kiezen.
 - Niet herhalen: kijk in archief.json ("howto") wat er al geweest is.
+
+## Wat ik leerde van jullie duimpjes (alleen op zondag)
+Elke zondag een kort blok (±100 woorden) over wat de duimpjes van de afgelopen week laten zien.
+- Wat kreeg 👍 en wat 👎, en welk patroon zie je daarin (onderwerp, rubriek, invalshoek, soort verhaal)?
+  Noem verschillen tussen Bart en Anne als die er zijn.
+- Wat je daarom de komende week anders doet.
+- Eerlijk over twijfel: bij weinig stemmen zeg je dat het nog te vroeg is voor conclusies.
+  Geen stemmen: één zin dat er deze week geen duimpjes waren.

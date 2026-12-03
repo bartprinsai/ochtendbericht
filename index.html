@@ -319,11 +319,12 @@ function render(idx){
   $('intro').textContent=day.intro||'';
   const groups=[...order,...new Set((day.items||[]).map(i=>i.topic).filter(t=>!order.includes(t)))]
     .map(t=>({t,items:(day.items||[]).filter(i=>i.topic===t)})).filter(g=>g.items.length);
-  const hoe=day.howto&&day.howto.text?day.howto:null,week=(day.week||[]).filter(t=>t&&t.text),biz=day.business&&day.business.text?day.business:null,brief=day.brief||[],today=(day.today||[]).filter(t=>t&&t.text),hist=day.history&&day.history.text?day.history:null;
+  const hoe=day.howto&&day.howto.text?day.howto:null,leer=day.learned&&day.learned.text?day.learned:null,week=(day.week||[]).filter(t=>t&&t.text),biz=day.business&&day.business.text?day.business:null,brief=day.brief||[],today=(day.today||[]).filter(t=>t&&t.text),hist=day.history&&day.history.text?day.history:null;
   $('nav').innerHTML=groups.map(g=>'<a href="#'+slug(g.t)+'">'+esc(short[g.t]||g.t)+' <span>'+g.items.length+'</span></a>').join('')
     +(hist?'<a href="#op-deze-dag">Op deze dag</a>':'')
     +(biz?'<a href="#ondernemersles">Ondernemersles</a>':'')
     +(hoe?'<a href="#hoe-werkt-het">Hoe werkt het?</a>':'')
+    +(leer?'<a href="#duimpjes">Duimpjes</a>':'')
     +(brief.length?'<a href="#kort-gemeld">Kort gemeld <span>'+brief.length+'</span></a>':'');
   const prev=days[idx+1],next=days[idx-1];
   $('main').innerHTML=(today.length?'<div class="today" id="vandaag"><h2>Vandaag gebeurt er</h2><ol>'+today.map(t=>'<li><time>'+esc(t.time||'Hele dag')+'</time><span>'+esc(t.text)+(t.source&&/^https:\/\//.test(t.source.url)?' <a href="'+esc(t.source.url)+'" target="_blank" rel="noopener" class="ui" style="font-size:13px">'+esc(t.source.name)+' ↗</a>':'')+'</span></li>').join('')+'</ol></div>':'')
@@ -349,6 +350,7 @@ function render(idx){
       +(hoe.short?'<p class="les"><span class="lbl" style="font:700 12px/1.4 \'Public Sans\',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);display:block">Kort gezegd</span>'+esc(hoe.short)+'</p>':'')
       +'<div class="src ui">'+(hoe.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>').join('')+'</div>'+duim(day.date,'hoe',{title:hoe.title,topic:'Hoe werkt het?'})+'</article></section>':'')
     +(brief.length?'<div class="brief" id="kort-gemeld"><h2>Kort gemeld</h2><ul>'+brief.map(b=>'<li>'+esc(b)+duim(day.date,'kort',{title:b,topic:'Kort gemeld'})+'</li>').join('')+'</ul></div>':'')
+    +(leer?'<section class="hoe" id="duimpjes"><h2>Wat ik leerde van jullie duimpjes</h2>'+String(leer.text).split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')+'<p class="ui" style="font-size:13px;color:var(--soft)">Klopt dit niet? Zeg het in de chat met Claude, dan stuur ik bij.</p></section>':'')
     +'<div class="days ui"><button type="button" id="prev"'+(prev?'':' disabled')+'>← Eerder<small>'+(prev?esc(fmtShort(prev.date)):'Geen eerdere')+'</small></button>'
     +'<button type="button" id="next"'+(next?'':' disabled')+'>Later →<small>'+(next?esc(fmtShort(next.date)):'Dit is de nieuwste')+'</small></button></div>'
     +'<button type="button" class="top ui" id="top">↑ Terug naar boven</button>'
