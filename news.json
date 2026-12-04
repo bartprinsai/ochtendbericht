@@ -1,6 +1,178 @@
 {
-  "updated": "2026-12-03T06:22:44+01:00",
+  "updated": "2026-12-04T06:41:03+01:00",
   "days": [
+    {
+      "date": "2026-12-04",
+      "intro": "Een AI-ontdekking over versleuteling laat de bitcoin kelderen, een hack legt vlak voor pakjesavond de meeste cadeaukaarten plat, en eigenaren van zonnepanelen slepen de staat voor de rechter over het einde van de salderingsregeling.",
+      "today": [],
+      "week": [
+        {
+          "when": "Za 5 dec",
+          "text": "Sinterklaasavond (pakjesavond)."
+        },
+        {
+          "when": "Za 5 dec",
+          "text": "Fortnite: om 20:00 (deuren open 19:20) sluit het live-evenement 'Out Of Time' Chapter 7 af. Chapter 8 begint daarna; het precieze tijdstip heeft Epic nog niet bekendgemaakt.",
+          "source": {
+            "name": "Fortnite Out Of Time Wiki",
+            "url": "https://www.fortniteoutoftime.wiki/en/event/fortnite-out-of-time-live-event"
+          }
+        },
+        {
+          "when": "Wo 9 dec",
+          "text": "Om 20:00 Nederlandse tijd maakt de Amerikaanse centrale bank (Fed) haar rentebesluit bekend. Beleggers rekenen vrijwel zeker op een verhoging met een kwart procentpunt, vanaf de huidige 3,75 tot 4 procent.",
+          "source": {
+            "name": "Regards of Wall Street",
+            "url": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Zonnepaneelbezitters slepen staat voor de rechter om einde saldering",
+          "text": "Belangenclub Salderingsclaim, met 170.000 aangesloten eigenaren van zonnepanelen, is een rechtszaak begonnen tegen de Staat. Volgens de club is het onrechtmatig dat de salderingsregeling op 1 januari 2027 in één keer stopt, terwijl de overheid jarenlang een geleidelijke afbouw over zes jaar had beloofd. Veel mensen kochten op basis van die belofte panelen. Het gaat om een proefzaak bij de kantonrechter namens één gemiddeld huishouden met 10 tot 16 panelen; de uitkomst moet duidelijk maken of de Staat schade moet vergoeden. Een anonieme financier betaalt de proceskosten, eventueel tot aan de Hoge Raad. Leden betalen alleen bij succes 75 euro. In Nederland hebben ruim 3 miljoen huishoudens zonnepanelen.",
+          "why": "Met zonnepanelen krijg je vanaf 1 januari voor teruggeleverde stroom alleen nog een vergoeding van je energieleverancier; de rechtszaak verandert daar voorlopig niets aan.",
+          "img": {
+            "commons": "File:Solar panel on a roof The Netherlands 2.JPG"
+          },
+          "wiki": "Solar_power_in_the_Netherlands",
+          "sources": [
+            {
+              "name": "NL Times",
+              "url": "https://nltimes.nl/2026/12/03/dutch-group-sues-government-abrupt-end-solar-net-metering"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "Hack legt meeste cadeaukaarten plat vlak voor pakjesavond",
+          "text": "Intersolve uit Woudenberg, dat de techniek levert achter ruim 80 procent van de Nederlandse cadeaukaarten, is getroffen door een cyberaanval. Het bedrijf ontdekte de aanval woensdagavond en haalde rond 22:00 zijn hele platform offline. Sindsdien zijn kaarten van meer dan 800 merken niet te kopen of te verzilveren, waaronder de VVV-cadeaukaart en kaarten van HEMA, Bol, Wehkamp en Hunkemöller. Bol accepteert voorlopig geen betaling met cadeaubonnen. Wanneer alles weer werkt, is onbekend: Intersolve start pas opnieuw als dat veilig kan, en onderzoekt ook of er persoonsgegevens zijn buitgemaakt.",
+          "why": "Een kaart die nu niet werkt, is niet automatisch zijn tegoed kwijt: bewaar kaart en kassabon. Wie nog een cadeau voor pakjesavond zoekt, kan beter iets anders kopen.",
+          "img": {
+            "commons": "File:Gift card assortment.jpg"
+          },
+          "wiki": "Gift_card",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2642060-grootste-deel-nederlandse-cadeaukaarten-werkt-niet-door-hack"
+            },
+            {
+              "name": "ID.nl",
+              "url": "https://id.nl/zekerheid-en-gemak/alarm-en-beveiliging/alarm-beveiliging/veel-cadeaukaarten-onbruikbaar-door-grote-hack"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "AI-ontdekking over versleuteling: VS wil sneller over, bitcoin keldert",
+          "text": "Anthropic maakte maandag bekend dat zijn AI-modellen een nieuwe, theoretische aanpak hebben gevonden voor wiskundige problemen waarop versleuteling rust. Woensdag riep de Amerikaanse inlichtingendienst NSA op om sneller over te stappen op 'kwantumveilige' versleuteling: AI-bedrijven hadden de dienst ingelicht over vondsten die samen met de vooruitgang in kwantumcomputers een serieus risico kunnen vormen. Andere Amerikaanse veiligheidsdiensten benadrukten dat er geen directe, grootschalige dreiging is. Donderdag steunden Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI en Oracle de oproep in een gezamenlijke verklaring. De bitcoin, die op deze wiskunde leunt, zakte donderdag zo'n 14 procent naar ongeveer 51.000 dollar, het laagste punt in twee jaar. Aandelen van beveiligingsbedrijven stegen juist met dubbele cijfers.",
+          "why": "Je bankapp en websites blijven voorlopig veilig, maar techbedrijven en banken moeten hun beveiliging de komende jaren versneld vervangen.",
+          "img": {
+            "commons": "File:National Security Agency, 2013.jpg"
+          },
+          "wiki": "National_Security_Agency",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
+            }
+          ]
+        },
+        {
+          "topic": "Wetenschap & gezondheid",
+          "title": "Sterkste El Niño ooit gemeten bereikt binnenkort zijn hoogtepunt",
+          "text": "De huidige El Niño, de periodieke opwarming van de Grote Oceaan rond de evenaar, is de sterkste sinds de metingen in 1950 begonnen. Dat meldt de Wereld Meteorologische Organisatie (WMO). Het zeewater in het midden en oosten van de Grote Oceaan is van december tot februari naar verwachting gemiddeld 3,6 graden warmer dan normaal; dieper in zee is het plaatselijk meer dan 8 graden. Het hoogtepunt valt in december en januari, maar El Niño houdt bijna zeker aan tot in maart 2027. Hij duwt de wereldwijde temperatuur tijdelijk omhoog: 2026 wordt een van de warmste jaren ooit en 2027 wordt naar verwachting nog warmer. Volgens een eerste schatting kunnen door droogte en overstromingen 49 miljoen mensen extra in acute voedselnood komen.",
+          "why": "Op het Nederlandse weer is het effect klein, maar mislukte oogsten elders kunnen doorwerken in voedselprijzen.",
+          "img": {
+            "commons": "File:1997 El Nino TOPEX.jpg"
+          },
+          "wiki": "El_Niño–Southern_Oscillation",
+          "sources": [
+            {
+              "name": "WMO",
+              "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1829,
+        "title": "Brits-Indië verbiedt weduweverbranding",
+        "text": "Op 4 december 1829 tekende gouverneur-generaal Lord William Bentinck in Calcutta 'Regulation XVII'. Daarmee werd sati, het levend verbranden of begraven van een hindoeweduwe samen met haar overleden man, strafbaar in het gebied van het presidentschap Fort William: Bengalen, Bihar en Orissa. Wie meehielp, kon worden vervolgd voor doodslag, ook als de weduwe zelf had ingestemd. Landeigenaren en ambtenaren die een geplande verbranding niet meldden, riskeerden een boete tot 200 roepie of zes maanden cel; bij verzwarende omstandigheden, zoals een gedrogeerde weduwe, kon de doodstraf volgen.\n\nDe Britse Oost-Indische Compagnie hield sinds 1815 bij hoe vaak sati voorkwam. In Bengalen steeg het aantal geregistreerde gevallen van 378 in 1815 naar 839 in 1818; een zendingsrapport kwam voor 1815–1824 op 5.369 gevallen. Toch aarzelde de Compagnie lang: bestuurders en officieren vreesden onrust onder hindoe-elites en de eigen Indiase soldaten als de Britten zich met religie bemoeiden. Hindoe-hervormer Ram Mohan Roy voerde sinds 1812 campagne: hij betoogde dat de heilige geschriften sati niet voorschreven en ging naar crematieplaatsen om weduwen om te praten. Ook zendelingen zoals William Carey drongen aan op een verbod.\n\nConservatieve hindoes onder leiding van Radhakanta Deb en de Dharma Sabha zagen het verbod als inmenging in hun godsdienst. Bentinck wees een petitie van enkele duizenden hindoes af; in 1832 hield ook de Privy Council in Londen het verbod in stand. Op 2 februari 1830 gold het al in de presidentschappen Madras en Bombay. In de vorstenstaten ging de praktijk nog decennia door, tot een algemeen verbod in 1861.",
+        "now": "India kreeg in 1987 een eigen wet tegen sati, nadat dat jaar in Rajasthan opnieuw een weduwe op de brandstapel was gestorven. De discussie over hoe ver een staat mag ingrijpen in religieuze gebruiken, speelt nog steeds.",
+        "fact": "William Carey vertaalde de verordening in het Bengaals en was daar volgens de overlevering nog dezelfde dag mee klaar.",
+        "place": {
+          "name": "Calcutta (Kolkata), India",
+          "lat": 22.5726,
+          "lon": 88.3639,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:Lord-william-bentinck-2.jpg"
+        },
+        "wiki": "Lord_William_Bentinck",
+        "sources": [
+          {
+            "name": "Wikipedia (Bengal Sati Regulation, 1829)",
+            "url": "https://en.wikipedia.org/wiki/Bengal_Sati_Regulation,_1829"
+          },
+          {
+            "name": "Wikipedia (Sati)",
+            "url": "https://en.wikipedia.org/wiki/Sati_(practice)"
+          },
+          {
+            "name": "EBSCO Research Starters",
+            "url": "https://www.ebsco.com/research-starters/history/british-abolish-suttee-india"
+          }
+        ]
+      },
+      "business": {
+        "title": "De conciërge die bijna 8 miljoen naliet",
+        "who": "Ronald Read · beleggen, geduld en gedrag (The Psychology of Money)",
+        "text": "Ronald Read (1921–2014) uit Vermont werkte bijna 25 jaar als pompbediende en monteur bij een tankstation en daarna 17 jaar parttime als conciërge bij warenhuis J.C. Penney. Hij reed in een tweedehands Toyota Yaris, parkeerde waar het gratis was en hield zijn versleten jas bij elkaar met een veiligheidsspeld. Toen hij in 2014 op 92-jarige leeftijd overleed, bleek hij bijna 8 miljoen dollar te bezitten. Hij liet 4,8 miljoen na aan het ziekenhuis van Brattleboro en 1,2 miljoen aan de bibliotheek.\n\nZijn methode was saai. Hij kocht aandelen van grote bedrijven die dividend uitkeerden en die hij begreep, belegde het dividend opnieuw en verkocht bijna nooit. Techbedrijven liet hij links liggen. Bij zijn dood bezat hij aandelen in minstens 95 bedrijven; de certificaten lagen als een stapel van 13 centimeter in zijn kluis. Omdat hij zo breed gespreid had, deed zelfs het faillissement van Lehman Brothers, waarin hij ook belegde, weinig pijn. Morgan Housel gebruikt zijn verhaal in The Psychology of Money als bewijs dat succes met geld meer met gedrag dan met slimheid te maken heeft.",
+        "lesson": "Vermogen bouw je vooral met tijd, spreiding en beneden je stand leven, niet met slimme timing. Wie decennialang rustig kan volhouden, verslaat vaak wie slimmer maar ongeduldiger is.",
+        "img": {
+          "commons": "File:Brattleboro, Vermont.jpg"
+        },
+        "wiki": "Brattleboro,_Vermont",
+        "sources": [
+          {
+            "name": "Wikipedia (Ronald Read)",
+            "url": "https://en.wikipedia.org/wiki/Ronald_Read_(philanthropist)"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/amp/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe houdt het slotje in je browser je gegevens geheim?",
+        "text": "Staat er een slotje naast het webadres (https), dan versleutelt je telefoon alles wat je verstuurt. Dat begint met een slimme handdruk. De website stuurt een openbare sleutel mee die iedereen mag zien: daarmee kun je iets op slot doen, maar alleen de website heeft de geheime sleutel om het weer te openen. Zo spreken je telefoon en de website veilig een tijdelijke code af, en daarmee worden daarna je wachtwoorden en betaalgegevens versleuteld.\n\nDe veiligheid zit in rekensommen die de ene kant op makkelijk zijn en terug extreem moeilijk. Bij de veelgebruikte methode RSA vermenigvuldig je twee enorme priemgetallen; bij RSA-2048 telt de uitkomst ruim 600 cijfers. Uitzoeken welke twee getallen erin zaten, kost een gewone computer zo absurd veel tijd dat het praktisch onmogelijk is.\n\nEen grote kwantumcomputer zou dat wel snel kunnen. Google schatte in 2025 dat een machine met ongeveer een miljoen qubits (de rekeneenheden van een kwantumcomputer) RSA-2048 in minder dan een week kan kraken; in 2019 dacht men nog aan 20 miljoen qubits. Daarom stappen overheden en techbedrijven over op nieuwe, 'kwantumveilige' rekensommen. De Amerikaanse standaardenorganisatie NIST wil de oude methodes na 2035 niet meer toestaan.",
+        "short": "Het slotje werkt dankzij rekensommen die makkelijk te maken maar vrijwel onmogelijk terug te rekenen zijn; omdat kwantumcomputers dat kunnen veranderen, komen er nieuwe sommen.",
+        "img": {
+          "commons": "File:HTTPS and padlock in website address bar.jpg"
+        },
+        "wiki": "HTTPS",
+        "sources": [
+          {
+            "name": "Google (blog, mei 2025)",
+            "url": "https://blog.google/security/tracking-cost-of-quantum-factori/?hl=en"
+          },
+          {
+            "name": "arXiv (Gidney, 2025)",
+            "url": "https://arxiv.org/abs/2505.15917"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-03",
       "intro": "Het Nederlandse bedrijf Icecat sleept OpenAI voor 155 miljoen euro voor de rechter, klantgegevens van HEMA en Hornbach zijn gelekt, en voor zzp'ers is vandaag de laatste dag om per 1 januari de KOR aan te vragen.",
