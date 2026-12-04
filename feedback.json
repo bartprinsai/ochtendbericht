@@ -1,1 +1,181 @@
-{"uitleg": "Duimpjes van Bart en Anne (laatste 60 dagen). stem 1 = goed, -1 = minder. Wordt elke nacht automatisch bijgewerkt.", "stemmen": []}
+{
+  "uitleg": "Duimpjes van Bart en Anne (laatste 60 dagen). stem 1 = goed, -1 = minder. Wordt elke nacht automatisch bijgewerkt.",
+  "stemmen": [
+    {
+      "dag": "2026-12-01",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Coolblue: van één mp3-winkeltje naar 2,3 miljard",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-01",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Rosa Parks blijft zitten",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-01",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe haalt een warmtepomp warmte uit koude lucht?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-01",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Banken lenen weer vaker kleine bedragen aan mkb",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-01",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Inflatie zakt naar 3,4 procent, in januari weer omhoog",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-02",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Buffett en de snoepwinkel van 25 miljoen",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-02",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Buffett en de snoepwinkel van 25 miljoen",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-02",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Eerste kettingreactie: het begin van het atoomtijdperk",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-02",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Eerste kettingreactie: het begin van het atoomtijdperk",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-02",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe weet je telefoon waar je bent?",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-02",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe weet je telefoon waar je bent?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-02",
+      "soort": "nieuws",
+      "rubriek": "Wetenschap & gezondheid",
+      "titel": "Groot Zweeds onderzoek: matige drinkers leven langer, maar dat bewijst weinig",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-02",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Warren Buffett (96) overleden",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-03",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Blockbuster lachte om Netflix van 50 miljoen",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-03",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Blockbuster lachte om Netflix van 50 miljoen",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-03",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "De eerste harttransplantatie",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-03",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "De eerste harttransplantatie",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-03",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe ruikt een rookmelder brand?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-03",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe ruikt een rookmelder brand?",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-03",
+      "soort": "nieuws",
+      "rubriek": "Tech & AI",
+      "titel": "Klantgegevens HEMA en Hornbach gelekt na hack",
+      "lezer": "Bart",
+      "stem": -1
+    },
+    {
+      "dag": "2026-12-03",
+      "soort": "nieuws",
+      "rubriek": "Tech & AI",
+      "titel": "Nederlands bedrijf eist 155 miljoen van OpenAI",
+      "lezer": "Bart",
+      "stem": -1
+    },
+    {
+      "dag": "2026-12-03",
+      "soort": "nieuws",
+      "rubriek": "Wetenschap & gezondheid",
+      "titel": "Sanquin gooit bloed weg van donoren die afslankmiddel gebruiken",
+      "lezer": "Anne",
+      "stem": 1
+    }
+  ]
+}
