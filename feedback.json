@@ -176,6 +176,102 @@
       "titel": "Sanquin gooit bloed weg van donoren die afslankmiddel gebruiken",
       "lezer": "Anne",
       "stem": 1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "De conciërge die bijna 8 miljoen naliet",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "De conciërge die bijna 8 miljoen naliet",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Brits-Indië verbiedt weduweverbranding",
+      "lezer": "Bart",
+      "stem": -1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe houdt het slotje in je browser je gegevens geheim?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe houdt het slotje in je browser je gegevens geheim?",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "nieuws",
+      "rubriek": "Tech & AI",
+      "titel": "AI-ontdekking over versleuteling: VS wil sneller over, bitcoin keldert",
+      "lezer": "Bart",
+      "stem": -1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Hack legt meeste cadeaukaarten plat vlak voor pakjesavond",
+      "lezer": "Anne",
+      "stem": -1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Hack legt meeste cadeaukaarten plat vlak voor pakjesavond",
+      "lezer": "Bart",
+      "stem": -1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "nieuws",
+      "rubriek": "Wetenschap & gezondheid",
+      "titel": "Sterkste El Niño ooit gemeten bereikt binnenkort zijn hoogtepunt",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "nieuws",
+      "rubriek": "Wetenschap & gezondheid",
+      "titel": "Sterkste El Niño ooit gemeten bereikt binnenkort zijn hoogtepunt",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-04",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Zonnepaneelbezitters slepen staat voor de rechter om einde saldering",
+      "lezer": "Bart",
+      "stem": -1
+    },
+    {
+      "dag": "2026-12-05",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe smelt strooizout het ijs?",
+      "lezer": "Anne",
+      "stem": 1
     }
   ]
 }
