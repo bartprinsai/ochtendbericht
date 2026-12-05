@@ -1,6 +1,183 @@
 {
-  "updated": "2026-12-04T06:41:03+01:00",
+  "updated": "2026-12-05T06:48:12+01:00",
   "days": [
+    {
+      "date": "2026-12-05",
+      "intro": "Opdrachtgevers zijn voorzichtiger met zzp'ers, maar ook in 2027 komen er geen boetes voor schijnzelfstandigheid, en tegenvallende omzet bij OpenAI zet AI-aandelen en bitcoin flink onder druk.",
+      "today": [
+        {
+          "time": "Hele dag",
+          "text": "Door de hack bij Intersolve blijven de meeste cadeaukaarten ook dit Sinterklaasweekend onbruikbaar; bewaar kaart en kassabon, het tegoed is niet automatisch weg.",
+          "source": {
+            "name": "NU.nl",
+            "url": "https://www.nu.nl/economie/6418822/cadeaukaarten-door-cyberaanval-ook-tijdens-sinterklaasweekend-onbruikbaar.html"
+          }
+        },
+        {
+          "time": "Avond",
+          "text": "Sinterklaasavond: pakjesavond."
+        },
+        {
+          "time": "20:00",
+          "text": "Fortnite: het live-evenement 'Out Of Time' sluit Chapter 7 af (pre-show vanaf 19:20); Chapter 8 begint daarna, maar een precies tijdstip heeft Epic nog niet genoemd.",
+          "source": {
+            "name": "The Click",
+            "url": "https://www.theclick.gg/?p=132491"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Di 8 dec",
+          "text": "Om 06:30 publiceert het CBS de definitieve inflatie over november. Volgens de snelle raming zakte die naar 3,4 procent.",
+          "source": {
+            "name": "CBS publicatiekalender",
+            "url": "https://www.cbs.nl/en-gb/publication-calendar"
+          }
+        },
+        {
+          "when": "Wo 9 dec",
+          "text": "Om 20:00 Nederlandse tijd maakt de Amerikaanse centrale bank (Fed) haar rentebesluit bekend. Beleggers rekenen vrijwel zeker op een verhoging met een kwart procentpunt, vanaf de huidige 3,75 tot 4 procent.",
+          "source": {
+            "name": "Regards of Wall Street",
+            "url": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Opdrachtgevers huiveriger voor zzp'ers, maar ook in 2027 geen boetes",
+          "text": "Ruim een derde (37 procent) van de zzp'ers die voor opdrachtgevers werken, merkt dat die zich anders opstellen sinds de Belastingdienst in 2025 weer controleert op schijnzelfstandigheid (wet DBA). Ze krijgen minder of kortere opdrachten en vaker extra voorwaarden. Dat blijkt uit onderzoek van de KVK onder 1.718 ondernemers. Twee op de vijf zzp'ers hebben hun manier van werken aangepast, vooral door voor meer opdrachtgevers tegelijk te werken. Van de mkb-bedrijven die zzp'ers inhuren, heeft drie op de vijf maatregelen genomen, zoals minder afhankelijk worden van zzp'ers of contracten aanpassen. Tegelijk zegde minister Aartsen (Werk en Participatie) donderdag in de Tweede Kamer toe dat opdrachtgevers ook in 2027 geen verzuimboetes krijgen voor schijnzelfstandigheid. Die 'zachte landing' duurt tot de nieuwe Zelfstandigenwet ingaat, naar verwachting in 2028. De Belastingdienst blijft wel controleren: naheffingen blijven mogelijk, en bij opzet of grove schuld kan sinds dit jaar ook een boete volgen.",
+          "why": "Voor zzp'ers en hun opdrachtgevers verandert er volgend jaar weinig: de controle blijft, maar een boete voor een verkeerd ingeschatte opdracht komt er voorlopig niet.",
+          "img": {
+            "commons": "File:Kamer van Koophandel Gouda.JPG"
+          },
+          "wiki": "Tax_and_Customs_Administration",
+          "sources": [
+            {
+              "name": "Accountancy Vanmorgen (KVK-onderzoek)",
+              "url": "https://www.accountancyvanmorgen.nl/2026/12/04/handhaving-wet-dba-leidt-tot-minder-zzp-inhuur-en-hogere-kosten-bij-mkb"
+            },
+            {
+              "name": "Accountant.nl",
+              "url": "https://www.accountant.nl/nieuws/2026/12/kvk-opdrachtgevers-terughoudender-met-zzpers-door-naleving-wet"
+            },
+            {
+              "name": "Accountancy Vanmorgen (zachte landing)",
+              "url": "https://www.accountancyvanmorgen.nl/2026/12/04/zachte-landing-handhaving-schijnzelfstandigheid-verlengd-tot-nieuwe-zelfstandigenwet"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "Omzet OpenAI blijft achter, AI-aandelen en bitcoin onderuit",
+          "text": "OpenAI, het bedrijf achter ChatGPT, zat eind november op een jaaromzet van zo'n 50 miljard dollar. Dat is nauwelijks meer dan twee maanden eerder en bijna 20 procent onder het eigen doel voor het vierde kwartaal, meldde The Wall Street Journal vrijdag. Het nieuwste model, GPT-6.2, sloeg minder aan dan gehoopt. Volgens de Financial Times wil OpenAI bovendien minder nieuw geld ophalen dan gepland: maximaal 20 miljard dollar in plaats van 30 miljard. Omdat OpenAI een van de grootste kopers van rekenkracht is, schrokken beleggers. Chipmaker Nvidia zakte bijna 8 procent, ook door berichten dat het zijn kwartaalverslag opnieuw later indient. In Europa daalden chipbedrijven als ASM International en BE Semiconductor zo'n 3 tot 5 procent. Een zwak Amerikaans banenrapport, met 6.000 banen minder in november, drukte de stemming verder. De Nasdaq sloot 2,4 procent lager, de S&P 500 1,5 procent. Bitcoin zakte voor het eerst in twee jaar onder de 50.000 dollar.",
+          "why": "Een dag van 1,5 procent min is voor je VUSA geen crash, maar het laat zien hoe sterk de beurs leunt op de verwachtingen rond AI.",
+          "img": {
+            "commons": "File:Nasdaq MarketSite (51494550508).jpg"
+          },
+          "wiki": "Nasdaq_MarketSite",
+          "sources": [
+            {
+              "name": "Investing.com",
+              "url": "https://uk.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5018491"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
+            },
+            {
+              "name": "Yahoo Finance (live)",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1941,
+        "title": "Het Rode Leger slaat terug voor Moskou",
+        "text": "Op 5 december 1941, om drie uur 's nachts en bij zo'n 30 graden vorst, viel het Sovjet-Kalininfront ten noordwesten van Moskou de Duitse linies aan. Een dag later volgden het Westfront van generaal Georgi Zjoekov en het Noordwestfront. Het was het eerste grote tegenoffensief van het Rode Leger in de oorlog. De Duitse Legergroep Midden stond op dat moment vlak voor de hoofdstad: op 2 december had een Duitse verkenningseenheid Chimki bereikt, zo'n 30 kilometer van het Kremlin.\n\nHitler wilde Moskou met Operatie Tyfoon, begonnen op 2 oktober, nog voor de winter innemen. De Duitse legerleiding rekende erop dat het Rode Leger na de enorme verliezen van die zomer en herfst geen reserves meer had. Dat bleek een misrekening. Stalin had in stilte nieuwe legers opgebouwd, deels met divisies uit Siberië en het Verre Oosten, die hij kon missen omdat hij verwachtte dat Japan de Sovjet-Unie niet zou aanvallen. Het tegenoffensief begon met ongeveer 1,1 miljoen man, 774 tanks en zo'n 1.000 vliegtuigen, nauwelijks meer dan de Duitsers. Maar de Duitse troepen waren uitgeput, hadden nauwelijks winteruitrusting, en motoren en wapens bevroren.\n\nKlin viel op 15 december terug in Sovjethanden. Hitler verbood zijn generaals terug te trekken, ontsloeg op 19 december opperbevelhebber Walther von Brauchitsch en nam het bevel over het leger zelf over. Tot maart 1942 dreef het Rode Leger de Duitsers op sommige plekken zo'n 280 kilometer terug. Over de hele slag om Moskou schatten historici de Duitse verliezen op 250.000 tot 400.000 doden en gewonden, de Sovjetverliezen op 600.000 tot 1,3 miljoen. Duitsland had zijn plan om de Sovjet-Unie in één veldtocht te verslaan definitief verloren.",
+        "now": "In Rusland is 5 december wettelijk een 'Dag van militaire eer', ter herinnering aan het begin van het tegenoffensief bij Moskou.",
+        "fact": "Veldmaarschalk Fedor von Bock noteerde op 30 november min 45 graden, maar volgens de officiële Sovjet-weermetingen werd het die december niet kouder dan min 28,8 graden.",
+        "place": {
+          "name": "Moskou, Rusland",
+          "lat": 55.7558,
+          "lon": 37.6173,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:RIAN archive 429 Fresh forces going to the front.jpg"
+        },
+        "wiki": "Battle_of_Moscow",
+        "sources": [
+          {
+            "name": "Wikipedia (Battle of Moscow)",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow"
+          },
+          {
+            "name": "Warfare History Network",
+            "url": "https://warfarehistorynetwork.com/article/zhukov-strikes-back/"
+          },
+          {
+            "name": "Echoes of Battle",
+            "url": "https://echoesofbattle.com/blog/on-this-day-december-5"
+          },
+          {
+            "name": "World History Encyclopedia",
+            "url": "https://www.worldhistory.org/article/2686/battle-of-moscow-in-1941-2"
+          },
+          {
+            "name": "Wikipedia (Days of Military Honour)",
+            "url": "https://en.wikipedia.org/wiki/Days_of_Military_Honour"
+          }
+        ]
+      },
+      "business": {
+        "title": "Cisco: goed bedrijf, 25 jaar wachten",
+        "who": "Cisco · de dotcom-zeepbel, waardering en geduld",
+        "text": "Cisco maakt de routers en switches waar het internet over loopt. Eind maart 2000 was het even het waardevolste bedrijf ter wereld, met een beurswaarde van ruim 550 miljard dollar. Dat was niet zomaar luchtfietserij: de omzet was gegroeid van zo'n 2 miljard dollar in 1995 naar 19 miljard in 2000. Maar beleggers betaalden per aandeel ongeveer 200 keer de jaarwinst, alsof die groei eindeloos zou doorgaan.\n\nToen de internetzeepbel knapte, viel de omzet terug en zakte het aandeel tot eind 2002 bijna 90 procent. Het bedrijf zelf herstelde wel: in 2023 was de omzet zo'n 56 miljard dollar, bijna drie keer zoveel als in 2000. Toch sloot het aandeel pas op 10 december 2025 weer boven de slotkoers van maart 2000 (80,06 dollar). Wie op de top had gekocht, wachtte ruim 25 jaar om aan de koers niets meer te verliezen.",
+        "lesson": "Een goed bedrijf is niet vanzelf een goede belegging: de prijs die je betaalt bepaalt je rendement. Juist als een hele sector in de mode is, loont spreiding en geduld meer dan achter de hype aan lopen.",
+        "img": {
+          "commons": "File:Cisco Systems Headquarters (Building 10), Cisco San Jose Main Campus.jpg"
+        },
+        "wiki": "Cisco",
+        "sources": [
+          {
+            "name": "Sherwood News",
+            "url": "https://www.sherwood.news/markets/after-a-quarter-century-cisco-surpasses-dot-com-bubble-closing-high/"
+          },
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/24-years-ago-cisco-beat-microsoft-became-worlds-most-valuable-company/"
+          },
+          {
+            "name": "Cisco Heritage",
+            "url": "https://heritage.cisco.com/2000_marketcap/"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe smelt strooizout het ijs?",
+        "text": "Op ijs ligt bijna altijd een flinterdun laagje vloeibaar water. Strooizout, gewoon natriumchloride zoals keukenzout maar grover en minder zuiver, lost daarin op. De opgeloste zoutdeeltjes zitten de watermoleculen in de weg, waardoor die moeilijker weer een vast ijsrooster vormen: het vriespunt zakt. Het ijs aan de rand smelt, daarin lost weer zout op, en zo werkt het zout zich door de ijslaag heen.\n\nHoe kouder het is, hoe slechter het werkt. Het mengsel van zout en smeltwater bevriest pas weer onder ongeveer min 10 graden. Bij min 5 graden smelt een kilo zout zo'n 11,5 kilo ijs. Bij regen heeft strooien weinig zin, omdat het zout dan wegspoelt.\n\nRijkswaterstaat strooit het liefst vooraf, voordat het glad wordt, en maakt het zout eerst nat met pekel (zout water). Dat lost sneller op, blijft beter op de weg liggen en de wagens kunnen 70 in plaats van 40 kilometer per uur rijden. Met 577 strooiwagens zijn alle 3.300 kilometer rijksweg binnen twee uur gestrooid. Aan het begin van de winter ligt er 250 miljoen kilo zout klaar.",
+        "short": "Zout verlaagt het vriespunt van water, zodat ijs smelt en de weg pas onder ongeveer min 10 graden weer bevriest.",
+        "img": {
+          "commons": "File:Nat zoutstrooier van Rijkswaterstaat.JPG"
+        },
+        "wiki": "Winter_service_vehicle",
+        "sources": [
+          {
+            "name": "Rijkswaterstaat",
+            "url": "https://www.rijkswaterstaat.nl/wegen/wegbeheer/winter-op-de-weg/strooien-en-zout"
+          },
+          {
+            "name": "Radar (AVROTROS)",
+            "url": "https://radar.avrotros.nl/artikel/strooizout-wat-is-het-en-hoe-werkt-het-8040"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-04",
       "intro": "Een AI-ontdekking over versleuteling laat de bitcoin kelderen, een hack legt vlak voor pakjesavond de meeste cadeaukaarten plat, en eigenaren van zonnepanelen slepen de staat voor de rechter over het einde van de salderingsregeling.",
