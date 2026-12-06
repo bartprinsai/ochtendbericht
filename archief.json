@@ -25,6 +25,11 @@
       "date": "2026-12-05",
       "who": "Cisco · de dotcom-zeepbel, waardering en geduld",
       "title": "Cisco: goed bedrijf, 25 jaar wachten"
+    },
+    {
+      "date": "2026-12-06",
+      "who": "The Economist en Dan Ariely · prijzen en aanbod (Predictably Irrational)",
+      "title": "Het abonnement dat niemand koos, maar wel verkocht"
     }
   ],
   "history": [
@@ -52,6 +57,11 @@
       "date": "2026-12-05",
       "year": 1941,
       "title": "Het Rode Leger slaat terug voor Moskou"
+    },
+    {
+      "date": "2026-12-06",
+      "year": 1492,
+      "title": "Columbus zet voet op Hispaniola"
     }
   ],
   "howto": [
@@ -74,6 +84,10 @@
     {
       "date": "2026-12-05",
       "title": "Hoe smelt strooizout het ijs?"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Hoe maakt een bank geld?"
     }
   ]
 }

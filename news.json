@@ -1,6 +1,137 @@
 {
-  "updated": "2026-12-05T06:48:12+01:00",
+  "updated": "2026-12-06T06:37:07+01:00",
   "days": [
+    {
+      "date": "2026-12-06",
+      "intro": "Een rustige zondag: Duitsland geeft ruim 8.800 steentijdvondsten terug die tijdens de bezetting uit Griekenland werden meegenomen, Fortnite is begonnen aan Chapter 8, en deze week volgen de inflatiecijfers en het Amerikaanse rentebesluit.",
+      "today": [
+        {
+          "time": "Hele dag",
+          "text": "Fortnite: na het slotevenement van zaterdagavond is 'Infinite' (Chapter 8, seizoen 1) live, met de nieuwe kaart Barrier Bay; de ranked-stand begint voor iedereen weer bij Brons.",
+          "source": {
+            "name": "TLDR Daily News",
+            "url": "https://tldrdailynews.com/news/technology/gaming/epic-games-launches-fortnite-infinite-introducing-cross-match-wins-and-new-map-2elw9-kpea"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Di 8 dec",
+          "text": "Om 06:30 publiceert het CBS de definitieve inflatie over november. Volgens de snelle raming zakte die naar 3,4 procent.",
+          "source": {
+            "name": "CBS publicatiekalender",
+            "url": "https://www.cbs.nl/en-gb/publication-calendar"
+          }
+        },
+        {
+          "when": "Wo 9 dec",
+          "text": "Om 20:00 Nederlandse tijd maakt de Amerikaanse centrale bank (Fed) haar rentebesluit bekend. Beleggers rekenen vrijwel zeker op een verhoging met een kwart procentpunt, naar 4 tot 4,25 procent, ondanks het banenverlies in november.",
+          "source": {
+            "name": "Marc to Market",
+            "url": "https://www.marctomarket.com/2026/12/week-ahead-fed-to-hike-after-economy.html"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Geschiedenis",
+          "title": "Duitsland geeft in de oorlog meegenomen steentijdvondsten terug aan Griekenland",
+          "text": "Duitsland heeft ruim 8.800 prehistorische vondsten teruggegeven aan Griekenland: 8.086 stenen voorwerpen (vooral werktuigen), 677 botfragmenten, 3 benen voorwerpen en 29 potscherven. Ze komen uit de Seidi-grot in Boeotië, ten noordwesten van Athene. Mensen gebruikten die rotsschuilplaats in de laatste ijstijd steeds opnieuw, tussen ongeveer 42.000 en 24.000 jaar geleden. De Duitse archeoloog Rudolf Stampfuss groef de grot in 1941 op, tijdens de Duitse bezetting van Griekenland, en nam de vondsten mee naar Duitsland. Tientallen jaren golden ze als verloren, tot ze onlangs opdoken bij een inventarisatie van de archeologische collectie van de deelstaat Saksen-Anhalt. Vrijdag werden ze in 29 kisten overgedragen op de Griekse ambassade in Berlijn. Ze gaan naar het Archeologisch Museum van Thebe, waar al andere vondsten uit dezelfde grot liggen. De Griekse minister van Cultuur, Lina Mendoni, noemt het terughalen van stukken die tijdens de bezetting zijn weggehaald een politieke prioriteit.",
+          "img": {
+            "commons": "File:Neolithic vessels, AM of Thebes, 201099.jpg"
+          },
+          "wiki": "Archaeological_Museum_of_Thebes",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2642430-door-nazi-s-gestolen-archeologische-schat-terug-naar-griekenland"
+            },
+            {
+              "name": "The President",
+              "url": "https://www.thepresident.gr/2026/12/04/more-than-8000-palaeolithic-finds-from-seidi-cave/"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1492,
+        "title": "Columbus zet voet op Hispaniola",
+        "text": "Op 6 december 1492 ging Christoffel Columbus voor het eerst aan land op een groot, bergachtig eiland in het Caribisch gebied. Het was de feestdag van Sint-Nicolaas, en daarom noemde hij de plek naar de heilige: nu het plaatsje Môle-Saint-Nicolas in het noordwesten van Haïti. Het eiland doopte hij La Isla Española, 'het Spaanse eiland'; wij kennen het als Hispaniola, nu verdeeld tussen Haïti en de Dominicaanse Republiek. Columbus was op 3 augustus met drie schepen uit Spanje vertrokken, in opdracht van koning Ferdinand en koningin Isabella. Hij zocht een westelijke zeeroute naar Azië. Op 12 oktober bereikte hij de Bahama's, op 28 oktober Cuba, maar het goud dat hij zijn opdrachtgevers had beloofd vond hij daar nauwelijks.\n\nOp Hispaniola droegen de bewoners, de Taíno, gouden sieraden, en het eiland werd het middelpunt van zijn plannen. In de kerstnacht liep zijn vlaggenschip, de Santa María, vast. Met hulp van een Taíno-opperhoofd werd de lading gered, en van het scheepshout bouwden de Spanjaarden een fort: La Navidad (Kerstmis). Columbus liet er 36 tot 39 man achter (de bronnen verschillen) en zeilde op 16 januari 1493 terug. Toen hij in november 1493 terugkwam, was het fort afgebrand en leefde geen van zijn mannen meer.\n\nVoor de Taíno werd de komst van de Spanjaarden een ramp. Schattingen van hun aantal op Hispaniola in 1492 lopen uiteen van 100.000 tot meer dan een miljoen. Europese ziekten zoals pokken, dwangarbeid in goudmijnen en op het land onder het encomienda-stelsel, en geweld tegen opstanden deden de bevolking instorten: binnen dertig jaar was 80 tot 90 procent gestorven, en rond 1531 waren er op het eiland nog zo'n 3.000 over. Voor het werk op de plantages gingen de Spanjaarden daarna tot slaaf gemaakte Afrikanen aanvoeren.",
+        "now": "Het eiland heet nog altijd Hispaniola, en het plaatsje Môle-Saint-Nicolas in Haïti draagt nog steeds de naam die Columbus de plek op Sinterklaasdag gaf.",
+        "fact": "Columbus ging dus aan land op de dag na onze pakjesavond, en vernoemde zijn eerste plek op Hispaniola naar dezelfde Sint-Nicolaas die wij op 5 december vieren.",
+        "place": {
+          "name": "Môle-Saint-Nicolas, Haïti",
+          "lat": 19.806,
+          "lon": -73.376,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:Columbus landing on Hispaniola, Dec. 6, 1492; greeted by Arawak Indians.jpg"
+        },
+        "wiki": "Voyages_of_Christopher_Columbus",
+        "sources": [
+          {
+            "name": "Britannica (Môle Saint-Nicolas)",
+            "url": "https://www.britannica.com/place/Mole-Saint-Nicolas"
+          },
+          {
+            "name": "Britannica (de eerste reis)",
+            "url": "https://www.britannica.com/biography/Christopher-Columbus/The-first-voyage"
+          },
+          {
+            "name": "Wikipedia (La Navidad)",
+            "url": "https://en.wikipedia.org/wiki/La_Navidad"
+          },
+          {
+            "name": "New World Encyclopedia (Taíno)",
+            "url": "https://www.newworldencyclopedia.org/entry/taino"
+          }
+        ]
+      },
+      "business": {
+        "title": "Het abonnement dat niemand koos, maar wel verkocht",
+        "who": "The Economist en Dan Ariely · prijzen en aanbod (Predictably Irrational)",
+        "text": "Gedragseconoom Dan Ariely zag op de website van The Economist drie abonnementen: alleen online voor 59 dollar per jaar, alleen de papieren krant voor 125 dollar, en papier plus online óók voor 125 dollar. Niemand zou de tweede optie nemen, dacht hij; waarom stond die er dan? Hij legde dezelfde keuze voor aan 100 studenten. 16 procent koos alleen online, 84 procent papier plus online en niemand alleen papier.\n\nDaarna haalde hij de optie weg die niemand had gekozen. Nu koos 68 procent voor alleen online en nog maar 32 procent voor de combinatie. Per 100 klanten is dat het verschil tussen zo'n 11.400 en 8.000 dollar omzet: ruim 40 procent meer, dankzij een aanbod dat niemand kocht. Ariely beschreef het in zijn boek Predictably Irrational. Mensen weten zelden wat iets waard is; ze vergelijken. Naast een duur papieren abonnement leek de combinatie ineens een koopje.",
+        "lesson": "Klanten beoordelen een prijs door te vergelijken. Zet je beste pakket naast een duidelijk mindere optie voor bijna hetzelfde geld, en de keuze wordt voor hen veel makkelijker.",
+        "img": {
+          "commons": "File:The Economist First Issue.png"
+        },
+        "wiki": "The_Economist",
+        "sources": [
+          {
+            "name": "Wikipedia (Decoy effect)",
+            "url": "https://en.wikipedia.org/wiki/Decoy_effect"
+          },
+          {
+            "name": "The Conversation",
+            "url": "https://theconversation.com/the-decoy-effect-how-you-are-influenced-to-choose-without-really-knowing-it-111259"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe maakt een bank geld?",
+        "text": "Veel mensen denken dat een bank het spaargeld van de een uitleent aan de ander. Zo werkt het grotendeels niet. Krijg je een lening van 10.000 euro, dan zet de bank dat bedrag gewoon op je rekening: er komt een getal bij. Tegelijk schrijft ze op dat jij haar 10.000 euro schuldig bent. Dat geld bestond daarvoor nergens; de bank heeft het zelf gemaakt. Dat heet giraal geld: geld dat alleen bestaat als saldo op een rekening.\n\nBijna al ons geld is zo ontstaan. In het Verenigd Koninkrijk, waar de Bank of England het heeft uitgezocht, bestaat ongeveer 80 procent van het geld uit tegoeden bij banken en maar 3 procent uit munten en biljetten; de rest zijn reserves die banken bij de centrale bank aanhouden. Los je de lening af, dan verdwijnt dat geld weer.\n\nEindeloos geld maken kan een bank niet. Ze moet een buffer eigen vermogen aanhouden voor leningen die niet terugkomen, en er moeten genoeg mensen en bedrijven zijn die willen lenen. Daar draait het om bij rentebesluiten: hogere rente maakt lenen duurder, er komt minder nieuw geld bij, en dat remt de inflatie.",
+        "short": "Een bank maakt nieuw geld door een lening op je rekening te zetten, en dat geld verdwijnt weer als je de lening aflost.",
+        "img": {
+          "commons": "File:Aerial cutaway view of Soane's Bank of England by JM Gandy 1830.jpg"
+        },
+        "wiki": "Bank_of_England",
+        "sources": [
+          {
+            "name": "Bank of England",
+            "url": "https://www.bankofengland.co.uk/explainers/how-is-money-created"
+          },
+          {
+            "name": "Rabobank",
+            "url": "https://www.rabobank.nl/kennis/d011184379-hoe-werkt-geldschepping"
+          }
+        ]
+      },
+      "brief": [],
+      "learned": {
+        "text": "Deze week kwamen er 34 duimpjes binnen: 27 keer 👍 en 7 keer 👎. De lessen vallen goed: de ondernemersles, Op deze dag en Hoe werkt het? kregen bijna alleen 👍, van jullie allebei. Bij het nieuws zie ik een duidelijker patroon. Berichten over hacks, datalekken en rechtszaken (HEMA, de cadeaukaarten, Icecat tegen OpenAI, de zonnepanelen) kregen 👎, vooral van Bart. Nieuws over geld (inflatie, mkb-leningen, Buffett) en over wetenschap en gezondheid (El Niño, Sanquin, het alcoholonderzoek) kreeg 👍, vooral van Anne. De enige 👎 bij een les was de weduweverbranding (Bart); één stem is te weinig voor een conclusie.\n\nDe komende week laat ik hacks, datalekken en rechtszaken daarom weg, tenzij ze jullie direct raken, en zoek ik vaker nieuws over geld en wetenschap. Vandaag heb ik al een paar hack- en beveiligingsberichten overgeslagen. De lessen houd ik zoals ze zijn."
+      }
+    },
     {
       "date": "2026-12-05",
       "intro": "Opdrachtgevers zijn voorzichtiger met zzp'ers, maar ook in 2027 komen er geen boetes voor schijnzelfstandigheid, en tegenvallende omzet bij OpenAI zet AI-aandelen en bitcoin flink onder druk.",
