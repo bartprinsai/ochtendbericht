@@ -30,6 +30,11 @@
       "date": "2026-12-06",
       "who": "The Economist en Dan Ariely · prijzen en aanbod (Predictably Irrational)",
       "title": "Het abonnement dat niemand koos, maar wel verkocht"
+    },
+    {
+      "date": "2026-12-07",
+      "who": "Richard en Maurice McDonald · systemen en opschalen",
+      "title": "Hoe de McDonalds hun eigen zaak tot een systeem maakten"
     }
   ],
   "history": [
@@ -62,6 +67,11 @@
       "date": "2026-12-06",
       "year": 1492,
       "title": "Columbus zet voet op Hispaniola"
+    },
+    {
+      "date": "2026-12-07",
+      "year": 1941,
+      "title": "Japan valt Pearl Harbor aan"
     }
   ],
   "howto": [
@@ -88,6 +98,10 @@
     {
       "date": "2026-12-06",
       "title": "Hoe maakt een bank geld?"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Hoe ziet Buienradar waar het regent?"
     }
   ]
 }

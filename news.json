@@ -1,6 +1,151 @@
 {
-  "updated": "2026-12-06T06:37:07+01:00",
+  "updated": "2026-12-07T06:40:13+01:00",
   "days": [
+    {
+      "date": "2026-12-07",
+      "intro": "Een rustig begin van de week: vanaf woensdag kunnen consumenten makers van software en AI-apps aansprakelijk stellen voor schade, en het noorden van het land begint de dag in dichte mist.",
+      "today": [
+        {
+          "time": "Ochtend",
+          "text": "Het KNMI geeft code geel voor plaatselijk dichte mist in de noordelijke helft van het land, tot in de tweede helft van de ochtend; houd op de weg rekening met slecht zicht.",
+          "source": {
+            "name": "KNMI",
+            "url": "https://www.knmi.nl/nederland-nu/weer/verwachtingen"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Di 8 dec",
+          "text": "Om 06:30 publiceert het CBS de definitieve inflatie over november. Volgens de snelle raming zakte die naar 3,4 procent.",
+          "source": {
+            "name": "CBS publicatiekalender",
+            "url": "https://www.cbs.nl/en-gb/publication-calendar"
+          }
+        },
+        {
+          "when": "Wo 9 dec",
+          "text": "Om 20:00 Nederlandse tijd maakt de Amerikaanse centrale bank (Fed) haar rentebesluit bekend. De markt rekent vrijwel zeker op een verhoging met een kwart procentpunt, naar 4 tot 4,25 procent.",
+          "source": {
+            "name": "Regards of Wall Street",
+            "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Tech & AI",
+          "title": "Vanaf woensdag: makers van software en AI-apps aansprakelijk voor schade",
+          "text": "Vanaf woensdag 9 december valt software, inclusief apps en AI-systemen, uitdrukkelijk onder de Nederlandse regels voor productaansprakelijkheid. Nederland heeft daarvoor een Europese richtlijn in het Burgerlijk Wetboek opgenomen. Wie schade lijdt door een gebrekkig product, kan de maker daardoor makkelijker aanspreken, ook als het misgaat doordat een nodige beveiligingsupdate uitbleef. Nieuw is ook dat het verlies of beschadigen van privégegevens, zoals foto's, kan meetellen, en dat de oude ondergrens van 500 euro voor schade aan spullen vervalt. Alleen particulieren kunnen zich op de regels beroepen: schade aan zakelijke systemen of bedrijfsgegevens valt erbuiten, en een fout antwoord van een chatbot geeft op zich geen recht op vergoeding. Gratis open-source software die buiten een handelsactiviteit wordt gemaakt, is uitgezonderd. De regels gelden alleen voor producten die vanaf 9 december op de markt komen of in gebruik worden genomen. De aansprakelijkheid tegenover de benadeelde kan een maker niet in de voorwaarden uitsluiten; wel kan hij in de keten afspraken maken met bijvoorbeeld de leverancier van een AI-model.",
+          "why": "Wie als ondernemer software of een AI-toepassing aan consumenten levert, kan na woensdag aansprakelijk worden gesteld en doet er goed aan vast te leggen hoe lang hij updates levert.",
+          "img": {
+            "commons": "File:Android Smartphones.jpg"
+          },
+          "wiki": "Smartphone",
+          "sources": [
+            {
+              "name": "AIwereld",
+              "url": "https://aiwereld.nl/nieuws/ai-app-software-productaansprakelijkheid-nederland-9-december-2026"
+            },
+            {
+              "name": "Liaise Advocaten",
+              "url": "https://www.liaiseadvocaten.nl/productaansprakelijkheid-software-ai/"
+            },
+            {
+              "name": "Letselschade.nu",
+              "url": "https://www.letselschade.nu/overig/nieuwe-regels-voor-productaansprakelijkheid-gaan-op-9-december-in/"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1941,
+        "title": "Japan valt Pearl Harbor aan",
+        "text": "Op zondagochtend 7 december 1941, om 7.48 uur plaatselijke tijd, vielen Japanse vliegtuigen de Amerikaanse marinebasis Pearl Harbor op Hawaï aan, vandaag precies 85 jaar geleden. Zes Japanse vliegdekschepen lanceerden in twee golven zo'n 350 toestellen. In nog geen twee uur werden alle acht Amerikaanse slagschepen in de haven beschadigd en vier tot zinken gebracht; de Arizona ontplofte. Ongeveer 188 vliegtuigen werden op de grond vernietigd. Er kwamen 2.403 Amerikanen om, onder wie 68 burgers, en 1.178 raakten gewond. Japan verloor 29 vliegtuigen, vijf dwergonderzeeërs en naar schatting 64 tot 130 man.\n\nVoor Japan draaide het om olie. Het land voerde sinds 1937 oorlog in China, produceerde zelf maar zo'n 7 procent van zijn olie en haalde ongeveer 80 procent van de rest uit de Verenigde Staten. Op 25 juli 1941 bevroren de VS de Japanse tegoeden en vanaf 1 augustus ging er geen olie meer naar Japan. Tokio besloot de olie van Nederlands-Indië en de grondstoffen van Zuidoost-Azië met geweld te nemen. Admiraal Yamamoto wilde daarvoor eerst de Amerikaanse vloot in de Stille Oceaan uitschakelen, in de hoop op snelle winst en daarna een onderhandelde vrede. Binnen zeven uur vielen Japanse troepen ook de Filipijnen, Guam, Wake, Malakka, Singapore en Hongkong aan.\n\nMilitair was de klap minder hard dan het leek. De drie Amerikaanse vliegdekschepen waren op zee, en de olietanks, reparatiewerven en onderzeebootbasis bleven heel, omdat commandant Nagumo afzag van een derde aanvalsgolf. Yamamoto noemde dat later een grote fout. Politiek was het effect enorm: de VS verklaarden Japan op 8 december de oorlog, ook Nederland verklaarde zich die dag in oorlog met Japan, en op 11 december verklaarden Duitsland en Italië de VS de oorlog. Daarmee werden de oorlogen in Europa en Azië één wereldoorlog.",
+        "now": "Het wrak van de Arizona ligt nog in de haven, met sinds 1962 een monument erboven. Van de 1.177 omgekomen bemanningsleden liggen er nog altijd ruim 900 in het schip, en er lekt nog steeds langzaam olie uit het wrak.",
+        "fact": "Een radarpost op Oahu zag de Japanse vliegtuigen al om 7.02 uur aankomen op ruim 200 kilometer afstand, maar de dienstdoende officier, die pas zijn tweede dag in opleiding had, dacht dat het verwachte Amerikaanse B-17-bommenwerpers waren.",
+        "place": {
+          "name": "Pearl Harbor, Hawaï, Verenigde Staten",
+          "lat": 21.35,
+          "lon": -157.95,
+          "span": 0.5
+        },
+        "img": {
+          "commons": "File:The USS Arizona (BB-39) burning after the Japanese attack on Pearl Harbor - NARA 195617 - Edit.jpg"
+        },
+        "wiki": "Attack_on_Pearl_Harbor",
+        "sources": [
+          {
+            "name": "Wikipedia (Attack on Pearl Harbor)",
+            "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+          },
+          {
+            "name": "National Park Service (radarpost Opana)",
+            "url": "https://www.nps.gov/perl/learn/historyculture/opana-mobile-radar-site.htm"
+          },
+          {
+            "name": "Naval History and Heritage Command (USS Arizona)",
+            "url": "https://history.navy.mil/research/underwater-archaeology/sites-and-projects/ship-wrecksites/uss-arizona-bb-39.html"
+          },
+          {
+            "name": "National Park Service (USS Arizona)",
+            "url": "https://www.nps.gov/perl/learn/historyculture/uss-arizona.htm"
+          },
+          {
+            "name": "Penn State (Japan en de olie)",
+            "url": "https://courses.ems.psu.edu/egee120/node/532"
+          },
+          {
+            "name": "Nederlandse oorlogsverklaring (ibiblio)",
+            "url": "https://ibiblio.org/pha/timeline/411208cwp.html"
+          }
+        ]
+      },
+      "business": {
+        "title": "Hoe de McDonalds hun eigen zaak tot een systeem maakten",
+        "who": "Richard en Maurice McDonald · systemen en opschalen",
+        "text": "In 1940 openden de broers Richard en Maurice McDonald in San Bernardino (Californië) een drive-in met 25 gerechten op de kaart en serveersters die het eten naar de auto brachten. Het liep goed, maar het werk was traag en duur. In 1948 gingen ze drie maanden dicht. Ze ontsloegen hun 20 serveersters, brachten de kaart terug tot negen producten en halveerden de prijzen: een hamburger kostte voortaan 15 cent. De nieuwe keuken tekenden ze eerst met krijt op een tennisbaan achter hun huis, zodat elke handeling zo kort mogelijk werd. Twaalf medewerkers hadden elk één vaste taak, en veel werd vooraf klaargemaakt.\n\nDe winst zakte eerst, maar lag in 1951 40 procent hoger dan vóór de verbouwing; begin jaren vijftig haalden ze zo'n 350.000 dollar omzet per jaar. In 1954 kwam Ray Kroc, verkoper van milkshakemachines, kijken waarom één restaurant er acht nodig had. Hij zag dat het systeem overal te kopiëren was, opende in 1955 zijn eerste eigen vestiging en kocht de broers in 1961 uit voor 2,7 miljoen dollar.",
+        "lesson": "Groei komt niet uit harder werken, maar uit een eenvoudig aanbod en vaste werkwijzen die iedereen kan uitvoeren. Pas als je zaak zonder jou elke keer op dezelfde manier draait, kun je hem vermenigvuldigen.",
+        "img": {
+          "commons": "File:DowneyMcdonalds.jpg"
+        },
+        "wiki": "Oldest_McDonald's_restaurant",
+        "sources": [
+          {
+            "name": "PBS SoCal",
+            "url": "https://pbssocal.org/food-living/the-real-mcdonalds-the-san-bernardino-origins-of-a-fast-food-empire"
+          },
+          {
+            "name": "History.com",
+            "url": "https://www.history.com/news/how-mcdonalds-became-fast-food-giant"
+          },
+          {
+            "name": "Wikipedia (History of McDonald's)",
+            "url": "https://en.wikipedia.org/wiki/History_of_McDonald%27s"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe ziet Buienradar waar het regent?",
+        "text": "Weerapps zoals Buienradar halen hun beelden vooral van de twee neerslagradars van het KNMI, in Den Helder en in Herwijnen, aangevuld met radars in België en Duitsland. Zo'n radar is een draaiende schotel die korte pulsen radiogolven uitzendt. Raken die regendruppels, hagel of sneeuw, dan kaatst een klein deel terug naar dezelfde schotel. De tijd tot die echo terugkomt, geeft de afstand: radiogolven gaan met de snelheid van het licht, dus de echo van een bui op 100 kilometer is na ongeveer 0,7 duizendste seconde terug.\n\nHoe sterker de echo, hoe harder het regent; de computer zet dat om in de kleuren op de kaart. Elke vijf minuten komt er een nieuw beeld. Door die beelden achter elkaar te zetten zie je hoe de buien trekken, en dat stukje doortrekken naar de komende uren is de 'verwachting' in de app. Bij een regenfront werkt dat goed, bij losse buien minder.\n\nDe radar heeft ook blinde vlekken. De aarde is bol en de straal gaat rechtdoor, dus ver weg kijkt de radar op 6 tot 8 kilometer hoogte over lage regen heen. Motregen uit lage wolken en mist ziet hij vaak helemaal niet: op een mistige ochtend als vandaag kan het nat zijn terwijl de app niets laat zien.",
+        "short": "Een radar zendt radiogolven uit die op regendruppels terugkaatsen: uit de tijd tot de echo terugkomt volgt de afstand, uit de sterkte hoe hard het regent.",
+        "img": {
+          "commons": "File:Doppler Weather Radar - NOAA.jpg"
+        },
+        "wiki": "Weather_radar",
+        "sources": [
+          {
+            "name": "KNMI (neerslagradar)",
+            "url": "https://www.knmi.nl/kennis-en-datacentrum/achtergrond/neerslagradar-knmi-uitgebreide-toelichting"
+          },
+          {
+            "name": "data.overheid.nl (radarbeelden per 5 minuten)",
+            "url": "https://data.overheid.nl/en/dataset/71779-precipitation---radar-5-minute-reflectivity-composites-over-the-netherlands"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-06",
       "intro": "Een rustige zondag: Duitsland geeft ruim 8.800 steentijdvondsten terug die tijdens de bezetting uit Griekenland werden meegenomen, Fortnite is begonnen aan Chapter 8, en deze week volgen de inflatiecijfers en het Amerikaanse rentebesluit.",
