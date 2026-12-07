@@ -272,6 +272,94 @@
       "titel": "Hoe smelt strooizout het ijs?",
       "lezer": "Anne",
       "stem": 1
+    },
+    {
+      "dag": "2026-12-06",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Het abonnement dat niemand koos, maar wel verkocht",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-06",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Het abonnement dat niemand koos, maar wel verkocht",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-06",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Columbus zet voet op Hispaniola",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-06",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe maakt een bank geld?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-06",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe maakt een bank geld?",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-07",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Hoe de McDonalds hun eigen zaak tot een systeem maakten",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-07",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Hoe de McDonalds hun eigen zaak tot een systeem maakten",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-07",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Japan valt Pearl Harbor aan",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-07",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe ziet Buienradar waar het regent?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-07",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe ziet Buienradar waar het regent?",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-07",
+      "soort": "nieuws",
+      "rubriek": "Tech & AI",
+      "titel": "Vanaf woensdag: makers van software en AI-apps aansprakelijk voor schade",
+      "lezer": "Bart",
+      "stem": 1
     }
   ]
 }
