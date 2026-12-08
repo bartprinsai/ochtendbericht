@@ -1,6 +1,182 @@
 {
-  "updated": "2026-12-07T06:40:13+01:00",
+  "updated": "2026-12-08T06:37:45+01:00",
   "days": [
+    {
+      "date": "2026-12-08",
+      "intro": "De inflatie over november is definitief 3,4 procent, wie een thuisbatterij heeft betaalt vanaf januari geen dubbele energiebelasting meer als de leverancier meedoet, en een AI-model van OpenAI heeft een beroemd wiskundig vermoeden weerlegd.",
+      "today": [],
+      "week": [
+        {
+          "when": "Wo 9 dec",
+          "text": "Om 20:00 Nederlandse tijd maakt de Amerikaanse centrale bank (Fed) haar rentebesluit bekend. Vrijwel alle economen rekenen op een verhoging met een kwart procentpunt, van 3,75–4 naar 4–4,25 procent.",
+          "source": {
+            "name": "De Belegger",
+            "url": "https://www.debelegger.nl/post/rentebesluit-december-2026-fed-ecb-rente-beleggers"
+          }
+        },
+        {
+          "when": "Vóór 31 dec",
+          "text": "Als zzp'er dit jaar nog iets zakelijks kopen? Wie in 2026 in totaal tussen € 2.901 en € 398.236 investeert, mag een deel van de winst aftrekken (KIA): tot € 71.683 aan investeringen is dat 28 procent. Losse aankopen tellen pas mee vanaf € 450.",
+          "source": {
+            "name": "Belastingdienst",
+            "url": "https://belastingdienst.nl/wps/wcm/connect/nl/ondernemers/content/ik-heb-een-investering-gedaan-heb-ik-recht-op-de-kleinschaligheidsinvesteringsaftrek-kia"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Inflatie definitief 3,4 procent, boodschappen iets goedkoper dan vorig jaar",
+          "text": "Het CBS heeft vanochtend bevestigd dat de inflatie in november uitkwam op 3,4 procent, gelijk aan de snelle raming van vorige week en lager dan de 3,7 procent in oktober. Ten opzichte van oktober daalden de prijzen zelfs met 1,2 procent. Dat komt vooral door brandstof: benzine was nog 9,2 procent duurder dan een jaar eerder (in oktober 22 procent), diesel 28,8 procent (was 44,4 procent). Gas, stroom en stadsverwarming werden juist duurder: 11 procent boven vorig jaar, tegen 7 procent in oktober. Voedingsmiddelen drukten de inflatie: die waren gemiddeld iets goedkoper dan een jaar geleden. Volgens de Europese meetmethode was de inflatie in Nederland 2,9 procent, onder het gemiddelde van de eurozone (3,7 procent).",
+          "why": "De daling is waarschijnlijk tijdelijk: Rabobank verwacht dat de inflatie in januari weer boven de 4 procent uitkomt, doordat de dure energie doorwerkt in de supermarktprijzen en het minimumloon stijgt.",
+          "img": {
+            "commons": "File:Price comparisons of supermarkets, Hillegersberg, Rotterdam (2023).jpg"
+          },
+          "wiki": "Statistics_Netherlands",
+          "sources": [
+            {
+              "name": "CBS",
+              "url": "https://www.cbs.nl/nl-nl/nieuws/2026/50/inflatie-daalt-naar-3-4-procent-in-november"
+            },
+            {
+              "name": "NOS (verwachting Rabobank)",
+              "url": "https://nos.nl/artikel/2641748-inflatie-zakt-in-november-iets-rabobank-verwacht-duurder-2027"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "Thuisbatterij: vanaf januari geen dubbele energiebelasting, als je leverancier meedoet",
+          "text": "Het kabinet heeft maandag in een brief aan de Tweede Kamer vastgelegd hoe het dubbel heffen van energiebelasting bij thuisbatterijen per 1 januari 2027 kan verdwijnen. Het probleem: wie stroom van het net in zijn batterij laadt en die later teruglevert, betaalt bij het laden energiebelasting, terwijl de afnemer die de teruggeleverde stroom gebruikt er opnieuw belasting over betaalt. Zolang de salderingsregeling geldt, valt dat weg in de jaarafrekening, maar salderen stopt op 1 januari. Voortaan mogen energieleveranciers netstroom die in een thuisbatterij is opgeslagen en via dezelfde aansluiting is teruggeleverd, vrijstellen van energiebelasting. Daarvoor zijn een slimme meter en metingen per kwartier nodig. Meedoen is vrijwillig: elke leverancier bepaalt zelf of en wanneer hij dit aanbiedt. Zonneplan past de regeling in 2027 toe; Frank Energie verwacht dat ook te kunnen. Stroom die je zelf uit de batterij gebruikt, blijft gewoon één keer belast, en voor terugleveren met een elektrische auto is nog geen oplossing.",
+          "why": "Wie een thuisbatterij heeft of overweegt, doet er goed aan bij het kiezen van een energiecontract voor 2027 na te vragen of de leverancier deze correctie toepast; bij 750 kWh scheelt het volgens een rekenvoorbeeld zo'n 66 euro per jaar.",
+          "img": {
+            "commons": "File:Household battery storage.png"
+          },
+          "wiki": "Home_energy_storage",
+          "sources": [
+            {
+              "name": "HBP Media",
+              "url": "https://hbpmedia.nl/nieuws/kabinet-vindt-oplossing-voor-dubbele-energiebelasting-bij-thuisbatterijen-maar-verplicht-energieleveranciers-niet"
+            },
+            {
+              "name": "De Belegger",
+              "url": "https://www.debelegger.nl/post/dubbele-energiebelasting-thuisbatterij-2027"
+            },
+            {
+              "name": "Rijksoverheid",
+              "url": "https://www.rijksoverheid.nl/actueel"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "AI van OpenAI weerlegt beroemd wiskundig vermoeden, eerste controles positief",
+          "text": "OpenAI meldde eind vorige week dat een intern AI-model het zogeheten gladde Poincaré-vermoeden in vier dimensies heeft weerlegd, een van de bekendste open vragen in de wiskunde. Het vermoeden zegt dat elke vierdimensionale 'bol' die in grote lijnen dezelfde vorm heeft als de gewone bol, ook in fijnere, 'gladde' zin hetzelfde is. Het model construeerde volgens OpenAI zogenoemde exotische bollen die daarvan afwijken; één zo'n voorbeeld is genoeg om het vermoeden onderuit te halen. OpenAI publiceerde zes manuscripten en een computerbewijs in Lean, een programmeertaal waarmee software elke stap van een bewijs controleert. Onafhankelijke controleprogramma's accepteerden dat bewijs zondag, en Google DeepMind zette het probleem maandag in zijn overzicht van wiskundevragen op 'weerlegd'. Het computerbewijs dekt wel alleen het bestaan van één exotische bol, niet de claim dat er oneindig veel zijn, en wiskundigen hebben de manuscripten nog niet volledig nagelopen. Henri Poincaré stelde de vraag in 1904 voor drie dimensies; die versie bewees Grigori Perelman in 2002 en 2003.",
+          "why": "Het laat zien hoe snel AI echte wetenschappelijke problemen begint op te lossen: volgens een telling zijn sinds mei 32 van de 100 meest bestudeerde open wiskundeproblemen opgelost of als opgelost geclaimd.",
+          "img": {
+            "commons": "File:P1S2all.jpg"
+          },
+          "wiki": "Poincaré_conjecture",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
+            },
+            {
+              "name": "WinBuzzer",
+              "url": "https://winbuzzer.com/2026/12/07/openais-exotic-4d-sphere-proof-passes-independent-software-checks-xcxwbn/"
+            },
+            {
+              "name": "AIwereld",
+              "url": "https://aiwereld.nl/nieuws/openai-poincare-vermoeden-vier-dimensies-bewijs"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1991,
+        "title": "Drie leiders schrijven de Sovjet-Unie af",
+        "text": "Op zondag 8 december 1991 tekenden de leiders van Rusland, Oekraïne en Wit-Rusland in een staatsjachthuis bij Viskuli, in het Białowieżawoud vlak bij de Poolse grens, een verdrag dat opende met de vaststelling dat de Sovjet-Unie 'als subject van internationaal recht en geopolitieke werkelijkheid' ophield te bestaan. Boris Jeltsin, Leonid Kravtsjoek en Stanislav Sjoesjkevitsj, elk met hun premier of naaste adviseur, richtten in plaats daarvan het Gemenebest van Onafhankelijke Staten (GOS) op, een losse samenwerking zonder centrale regering. Hun drie republieken hadden in 1922, samen met de Transkaukasische republiek, de Sovjet-Unie opgericht.\n\nDe directe aanleiding was Oekraïne. Op 1 december had ruim 90 procent van de Oekraïners in een referendum voor onafhankelijkheid gestemd, met een meerderheid in alle regio's, ook op de Krim. Jeltsin had de Amerikaanse president Bush al gezegd dat hij zich geen unie zonder Oekraïne kon voorstellen. Sovjetleider Michail Gorbatsjov, die de staat met een nieuw unieverdrag bijeen wilde houden, werd buitenspel gezet: Sjoesjkevitsj belde hem na de ondertekening, Jeltsin belde Bush. Gorbatsjov noemde de stap onwettig en gevaarlijk, omdat bevolking en parlementen er niet over hadden beslist.\n\nDaarna ging het snel. Oekraïne en Wit-Rusland bekrachtigden het verdrag op 10 december, Rusland op 12 december. Op 21 december sloten in Alma-Ata 11 van de 12 overgebleven republieken zich aan; alleen Georgië niet. Op 25 december trad Gorbatsjov af en werd de Sovjetvlag op het Kremlin voor het laatst gestreken. Een staat van zo'n 290 miljoen inwoners, met een zesde van het landoppervlak van de aarde, viel uiteen in 15 landen.",
+        "now": "Rusland nam de zetel van de Sovjet-Unie in de VN-Veiligheidsraad over. Het GOS bestaat formeel nog, maar is uitgedund: Georgië stapte in 2009 uit en Moldavië besloot dit jaar ook te vertrekken.",
+        "fact": "Het hoofd van de Wit-Russische KGB, Eduard Sjirkovski, was in het jachthuis aanwezig; jaren later zei hij spijt te hebben dat hij de drie leiders niet had laten arresteren.",
+        "place": {
+          "name": "Viskuli, Wit-Rusland",
+          "lat": 52.64,
+          "lon": 23.83,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:RIAN archive 22982 Agreement on the setup of the CIS was signed in this building.jpg"
+        },
+        "wiki": "Viskuli",
+        "sources": [
+          {
+            "name": "Wikipedia (Belovezha Accords)",
+            "url": "https://en.wikipedia.org/wiki/Belovezha_Accords"
+          },
+          {
+            "name": "Wikipedia (Oekraïens referendum 1991)",
+            "url": "https://en.wikipedia.org/wiki/1991_Ukrainian_independence_referendum"
+          },
+          {
+            "name": "AP via Sun Sentinel (het jachthuis)",
+            "url": "https://www.pressreader.com/usa/sun-sentinel-broward-edition/20211210/281861531802023"
+          },
+          {
+            "name": "Wikipedia (Viskuli)",
+            "url": "https://en.wikipedia.org/wiki/Viskuli"
+          }
+        ]
+      },
+      "business": {
+        "title": "Booking.com: het hotel betaalt pas als de gast is geweest",
+        "who": "Geert-Jan Bruinsma en Booking.com · aanbod en drempels wegnemen",
+        "text": "In 1996 begon Geert-Jan Bruinsma, student aan de Universiteit Twente, in Enschede de website Bookings.nl. In 2000 fuseerde die met Bookings Online van een groep andere jonge Nederlanders; samen werd het Bookings.org en later Booking.com. Het grote verschil met Amerikaanse concurrenten als Expedia zat in wie wanneer betaalde. Bij Expedia betaalde de gast vooraf aan het boekingsbedrijf, en kreeg het hotel pas na het verblijf zijn deel, zo'n 80 procent. Bij Booking.com betaalde de gast gewoon in het hotel, en betaalde het hotel achteraf een commissie. Een hotel hoefde niets vooraf te tekenen of te betalen: foto's uploaden, prijs invullen, en het stond online. Voor de duizenden kleine familiehotels in Europa was dat bijna zonder risico. Het risico lag bij Booking zelf, dat Google vooraf betaalde voor bezoekers en zijn commissie achteraf moest innen.\n\nHet werkte. In juli 2005 kocht het Amerikaanse Priceline het bedrijf voor 133 miljoen dollar. Booking had toen zo'n 130 medewerkers en verwachtte over een jaar 225 miljoen dollar aan boekingen en 25 miljoen omzet, ruim twee keer zoveel als een jaar eerder. In 2025 boekte het moederbedrijf, inmiddels Booking Holdings geheten, 1,2 miljard overnachtingen, bij een omzet van 26,9 miljard dollar.",
+        "lesson": "Maak 'ja' zeggen voor je klant zo makkelijk en risicoloos mogelijk: geen kosten vooraf, alleen betalen als het iets oplevert. Wie dat risico zelf durft te dragen, groeit sneller dan een concurrent met betere voorwaarden voor zichzelf.",
+        "img": {
+          "commons": "File:Booking.com HQ.jpg"
+        },
+        "wiki": "Booking.com",
+        "sources": [
+          {
+            "name": "Wikipedia (Booking.com)",
+            "url": "https://en.wikipedia.org/wiki/Booking.com"
+          },
+          {
+            "name": "Priceline-persbericht overname (SEC, 2005)",
+            "url": "https://www.sec.gov/Archives/edgar/data/0001075531/000110465905033189/a05-12314_1ex99d1.htm"
+          },
+          {
+            "name": "Mostly Metrics (agency- vs merchantmodel)",
+            "url": "https://www.mostlymetrics.com/p/attack-the-float-the-power-of-payment-terms"
+          },
+          {
+            "name": "PhocusWire (jaarcijfers 2025)",
+            "url": "https://www.phocuswire.com/booking-holdings-q4-full-year-2025-earnings"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe beschermt een griepprik je?",
+        "text": "Een griepprik bevat geen levend virus, maar onschadelijke stukjes van drie soorten griepvirus. Die virussen worden gekweekt in kippeneieren en daarna gedood en gezuiverd. Je afweersysteem herkent de eiwitten aan de buitenkant van die stukjes als vreemd en gaat er antistoffen tegen maken: eiwitten die zich aan het virus hechten, zodat het je cellen niet meer kan binnendringen. Dat opbouwen kost tijd: na ongeveer twee weken heb je genoeg antistoffen. Krijg je daarna echt griep binnen, dan staat je afweer al klaar.\n\nWaterdicht is het niet. Volgens het RIVM geeft de prik ruim 40 procent minder kans op griep en 40 procent minder kans op een ziekenhuisopname door griep, en wie toch ziek wordt, is dat meestal minder erg. Bij mensen met een zwakkere afweer, bijvoorbeeld door leeftijd, werkt hij minder goed.\n\nWaarom elk jaar opnieuw? De bescherming zakt na ongeveer een half jaar weg, en griepvirussen veranderen voortdurend. Daarom adviseert de Wereldgezondheidsorganisatie elk jaar in februari welke drie virussen in de prik voor het noordelijk halfrond moeten, op basis van wat er wereldwijd rondgaat. Het maken van de prik duurt daarna ruim een half jaar. Gaat er toch een variant rond die niet in de prik zit, dan beschermt hij minder.",
+        "short": "Een griepprik laat je afweer oefenen op dode stukjes van drie griepvirussen, zodat het na twee weken antistoffen klaar heeft als het echte virus langskomt.",
+        "img": {
+          "commons": "File:Flu Vaccination Grippe (5116249876).jpg"
+        },
+        "wiki": "Influenza_vaccine",
+        "sources": [
+          {
+            "name": "RIVM (werking griepprik)",
+            "url": "https://www.rivm.nl/griep-griepprik/griepprik/werking"
+          },
+          {
+            "name": "RIVM (samenstelling griepprik)",
+            "url": "https://www.rivm.nl/griep-griepprik/griepprik/werking/samenstelling"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-07",
       "intro": "Een rustig begin van de week: vanaf woensdag kunnen consumenten makers van software en AI-apps aansprakelijk stellen voor schade, en het noorden van het land begint de dag in dichte mist.",
