@@ -1,6 +1,179 @@
 {
-  "updated": "2026-12-08T06:37:45+01:00",
+  "updated": "2026-12-09T06:32:03+01:00",
   "days": [
+    {
+      "date": "2026-12-09",
+      "intro": "Wie op gas stookt, gaat vanaf januari iets meer betalen nu de Eerste Kamer verplicht groen gas heeft goedgekeurd, in Duitsland bestuurt de AfD voor het eerst een deelstaat, en vanavond om 20:00 maakt de Amerikaanse centrale bank haar rentebesluit bekend.",
+      "today": [
+        {
+          "time": "20:00",
+          "text": "De Amerikaanse centrale bank (Fed) maakt haar rentebesluit bekend; vrijwel alle economen rekenen op een verhoging met een kwart procentpunt, naar 4 tot 4,25 procent.",
+          "source": {
+            "name": "Raisin",
+            "url": "https://www.raisin.com/en-us/news/fed-december-2026-rate-hike-outlook-savings-cd-rates/"
+          }
+        },
+        {
+          "time": "Hele dag",
+          "text": "Vanaf vandaag gelden de nieuwe regels voor productaansprakelijkheid: wie schade lijdt door gebrekkige software, een app of een AI-systeem dat vanaf nu op de markt komt, kan de maker makkelijker aansprakelijk stellen.",
+          "source": {
+            "name": "AIwereld",
+            "url": "https://aiwereld.nl/nieuws/ai-app-software-productaansprakelijkheid-nederland-9-december-2026"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Di 15 dec",
+          "text": "De Eerste Kamer stemt over het Belastingplan 2027. Gaat het erdoor, dan zakt onder meer de startersaftrek voor nieuwe ondernemers in 2027 van € 2.123 naar € 10, zonder overgangsregeling.",
+          "source": {
+            "name": "Eerste Kamer",
+            "url": "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Wereld",
+          "title": "AfD levert voor het eerst een minister-president in Duitsland",
+          "text": "Het parlement van de Oost-Duitse deelstaat Saksen-Anhalt heeft dinsdag Ulrich Siegmund van de AfD gekozen tot minister-president. Het is voor het eerst sinds de Tweede Wereldoorlog dat een extreemrechtse partij een Duitse deelstaat gaat besturen. In de eerste, geheime stemronde kwam Siegmund één stem tekort; in de tweede ronde kreeg hij 44 van de 83 stemmen, terwijl er 42 nodig waren. De AfD heeft zelf 39 zetels, dus zeker vijf leden van andere partijen stemden op hem, vermoedelijk van CDU en BSW. De AfD won de verkiezingen van 6 september met 43,8 procent, maar zonder meerderheid. Siegmund gaat een minderheidsregering leiden, omdat geen enkele andere partij met de AfD wil regeren; de BSW zegt wel per voorstel te willen samenwerken. De Duitse binnenlandse veiligheidsdienst heeft de AfD in Saksen-Anhalt aangemerkt als aantoonbaar rechts-extremistisch. Buiten het parlement in Magdeburg demonstreerden zo'n 2.000 mensen.",
+          "why": "Het doorbreekt in de praktijk de afspraak van de gevestigde partijen om de AfD buiten de macht te houden, in het land dat de belangrijkste handelspartner van Nederland is.",
+          "img": {
+            "commons": "File:Landtag von Sachsen-Anhalt in Magdeburg.jpg"
+          },
+          "wiki": "Landtag_of_Saxony-Anhalt",
+          "sources": [
+            {
+              "name": "Duitsland Instituut",
+              "url": "https://duitslandinstituut.nl/artikel/69205/parlement-saksen-anhalt-kiest-afder-siegmund-tot-premier"
+            },
+            {
+              "name": "VRT NWS",
+              "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/duitsland-stemming-aksen-sanhalt/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "Eerste Kamer stemt in met verplicht groen gas: gasrekening vanaf januari iets hoger",
+          "text": "De Eerste Kamer heeft dinsdag met 55 tegen 20 stemmen de wet aangenomen die gasleveranciers verplicht groen gas bij te mengen. Groen gas is gas uit onder meer mest en gft dat is opgewerkt tot de kwaliteit van aardgas. Vanaf 1 januari 2027 moet elke leverancier, groot of klein, elk jaar een groter deel groen gas leveren: in 2027 gaat het in totaal om ongeveer 160 miljoen kuub, zo'n 1 procent van het gas, en in 2030 om ongeveer 530 miljoen kuub. Groen gas is duurder dan aardgas, en die meerkosten komen op de rekening. Het kabinet schat ze op hooguit 1,5 cent per kuub in 2027, oplopend tot maximaal 9 cent in 2031. Eneco noemt voor 2027 al een toeslag van 1,49 cent per kuub exclusief btw; dat bedrag staat bij de tarieven voor grote zakelijke klanten. Wat Eneco en andere leveranciers huishoudens gaan rekenen, is nog niet bekend. Essent had de senaat gevraagd tegen te stemmen, vanwege de gevolgen voor huishoudens die hun energierekening nu al moeilijk kunnen betalen.",
+          "why": "Bij een gemiddeld verbruik van 928 kuub kost het in 2027 ongeveer 17 euro per jaar inclusief btw; als de toeslag in 2031 9 cent wordt, is dat zo'n 100 euro per jaar.",
+          "img": {
+            "commons": "File:Biogasholder and flare.JPG"
+          },
+          "wiki": "Biogas",
+          "sources": [
+            {
+              "name": "Eerste Kamer",
+              "url": "https://www.eerstekamer.nl/nieuws/20261208/senaat_stemt_voor"
+            },
+            {
+              "name": "Energievergelijker",
+              "url": "https://www.energievergelijker.nl/nieuws/verplicht-groen-gas-vanaf-2027-wie-gaat-het-maken"
+            },
+            {
+              "name": "Welingelichte Kringen (ANP)",
+              "url": "https://www.welingelichtekringen.nl/economie/consumentenbond-teleurgesteld-over-bijmengverplichting-groen-gas"
+            },
+            {
+              "name": "Welingelichte Kringen (Eneco-toeslag)",
+              "url": "https://www.welingelichtekringen.nl/samenleving/verwarm-je-met-gas-verplicht-groen-gas-komt-er-en-de-eerste-leverancier-rekent-al-149-cent-per-kuub"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1824,
+        "title": "Bij Ayacucho valt het Spaanse rijk in Zuid-Amerika",
+        "text": "Op 9 december 1824 stonden op de Pampa de Quinua, een hoogvlakte in de Andes bij Ayacucho in Peru, de laatste grote legers van de Zuid-Amerikaanse onafhankelijkheidsoorlogen tegenover elkaar. Het bevrijdingsleger van Simón Bolívar werd aangevoerd door zijn 29-jarige Venezolaanse generaal Antonio José de Sucre en telde volgens Sucres eigen rapport 5.780 man. Het koningsgezinde leger van onderkoning José de la Serna had op papier 9.310 man; een van zijn generaals schatte het later op ongeveer 6.900. De Spanjaarden hadden wel veel meer kanonnen.\n\nVoor Spanje was dit een leger zonder achterland. Een grote expeditiemacht die in 1820 vanuit Cádiz naar Amerika moest, was in opstand gekomen en nooit vertrokken. Beide legers hadden bovendien bijna geen voorraden meer: de koningsgezinden waren vee, muildieren en manschappen kwijtgeraakt, en Sucre had nog zo'n zeventig runderen en kon niet verder terugtrekken. De koningsgezinden vielen frontaal aan; na ongeveer vier uur besliste een aanval van generaal José María Córdova op de linkerflank de slag. Sucre verloor 370 doden en 609 gewonden, de Spanjaarden ongeveer 1.800 doden en 700 gewonden, en 2.000 tot 3.000 man werden gevangengenomen.\n\nDe gewonde onderkoning werd krijgsgevangene. Generaal José de Canterac tekende dezelfde dag de capitulatie: alle Spaanse troepen en bestuurders zouden Peru verlaten, Peru betaalde hun overtocht naar Spanje, en Spanjaarden die bleven, mochten hun bezit houden als ze zich aan de Peruaanse wet hielden. De laatste Spaanse soldaten verlieten de vesting van Callao in januari 1826. Na drie eeuwen was het Spaanse bewind op het Zuid-Amerikaanse vasteland voorbij.",
+        "now": "Het Peruaanse leger viert 9 december nog altijd als zijn feestdag. Bolivia, in 1825 bevrijd door Sucres opmars, is genoemd naar Bolívar, en de grondwettelijke hoofdstad heet Sucre.",
+        "fact": "Bij Ayacucho werden op één dag zestien Spaanse generaals gevangengenomen, onder wie de onderkoning zelf.",
+        "place": {
+          "name": "Pampa de Quinua bij Ayacucho, Peru",
+          "lat": -13.05,
+          "lon": -74.13,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:Battle of Ayacucho, december 9 1824 - btv1b84412146.jpg"
+        },
+        "wiki": "Battle_of_Ayacucho",
+        "sources": [
+          {
+            "name": "Wikipedia (Battle of Ayacucho)",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Ayacucho"
+          },
+          {
+            "name": "Britannica",
+            "url": "https://www.britannica.com/event/Battle-of-Ayacucho"
+          },
+          {
+            "name": "El Peruano (de slag)",
+            "url": "https://elperuano.pe/noticia/284649-batalla-de-ayacucho-201-anos-de-la-victoria-que-sello-la-independencia-de-america-latina"
+          },
+          {
+            "name": "El Peruano (de capitulatie)",
+            "url": "https://elperuano.pe/noticia/259458-que-establece-la-capitulacion-de-ayacucho-el-documento-que-puso-fin-al-poder-de-espana-en-el-peru"
+          },
+          {
+            "name": "El Debate (troepensterkte, Spaanse kant)",
+            "url": "https://www.eldebate.com/historia/20241209/ayacucho-adios-americano-espana_251257_amp.html"
+          }
+        ]
+      },
+      "business": {
+        "title": "Dell: de klant betaalt eerst, de leverancier later",
+        "who": "Michael Dell en Dell Computer · cashflow en werkkapitaal",
+        "text": "In mei 1984 begon de 19-jarige Michael Dell vanuit zijn studentenkamer aan de Universiteit van Texas met 1.000 dollar spaargeld een computerbedrijf. Hij verkocht rechtstreeks aan klanten, zonder winkels die 10 tot 15 procent opslag rekenden. Het bedrijf groeide hard, maar groei werd een doel op zich: in het boekjaar tot eind januari 1994 zette Dell 2,8 miljard dollar om en leed het 36 miljoen dollar verlies, na een mislukte serie laptops en een uitstapje naar grote winkelketens.\n\nDell stopte met de winkels en ging sturen op geld in plaats van op omzet. De bonussen van managers hingen voortaan ook af van het rendement op het geïnvesteerde kapitaal, en het personeel leerde rekenen met de kasconversiecyclus: het aantal dagen tussen het betalen voor onderdelen en het ontvangen van het geld van de klant. Omdat Dell pas bouwde als er besteld was, lag er in het boekjaar 2001 gemiddeld maar 5 dagen voorraad. Klanten betaalden na 32 dagen, terwijl Dell zijn leveranciers pas na 58 dagen betaalde. De cyclus was daarmee min 21 dagen: Dell had het geld drie weken binnen voordat het zelf moest betalen. Bij 31,9 miljard dollar omzet hield het dat jaar 4,2 miljard dollar over aan geld uit de gewone bedrijfsvoering.",
+        "lesson": "Kijk niet alleen naar omzet en winst, maar vooral naar wanneer het geld binnenkomt en weer weggaat. Laat klanten vooraf of snel betalen, houd weinig voorraad en spreek ruime betaaltermijnen af met leveranciers, dan betaalt je groei zichzelf.",
+        "img": {
+          "commons": "File:RR1- Dell Campus.jpg"
+        },
+        "wiki": "Dell",
+        "sources": [
+          {
+            "name": "strategy+business (1998)",
+            "url": "https://strategy-business.com/article/9571"
+          },
+          {
+            "name": "Dell jaarverslag 10-K boekjaar 2001 (SEC)",
+            "url": "https://www.sec.gov/Archives/edgar/data/826083/000095013401501052/d86544e10-k.htm"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe werkt contactloos betalen?",
+        "text": "In je bankpas zit behalve de chip ook een dunne spoel van draad die rondom door de kaart loopt: een antenne. Een batterij heeft de kaart niet. De betaalautomaat maakt een magnetisch veld dat 13,56 miljoen keer per seconde op en neer gaat. Houd je de kaart dichtbij, dan wekt dat veld in de spoel een klein stroompje op, genoeg om de chip even te laten werken. Dat lukt alleen van heel dichtbij: het beste binnen 4 centimeter, en verder dan 10 centimeter werkt het niet. Deze techniek heet NFC (near-field communication, communicatie op korte afstand).\n\nDe chip stuurt je gegevens versleuteld naar de automaat, samen met een code die voor elke betaling anders is. Wie die gegevens onderschept, kan ze daardoor niet nog eens gebruiken. Betaal je met je telefoon, dan krijgt de winkel je echte kaartnummer niet eens te zien, maar een vervangend nummer (een token), en moet je de betaling eerst goedkeuren met je vingerafdruk, gezicht of code.\n\nZonder pincode kun je bijvoorbeeld bij de Rabobank tot 50 euro per keer betalen. Heb je in totaal 100 euro contactloos uitgegeven, dan vraagt de automaat bij de volgende betaling om je pincode.",
+        "short": "De betaalautomaat voedt met een magnetisch veld de chip in je pas op een paar centimeter afstand, en die stuurt bij elke betaling een nieuwe geheime code mee.",
+        "img": {
+          "commons": "File:Contactless-payment.jpg"
+        },
+        "wiki": "Payment_terminal",
+        "sources": [
+          {
+            "name": "element14 (NFC)",
+            "url": "https://community.element14.com/learn/learning-center/essentials/w/documents/4003/wireless-protocol-near-field-communication-nfc?pifragment-3844=3"
+          },
+          {
+            "name": "Mastercard",
+            "url": "https://www.mastercard.com/be/nl/news-and-trends/Insights/2025/what-you-need-to-know-about-tap-and-go.html"
+          },
+          {
+            "name": "Apple (beveiliging Apple Pay)",
+            "url": "https://support.apple.com/guide/security/secc1f57e189/web"
+          },
+          {
+            "name": "Rabobank (limieten)",
+            "url": "https://www.rabobank.nl/particulieren/betalen/service/bankpas/contactloos-betalen/"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-08",
       "intro": "De inflatie over november is definitief 3,4 procent, wie een thuisbatterij heeft betaalt vanaf januari geen dubbele energiebelasting meer als de leverancier meedoet, en een AI-model van OpenAI heeft een beroemd wiskundig vermoeden weerlegd.",
