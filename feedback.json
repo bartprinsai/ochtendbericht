@@ -376,6 +376,30 @@
       "titel": "Hoe beschermt een griepprik je?",
       "lezer": "Anne",
       "stem": 1
+    },
+    {
+      "dag": "2026-12-09",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Dell: de klant betaalt eerst, de leverancier later",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-09",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe werkt contactloos betalen?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-09",
+      "soort": "nieuws",
+      "rubriek": "Wereld",
+      "titel": "AfD levert voor het eerst een minister-president in Duitsland",
+      "lezer": "Bart",
+      "stem": 1
     }
   ]
 }
