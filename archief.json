@@ -45,6 +45,11 @@
       "date": "2026-12-09",
       "who": "Michael Dell en Dell Computer · cashflow en werkkapitaal",
       "title": "Dell: de klant betaalt eerst, de leverancier later"
+    },
+    {
+      "date": "2026-12-10",
+      "who": "Domino's Pizza · marketing en luisteren naar klanten",
+      "title": "Domino's gaf toe dat de pizza slecht was, en verkocht er meer"
     }
   ],
   "history": [
@@ -92,6 +97,11 @@
       "date": "2026-12-09",
       "year": 1824,
       "title": "Bij Ayacucho valt het Spaanse rijk in Zuid-Amerika"
+    },
+    {
+      "date": "2026-12-10",
+      "year": 1901,
+      "title": "De eerste Nobelprijzen worden uitgereikt"
     }
   ],
   "howto": [
@@ -130,6 +140,10 @@
     {
       "date": "2026-12-09",
       "title": "Hoe werkt contactloos betalen?"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Hoe remt een hogere rente de inflatie?"
     }
   ]
 }

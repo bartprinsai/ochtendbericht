@@ -1,6 +1,198 @@
 {
-  "updated": "2026-12-09T06:32:03+01:00",
+  "updated": "2026-12-10T06:43:16+01:00",
   "days": [
+    {
+      "date": "2026-12-10",
+      "intro": "De Amerikaanse centrale bank heeft de rente opnieuw verhoogd, het UWV ziet voor het eerst dat AI werk kost in klantenservice, financiële beroepen en reclame, en een zwakkere Golfstroom maakt Europa deze eeuw waarschijnlijk niet kouder.",
+      "today": [],
+      "week": [
+        {
+          "when": "Di 15 dec",
+          "text": "De Eerste Kamer stemt over het Belastingplan 2027. Gaat het erdoor, dan zakt onder meer de startersaftrek voor nieuwe ondernemers in 2027 van € 2.123 naar € 10, zonder overgangsregeling.",
+          "source": {
+            "name": "Eerste Kamer",
+            "url": "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027"
+          }
+        },
+        {
+          "when": "Do 17 dec",
+          "text": "Om 14:15 maakt de Europese Centrale Bank haar laatste rentebesluit van het jaar bekend. Beleggers rekenen op een verhoging van de depositorente van 2,5 naar 2,75 procent, wat hypotheek- en spaarrentes verder omhoog kan duwen.",
+          "source": {
+            "name": "Raisin",
+            "url": "https://www.raisin.com/nl-nl/economie/ecb-rentebesluit/"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Amerikaanse centrale bank verhoogt rente opnieuw, tegen de wens van Trump in",
+          "text": "De Amerikaanse centrale bank (Fed) heeft woensdagavond haar beleidsrente met een kwart procentpunt verhoogd, naar 4 tot 4,25 procent. Het is de tweede verhoging in drie maanden, na die van september. Het besluit was unaniem en ging in tegen de wens van president Trump, die de bestuurders per mail had gevraagd de rente juist te verlagen. De inflatie in de VS ligt volgens de maatstaf van de Fed op 3,8 procent, ver boven het doel van 2 procent. Fed-voorzitter Kevin Warsh noemde inflatie op zijn persconferentie een van de oneerlijkste lasten voor Amerikanen. De Fed verwacht dat de rente eind 2027 rond 4,6 procent ligt, wat neerkomt op ongeveer twee extra verhogingen volgend jaar; 17 van de 18 bestuurders zien de rente verder stijgen. Op Wall Street zakten de koersen even tijdens de persconferentie, maar de S&P 500 sloot ongeveer op het niveau van dinsdag.",
+          "why": "Duurder geld remt de Amerikaanse economie af; volgende week donderdag is de Europese Centrale Bank aan de beurt (zie Deze week).",
+          "img": {
+            "commons": "File:Marriner S. Eccles Federal Reserve Board Building.jpg"
+          },
+          "wiki": "Eccles_Building",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2643113-fed-verhoogt-rente-opnieuw-tegen-wens-van-president-trump-in"
+            },
+            {
+              "name": "Stock Titan",
+              "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+            },
+            {
+              "name": "Kitco (Reuters)",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+            },
+            {
+              "name": "AIwereld",
+              "url": "https://aiwereld.nl/nieuws/fed-rente-verhoging-425-nasdaq-9-december-2026"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "UWV: AI kost nu al werk in klantenservice, financiële beroepen en reclame",
+          "text": "Het UWV ziet voor het eerst in de cijfers dat AI banen kost. Het onderzocht de beroepen die het meest te maken hebben met AI die teksten schrijft, beelden maakt of gesprekken voert, en keek naar WW-aanvragen, vacatures en het aantal mensen dat het werk doet. Bij klantenservicemedewerkers (vooral bij eenvoudig werk), financieel analisten, controllers, reclame- en marketingspecialisten en creatieve beroepen zoals vertalers, schrijvers, fotografen en vormgevers vragen meer mensen dan gemiddeld een WW-uitkering aan, dalen de vacatures en krimpt het werk. Omdat veel creatieve zzp'ers geen recht hebben op WW, keek het UWV bij hen naar het aantal werkenden: zij krijgen minder opdrachten en verdienen minder. Opvallend is dat er bij beroepen die vaak als kwetsbaar worden genoemd, zoals loonadministrateurs, financieel-administratief medewerkers en advocaten, nog nauwelijks effect te zien is. Daar was het routinewerk al eerder door computers overgenomen. Bij accountants, juristen en programmeurs speelt AI mee, maar zijn reorganisaties en economische tegenwind net zo belangrijk. Van grote ontslaggolven is volgens het UWV geen sprake: AI versnelt vooral wat al gaande was.",
+          "why": "Volgens het UWV worden vakkennis, analytisch vermogen en eigen oordeel belangrijker; bij pas afgestudeerden zien onderzoekers het meeste effect in marketing, sales en bedrijfseconomie.",
+          "img": {
+            "commons": "File:Call Centre 2006.jpg"
+          },
+          "wiki": "Call_centre",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2642964-uwv-ziet-minder-werk-op-klantenservice-financiele-afdelingen-en-reclame-door-ai"
+            },
+            {
+              "name": "Accountancy Vanmorgen",
+              "url": "https://www.accountancyvanmorgen.nl/2026/12/09/uwv-ai-raakt-arbeidsmarkt-voor-controllers-en-financieel-analisten-startersfuncties-onder-druk"
+            },
+            {
+              "name": "NL Times",
+              "url": "https://nltimes.nl/2026/12/09/ai-taking-jobs-customer-services-finance-departments-creative-fields-uwv"
+            }
+          ]
+        },
+        {
+          "topic": "Wetenschap & gezondheid",
+          "title": "Zwakkere Golfstroom maakt Europa deze eeuw waarschijnlijk niet kouder",
+          "text": "Als de Golfstroom verzwakt, wordt het in het grootste deel van Europa deze eeuw toch warmer. Dat blijkt uit onderzoek van de Universiteit Hamburg, het Max-Planck-Instituut voor Meteorologie en ETH Zürich, woensdag gepubliceerd in het wetenschappelijke tijdschrift Nature. De Golfstroom hoort bij een groot stromingssysteem in de Atlantische Oceaan dat warm water naar het noorden brengt; daardoor is het in Nederland veel zachter dan in Canada op dezelfde breedtegraad. Door klimaatverandering verzwakt dat systeem naar verwachting. De onderzoekers draaiden 72 nieuwe klimaatsimulaties: drie scenario's voor de uitstoot, gecombineerd met acht hoeveelheden extra zoet water rond Groenland, dat de stroming afremt. Daarna pasten ze hun aanpak toe op veel andere klimaatmodellen. In het grootste deel van Europa weegt de opwarming door CO₂ zwaarder dan de afkoeling door een zwakkere stroming. Het grootste risico lopen IJsland, Ierland, Groot-Brittannië en de Atlantische kusten: Ierland kan al kouder worden dan vóór de industrialisatie als de stroming 35 tot 50 procent zwakker wordt. Zelfs bij een volledige ineenstorting komt er geen nieuwe ijstijd. Het onderzoek gaat alleen over gemiddelde temperaturen, niet over strenge kou, storm, droogte of zeespiegelstijging. Over een periode van eeuwen blijft sterke afkoeling volgens de Utrechtse klimaatwetenschapper René van Westen een reële mogelijkheid.",
+          "why": "Voor Nederland: het kan hier iets afkoelen, maar een grote daling van de gemiddelde temperatuur deze eeuw is niet waarschijnlijk.",
+          "img": {
+            "commons": "File:Gulf Stream Sea Surface Currents and Temperatures NASA SVS.jpg"
+          },
+          "wiki": "Gulf_Stream",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2643052-kans-op-historisch-koud-europa-door-stilvallen-golfstroom-deze-eeuw-beperkt"
+            },
+            {
+              "name": "ETH Zürich",
+              "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/most-of-europe-continues-to-warm-despite-a-weaker-atlantic-current.html"
+            },
+            {
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/s41586-026-11361-2"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1901,
+        "title": "De eerste Nobelprijzen worden uitgereikt",
+        "text": "Op 10 december 1901, precies vijf jaar na de dood van Alfred Nobel, werden in Stockholm de eerste Nobelprijzen uitgereikt. Nobel was een Zweedse chemicus en industrieel die rijk werd met dynamiet, dat hij in 1867 patenteerde, en met explosievenfabrieken in vele landen. In zijn testament, op 27 november 1895 ondertekend in de Zweeds-Noorse Club in Parijs, bepaalde hij dat vrijwel zijn hele vermogen, ruim 31 miljoen kronen, in een fonds moest. De rente moest elk jaar in vijf gelijke delen naar natuurkunde, scheikunde, geneeskunde, literatuur en vrede gaan, ongeacht de nationaliteit van de winnaar.\n\nZijn familie schrok hoe weinig er voor haar overbleef, en familieleden vochten het testament aan. Executeur Ragnar Sohlman onderhandelde ongeveer drie jaar voordat het werd aanvaard; de zaken werden buiten de rechter geschikt. Op 29 juni 1900 keurde koning Oscar II de statuten van de Nobelstichting goed, waarna vijf comités de eerste winnaars kozen.\n\nIn de grote zaal van de Koninklijke Muziekacademie reikte kroonprins Gustaf de oorkonden en medailles uit, omdat de koning in Christiania (nu Oslo) was. Daar ging dezelfde dag de vredesprijs naar Henri Dunant, medeoprichter van het Rode Kruis, en de Franse vredesactivist Frédéric Passy. In Stockholm kreeg Wilhelm Röntgen de natuurkundeprijs voor de röntgenstraling, Emil von Behring de geneeskundeprijs voor zijn serum tegen difterie en de Franse dichter Sully Prudhomme, die ziek was, de literatuurprijs. Elke prijs was 150.782 kronen waard, omgerekend ruim 10,8 miljoen kronen in geld van nu.",
+        "now": "De Nobelprijzen worden nog altijd op 10 december uitgereikt, Nobels sterfdag, in Stockholm en Oslo. Vandaag is het precies 125 jaar geleden dat het voor het eerst gebeurde.",
+        "fact": "De allereerste Nobelprijs voor scheikunde ging naar een Nederlander: Jacobus van 't Hoff, die de prijs zelf in Stockholm in ontvangst nam.",
+        "place": {
+          "name": "Stockholm, Zweden",
+          "lat": 59.333,
+          "lon": 18.078,
+          "span": 0.5
+        },
+        "img": {
+          "commons": "File:Alfred Nobels will-November 25th, 1895.jpg"
+        },
+        "wiki": "Grand_Hôtel_(Stockholm)",
+        "sources": [
+          {
+            "name": "Nobelprize.org (de eerste uitreiking)",
+            "url": "https://www.nobelprize.org/ceremony/from-the-first-nobel-prize-award-ceremony-1901/"
+          },
+          {
+            "name": "Nobelprize.org (het testament)",
+            "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-will"
+          },
+          {
+            "name": "Nobelprize.org (prijsbedragen)",
+            "url": "https://www.nobelprize.org/uploads/2026/04/prize-amounts-2025.pdf"
+          },
+          {
+            "name": "Nobelprize.org (het fonds)",
+            "url": "https://nobelprize.org/prizes/about/the-nobel-prize-amounts"
+          },
+          {
+            "name": "EBSCO Research Starters",
+            "url": "https://www.ebsco.com/research-starters/history/first-nobel-prizes-are-awarded"
+          }
+        ]
+      },
+      "business": {
+        "title": "Domino's gaf toe dat de pizza slecht was, en verkocht er meer",
+        "who": "Domino's Pizza · marketing en luisteren naar klanten",
+        "text": "Eind jaren 2000 stond Domino's in de VS vooral bekend als snel en goedkoop. In een onderzoek van Brand Keys uit 2009 scoorde de keten het best op prijs en gemak, maar gedeeld laatst op smaak. Klanten vonden dat de pizza naar karton smaakte. Domino's werkte twee jaar aan een nieuw recept, met een andere saus, een nieuwe kaasmelange en een korst met meer knoflook. In de laatste week van 2009 kwam de nieuwe pizza op de markt, met reclames waarin het bedrijf de kritiek van klanten zelf liet zien.\n\nHet werkte. In het eerste kwartaal van 2010 stegen de vergelijkbare verkopen in de VS met 14,3 procent, volgens het bedrijf een record voor een grote keten, en de omzet groeide 18,4 procent naar 381 miljoen dollar. Gevraagd hoeveel van die groei door de nieuwe pizza kwam, antwoordde topman Patrick Doyle: alles. Eind 2017 verkochten Domino's-winkels wereldwijd voor 12,2 miljard dollar, net meer dan Pizza Hut. Daarmee was Domino's de grootste pizzaketen ter wereld.",
+        "lesson": "Eerlijk zeggen wat klanten slecht vinden, en het dan echt beter maken, overtuigt meer dan welke belofte ook. Vraag je klanten wat er mis is en maak de verbetering tot je verhaal.",
+        "img": {
+          "commons": "File:Domino's pizza logo.svg"
+        },
+        "wiki": "Domino's",
+        "sources": [
+          {
+            "name": "QSR Magazine",
+            "url": "https://www.qsrmagazine.com/menu-innovations/many-acts-dominos-pizza"
+          },
+          {
+            "name": "Domino's (kwartaalcijfers Q1 2010)",
+            "url": "https://ir.dominos.com/node/9911"
+          },
+          {
+            "name": "Nation's Restaurant News",
+            "url": "https://www.nrn.com/restaurant-finance/domino-s-new-pizza-delivers-sales-surge-2010"
+          },
+          {
+            "name": "PMQ Pizza Magazine",
+            "url": "https://www.pmq.com/dominos-now-the-largest-pizza-chain-in-the-world/"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe remt een hogere rente de inflatie?",
+        "text": "Een centrale bank zoals de ECB bepaalt niet zelf je hypotheekrente. Ze bepaalt wel de rente die banken krijgen als ze geld bij haar stallen: de depositorente, nu 2,5 procent. Gaat die omhoog, dan wordt geld uitlenen voor banken minder aantrekkelijk, want ze kunnen het ook veilig bij de ECB parkeren. Daarom vragen ze meer rente op leningen en hypotheken.\n\nDat verandert gedrag. Lenen wordt duurder en sparen aantrekkelijker, dus huishoudens lenen en besteden minder en bedrijven stellen investeringen uit. Een rekenvoorbeeld: op een lening van 300.000 euro kost 1 procentpunt meer rente 3.000 euro per jaar extra. Als er minder wordt gekocht, kunnen winkels en bedrijven hun prijzen minder makkelijk verhogen.\n\nHet werkt traag: volgens De Nederlandsche Bank kan het tot twee jaar duren voordat het volledige effect merkbaar is. Een verhoging is ook een signaal: de centrale bank laat zien dat ze de inflatie terug wil naar 2 procent, zodat mensen en bedrijven niet gaan rekenen met steeds hogere prijzen en lonen.",
+        "short": "Een hogere rente maakt lenen duurder en sparen aantrekkelijker, waardoor er minder wordt uitgegeven en prijzen minder hard stijgen.",
+        "img": {
+          "commons": "File:European Central Bank - building under construction - Frankfurt - Germany - 13.jpg"
+        },
+        "wiki": "Seat_of_the_European_Central_Bank",
+        "sources": [
+          {
+            "name": "DNB (hoe de ECB de inflatie afremt)",
+            "url": "https://www.dnb.nl/algemeen-nieuws/achtergrond-2024/hoe-de-ecb-ook-zonder-renteverhoging-de-inflatie-afremt/"
+          },
+          {
+            "name": "DNB (waarom de ECB de rente verhoogt)",
+            "url": "https://www.dnb.nl/algemeen-nieuws/achtergrond-2026/waarom-de-ecb-de-rente-opnieuw-verhoogt/"
+          },
+          {
+            "name": "Raisin (ECB-rente 2026)",
+            "url": "https://www.raisin.com/nl-nl/economie/ecb-rentebesluit/"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-09",
       "intro": "Wie op gas stookt, gaat vanaf januari iets meer betalen nu de Eerste Kamer verplicht groen gas heeft goedgekeurd, in Duitsland bestuurt de AfD voor het eerst een deelstaat, en vanavond om 20:00 maakt de Amerikaanse centrale bank haar rentebesluit bekend.",
