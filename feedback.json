@@ -400,6 +400,22 @@
       "titel": "AfD levert voor het eerst een minister-president in Duitsland",
       "lezer": "Bart",
       "stem": 1
+    },
+    {
+      "dag": "2026-12-10",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Domino's gaf toe dat de pizza slecht was, en verkocht er meer",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-10",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "De eerste Nobelprijzen worden uitgereikt",
+      "lezer": "Anne",
+      "stem": 1
     }
   ]
 }
