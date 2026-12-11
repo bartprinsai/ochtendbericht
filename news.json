@@ -1,6 +1,184 @@
 {
-  "updated": "2026-12-10T06:43:16+01:00",
+  "updated": "2026-12-11T06:51:28+01:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "intro": "Europa is het eens over de digitale euro, die ondernemers rond 2029 ook moeten accepteren, november was wereldwijd de eerste maand ooit met meer dan 2 graden opwarming, en TIME kiest Anthropic-topman Dario Amodei als Persoon van het Jaar.",
+      "today": [],
+      "week": [
+        {
+          "when": "Di 15 dec",
+          "text": "De Eerste Kamer stemt over het Belastingplan 2027. Gaat het erdoor, dan zakt onder meer de startersaftrek voor nieuwe ondernemers in 2027 van € 2.123 naar € 10, zonder overgangsregeling.",
+          "source": {
+            "name": "Eerste Kamer",
+            "url": "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027"
+          }
+        },
+        {
+          "when": "Do 17 dec",
+          "text": "Om 14:15 maakt de Europese Centrale Bank haar laatste rentebesluit van het jaar bekend. Beleggers rekenen op een verhoging van de depositorente van 2,5 naar 2,75 procent, wat hypotheek- en spaarrentes verder omhoog kan duwen.",
+          "source": {
+            "name": "Raisin",
+            "url": "https://www.raisin.com/nl-nl/economie/ecb-rentebesluit/"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Akkoord over digitale euro: winkels moeten hem straks accepteren",
+          "text": "De EU-landen en het Europees Parlement zijn het in de nacht van woensdag op donderdag eens geworden over de digitale euro. Dat is digitaal contant geld van de Europese Centrale Bank (ECB): je kunt ermee betalen in de winkel, online en rechtstreeks aan elkaar, en ook zonder internetverbinding. Je zet geld vanaf je gewone bankrekening in een digitale portemonnee, via je bankapp of een app van de ECB. Er komt een maximum op het bedrag dat je mag aanhouden; ECB-president Lagarde noemde 3.000 euro. Wat erboven uitkomt, gaat automatisch terug naar je gewone rekening. Je krijgt er geen rente over, en gewoon gebruik is gratis.\n\nVoor ondernemers: wie nu al digitale betalingen aanneemt, moet straks ook de digitale euro accepteren. Zelfstandigen en kleine bedrijven die alleen contant geld aannemen, hoeven dat niet. Betalingen tot 10 euro kosten de winkelier niets, offline betalingen de eerste twee jaar ook niet, en voor de rest komt een maximumtarief dat niet hoger mag zijn dan dat van internationale betaalpassen. Tegelijk is afgesproken dat winkels contant geld vrijwel altijd moeten aannemen. Het doel is dat Europa minder afhankelijk wordt van Amerikaanse betaalbedrijven als Visa, Mastercard, Apple Pay en Google Pay. Het akkoord moet nog formeel worden goedgekeurd. Vanaf september 2027 volgt een proef van ongeveer een jaar; de digitale euro komt naar verwachting rond 2029 voor iedereen beschikbaar.",
+          "why": "Neem je in je bedrijf al pin of andere digitale betalingen aan, dan moet je de digitale euro straks ook aannemen, met lagere kosten voor kleine bedragen.",
+          "img": {
+            "commons": "File:Euro coins and banknotes.jpg"
+          },
+          "wiki": "Euro_banknotes",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2643158-eu-bereikt-akkoord-over-invoering-digitale-euro-vanaf-2029-beschikbaar"
+            },
+            {
+              "name": "ICT Magazine",
+              "url": "https://www.ictmagazine.nl/nieuws/eu-sluit-akkoord-over-digitale-euro-en-verplicht-acceptatie-cash/"
+            },
+            {
+              "name": "Bright",
+              "url": "https://www.bright.nl/nieuws/2168535/eu-bereikt-akkoord-over-de-digitale-euro-en-komt-met-verbod-op-alleen-pinnen.html"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "TIME kiest Anthropic-topman Dario Amodei als Persoon van het Jaar",
+          "text": "Het Amerikaanse tijdschrift TIME heeft Dario Amodei, medeoprichter en topman van AI-bedrijf Anthropic, uitgeroepen tot Persoon van het Jaar 2026. TIME geeft die titel aan wie in een jaar de meeste invloed had op het nieuws en op het leven van mensen; het is uitdrukkelijk geen prijs voor goed werk. Hoofdredacteur Sam Jacobs noemde Amodei de bedenker van 'dit duizelingwekkende moment' in AI. Anthropic maakt de AI-modellen Claude en ging op 19 november naar de beurs, in een recordbeursgang. Amodei, eerder onderzoeksdirecteur bij OpenAI, waarschuwt al jaren voor de grote risico's van AI en wijst tegelijk op de voordelen. Vorig jaar koos TIME 'de architecten van AI' als groep, waar hij ook bij hoorde. Daarmee krijgt hij de titel twee jaar achter elkaar; dat gebeurde eerder alleen bij Richard Nixon (1971 en 1972).",
+          "why": "De keuze laat zien hoe groot de rol van AI-bedrijven in 2026 is geworden. Ter informatie: ook dit Ochtendbericht wordt geschreven met Claude, het model van Anthropic.",
+          "img": {
+            "commons": "File:Anthropic logo.svg"
+          },
+          "wiki": "Anthropic",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+            },
+            {
+              "name": "Gizmodo",
+              "url": "https://gizmodo.com/dario-amodei-just-pulled-off-a-person-of-the-year-feat-not-seen-since-richard-nixon-2000851443"
+            },
+            {
+              "name": "NOS (beursgang Anthropic)",
+              "url": "https://nos.nl/artikel/2640176-recordbeursgang-voor-ai-bedrijf-anthropic-koers-stijgt-meteen-met-een-derde"
+            }
+          ]
+        },
+        {
+          "topic": "Wetenschap & gezondheid",
+          "title": "November wereldwijd voor het eerst ruim 2 graden warmer dan vroeger, 2027 op weg naar record",
+          "text": "November 2026 was wereldwijd de eerste maand ooit die meer dan 2 graden warmer was dan het gemiddelde van 1850-1900, vóór de grootschalige industrialisatie. Dat blijkt uit cijfers van de Europese klimaatdienst Copernicus. Het vorige maandrecord, 1,77 graden in december 2023, werd met 0,27 graden overtroffen; volgens de Amerikaanse klimaatonderzoeker Zeke Hausfather is dat de grootste recordsprong ooit voor een maand. In Nederland was het juist andersom: hier was november bijna 3 graden kouder dan normaal.\n\nHet extreem sterke El Niño-verschijnsel in de Stille Oceaan duwt de temperatuur tijdelijk extra omhoog, maar de belangrijkste oorzaak blijft de uitstoot van broeikasgassen. Het Britse weerinstituut Met Office verwacht dat 2027 het warmste jaar ooit wordt: gemiddeld 1,70 graden boven het niveau van 1850-1900 (waarschijnlijk tussen 1,58 en 1,82), ruim boven het huidige record van 1,55 graden uit 2024. Eén warme maand betekent nog niet dat de grens van het klimaatakkoord van Parijs is overschreden; daarvoor kijken onderzoekers naar het gemiddelde over vele jaren.",
+          "why": "Ook al voelde november hier koud, wereldwijd gaat de opwarming door en wordt volgend jaar naar verwachting het warmste ooit gemeten.",
+          "img": {
+            "commons": "File:The Global Air Surface Temperature has reached a new record high (Copernicus).png"
+          },
+          "wiki": "Instrumental_temperature_record",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2643126-koude-november-in-nederland-was-wereldwijd-juist-verbijsterend-warm"
+            },
+            {
+              "name": "Met Office",
+              "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1941,
+        "title": "Hitler verklaart de Verenigde Staten de oorlog",
+        "text": "Vier dagen na de Japanse aanval op Pearl Harbor verklaarde nazi-Duitsland op 11 december 1941 de Verenigde Staten de oorlog. Om 14:18 las minister van Buitenlandse Zaken Joachim von Ribbentrop in Berlijn de verklaring voor aan de Amerikaanse zaakgelastigde Leland Morris; het gesprek duurde drie minuten. Om 15:00 sprak Adolf Hitler 88 minuten lang de Rijksdag toe in de Krolloper, waar het parlement sinds de Rijksdagbrand van 1933 bijeenkwam. Italië volgde dezelfde middag: Benito Mussolini maakte het vanaf een balkon in Rome bekend aan naar schatting 100.000 mensen.\n\nDuitsland was daar niet toe verplicht. Het Driemachtenpact met Japan en Italië uit 1940 beloofde alleen hulp als Japan werd aangevallen, niet als Japan zelf aanviel. Toch had Berlijn Tokio begin december toegezegd mee te doen. Hitler zag de VS al als vijand: met de Lend-Lease-wet leverden ze wapens aan Groot-Brittannië en de Sovjet-Unie, en Amerikaanse torpedobootjagers als de Greer, de Kearny en de Reuben James waren op de Atlantische Oceaan al slaags geraakt met Duitse onderzeeboten. Hij rekende erop dat de Amerikanen hun handen vol zouden hebben aan Japan, en hij en Hermann Göring onderschatten hun militaire en economische kracht.\n\nVoor president Roosevelt loste het een probleem op. Het Congres verklaarde dezelfde dag zonder tegenstemmen de oorlog aan Duitsland en Italië. Op de Arcadia-conferentie in Washington, vanaf 22 december, bevestigden Roosevelt en Churchill dat Duitsland als eerste verslagen moest worden. Duitse onderzeeboten trokken intussen naar de Amerikaanse oostkust en brachten daar tussen januari en april 1942 bijna 200 koopvaardijschepen tot zinken. Op termijn zette het besluit de volle Amerikaanse industrie in tegen Duitsland; historici zien het als een van Hitlers grootste strategische fouten.",
+        "now": "Sinds de oorlog zijn er onafgebroken Amerikaanse troepen in Europa gelegerd, ook in Duitsland zelf.",
+        "fact": "Een dag eerder peilde Gallup dat 90 procent van de Amerikanen vond dat Roosevelt het Congres ook om een oorlogsverklaring aan Duitsland had moeten vragen.",
+        "place": {
+          "name": "Berlijn, Duitsland",
+          "lat": 52.5177,
+          "lon": 13.3711,
+          "span": 0.5
+        },
+        "img": {
+          "commons": "File:Bundesarchiv Bild 102-09067, Berlin, Kroll-Oper.jpg"
+        },
+        "wiki": "Kroll_Opera_House",
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/German_declaration_of_war_against_the_United_States"
+          },
+          {
+            "name": "The National WWII Museum",
+            "url": "https://www.nationalww2museum.org/war/articles/hitlers-declaration-war-united-states"
+          },
+          {
+            "name": "History.com",
+            "url": "https://www.history.com/this-day-in-history/December-11/germany-declares-war-on-the-united-states"
+          },
+          {
+            "name": "NOAA (U-boten voor de Amerikaanse kust)",
+            "url": "https://www.oceanexplorer.noaa.gov/explorations/16battlefield/background/battle/battle.html"
+          },
+          {
+            "name": "Britannica (Arcadia-conferentie)",
+            "url": "https://www.britannica.com/event/Arcadia-Conference"
+          }
+        ]
+      },
+      "business": {
+        "title": "Costco: de hotdog van 1,50 dollar die niet duurder mag",
+        "who": "Costco · prijzen, lokkertjes en het lidmaatschapsmodel",
+        "text": "Sinds de Amerikaanse groothandel Costco in 1985 een hotdog met frisdrank ging verkopen voor 1,50 dollar, is die prijs nooit veranderd, terwijl bijna alles eromheen duurder werd. Toen de kosten opliepen, zei toenmalig topman Craig Jelinek tegen oprichter Jim Sinegal dat de hotdog verlies draaide en duurder moest. Sinegal weigerde botweg en droeg hem op een andere oplossing te vinden. Die kwam er: in 2009 begon Costco een eigen worstenfabriek bij Los Angeles, later volgde een tweede bij Chicago. Costco verkoopt nu bijna 200 miljoen hotdogs per jaar.\n\nDe hotdog is geen verdienmodel maar een belofte. Costco verdient vooral aan lidmaatschappen: wie er wil winkelen, betaalt in de VS 65 dollar per jaar (sinds september 2024, de eerste verhoging sinds 2017). In 2024 kwam 66 procent van de nettowinst uit die lidmaatschapsgelden, en rond de 90 procent van de leden verlengt elk jaar. Op producten houdt Costco de marge bewust laag: maximaal 14 procent, of 15 procent op het eigen merk Kirkland. De vaste hotdogprijs laat leden bij elk bezoek zien dat dat geen praatje is.",
+        "lesson": "Een product waar je weinig of niets aan verdient, kan je hele merk dragen als je echte verdiensten ergens anders zitten. Bewaak zo'n belofte dan ook: één prijsverhoging kan meer vertrouwen kosten dan ze oplevert.",
+        "img": {
+          "commons": "File:Food Court of Costco Wholesale (30503545035).jpg"
+        },
+        "wiki": "Costco_hot_dog",
+        "sources": [
+          {
+            "name": "Fortune",
+            "url": "https://fortune.com/2024/06/01/costco-ceo-hot-dog-price-story/"
+          },
+          {
+            "name": "The Motley Fool",
+            "url": "https://www.fool.com/investing/2025/12/05/how-costco-makes-money-despite-150-hot-dog-combos"
+          },
+          {
+            "name": "CBS News (hogere contributie)",
+            "url": "https://www.cbsnews.com/news/costco-membership-fee-rising-2024"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Waarom gaat de zon in december al voor half vijf onder?",
+        "text": "De aardas staat ongeveer 23,4 graden scheef ten opzichte van de baan van de aarde om de zon. In december is het noordelijk halfrond van de zon af gekanteld. De zon komt daardoor maar laag boven de horizon en maakt een kort boogje langs de hemel. Rond de kortste dag, 21 december, is het in Nederland gemiddeld maar zo'n 7 uur en 43 minuten licht; in het noorden van het land is dat ongeveer een kwartier minder en gaat de zon rond 16:20 al onder.\n\nGek genoeg valt de vroegste zonsondergang niet op de kortste dag, maar rond 12 december, en de laatste zonsopkomst pas rond 30 december. Dat komt doordat de aarde niet in een cirkel maar in een ellips om de zon draait. In de winter staan we het dichtst bij de zon en bewegen we sneller in onze baan. De aarde moet dan elke dag iets verder om haar as draaien voordat de zon weer op het hoogste punt staat. Een 'zonnedag' duurt rond de kortste dag daardoor bijna een halve minuut langer dan de 24 uur van onze klok, zodat zonsopkomst en zonsondergang elke dag iets naar later schuiven.\n\nNa 21 december worden de dagen weer langer, eerst heel langzaam. Eind januari gaat de zon in het midden van het land pas rond 17:25 onder.",
+        "short": "De scheve aardas maakt de dagen in december kort, en de ellipsvormige baan van de aarde zorgt dat de avonden al vóór de kortste dag weer iets lichter worden.",
+        "img": {
+          "commons": "File:Earth-lighting-winter-solstice EN.png"
+        },
+        "wiki": "Winter_solstice",
+        "sources": [
+          {
+            "name": "KNMI",
+            "url": "https://www.knmi.nl/over-het-knmi/nieuws/zon-gaat-later-onder-op-kortste-dag"
+          },
+          {
+            "name": "Weeronline",
+            "url": "https://www.weeronline.nl/nieuws/winter-vandaag-van-start-kortste-dag-van-het-jaar"
+          }
+        ]
+      },
+      "brief": [
+        "Gadi Eisenkot is donderdag in Israël beëdigd als premier; hij volgt Benjamin Netanyahu op."
+      ]
+    },
     {
       "date": "2026-12-10",
       "intro": "De Amerikaanse centrale bank heeft de rente opnieuw verhoogd, het UWV ziet voor het eerst dat AI werk kost in klantenservice, financiële beroepen en reclame, en een zwakkere Golfstroom maakt Europa deze eeuw waarschijnlijk niet kouder.",
