@@ -371,9 +371,65 @@
     },
     {
       "dag": "2026-12-08",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Booking.com: het hotel betaalt pas als de gast is geweest",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-08",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Drie leiders schrijven de Sovjet-Unie af",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-08",
       "soort": "hoe",
       "rubriek": "Hoe werkt het?",
       "titel": "Hoe beschermt een griepprik je?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-08",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe beschermt een griepprik je?",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-08",
+      "soort": "nieuws",
+      "rubriek": "Tech & AI",
+      "titel": "AI van OpenAI weerlegt beroemd wiskundig vermoeden, eerste controles positief",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-08",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Inflatie definitief 3,4 procent, boodschappen iets goedkoper dan vorig jaar",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-08",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Thuisbatterij: vanaf januari geen dubbele energiebelasting, als je leverancier meedoet",
+      "lezer": "Bart",
+      "stem": -1
+    },
+    {
+      "dag": "2026-12-09",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Dell: de klant betaalt eerst, de leverancier later",
       "lezer": "Anne",
       "stem": 1
     },
@@ -382,7 +438,15 @@
       "soort": "biz",
       "rubriek": "Ondernemersles",
       "titel": "Dell: de klant betaalt eerst, de leverancier later",
-      "lezer": "Anne",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-09",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Bij Ayacucho valt het Spaanse rijk in Zuid-Amerika",
+      "lezer": "Bart",
       "stem": 1
     },
     {
@@ -395,11 +459,27 @@
     },
     {
       "dag": "2026-12-09",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe werkt contactloos betalen?",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-09",
       "soort": "nieuws",
       "rubriek": "Wereld",
       "titel": "AfD levert voor het eerst een minister-president in Duitsland",
       "lezer": "Bart",
       "stem": 1
+    },
+    {
+      "dag": "2026-12-09",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Eerste Kamer stemt in met verplicht groen gas: gasrekening vanaf januari iets hoger",
+      "lezer": "Bart",
+      "stem": -1
     },
     {
       "dag": "2026-12-10",
@@ -411,11 +491,139 @@
     },
     {
       "dag": "2026-12-10",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Domino's gaf toe dat de pizza slecht was, en verkocht er meer",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-10",
       "soort": "hist",
       "rubriek": "Op deze dag",
       "titel": "De eerste Nobelprijzen worden uitgereikt",
       "lezer": "Anne",
       "stem": 1
+    },
+    {
+      "dag": "2026-12-10",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "De eerste Nobelprijzen worden uitgereikt",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-10",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe remt een hogere rente de inflatie?",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-10",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Amerikaanse centrale bank verhoogt rente opnieuw, tegen de wens van Trump in",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-10",
+      "soort": "nieuws",
+      "rubriek": "Tech & AI",
+      "titel": "UWV: AI kost nu al werk in klantenservice, financiële beroepen en reclame",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-10",
+      "soort": "nieuws",
+      "rubriek": "Wetenschap & gezondheid",
+      "titel": "Zwakkere Golfstroom maakt Europa deze eeuw waarschijnlijk niet kouder",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-11",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Costco: de hotdog van 1,50 dollar die niet duurder mag",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-11",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Costco: de hotdog van 1,50 dollar die niet duurder mag",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-11",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Hitler verklaart de Verenigde Staten de oorlog",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-11",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Waarom gaat de zon in december al voor half vijf onder?",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-11",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Waarom gaat de zon in december al voor half vijf onder?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-11",
+      "soort": "kort",
+      "rubriek": "Kort gemeld",
+      "titel": "Gadi Eisenkot is donderdag in Israël beëdigd als premier; hij volgt Benjamin Netanyahu op.",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-11",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Akkoord over digitale euro: winkels moeten hem straks accepteren",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-11",
+      "soort": "nieuws",
+      "rubriek": "Wetenschap & gezondheid",
+      "titel": "November wereldwijd voor het eerst ruim 2 graden warmer dan vroeger, 2027 op weg naar record",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-11",
+      "soort": "nieuws",
+      "rubriek": "Wetenschap & gezondheid",
+      "titel": "November wereldwijd voor het eerst ruim 2 graden warmer dan vroeger, 2027 op weg naar record",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-11",
+      "soort": "nieuws",
+      "rubriek": "Tech & AI",
+      "titel": "TIME kiest Anthropic-topman Dario Amodei als Persoon van het Jaar",
+      "lezer": "Bart",
+      "stem": -1
     }
   ]
 }
