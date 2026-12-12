@@ -1,6 +1,176 @@
 {
-  "updated": "2026-12-11T06:51:28+01:00",
+  "updated": "2026-12-12T06:50:33+01:00",
   "days": [
+    {
+      "date": "2026-12-12",
+      "intro": "OpenAI lanceert met GPT-6.3 Astra een nieuw topmodel terwijl Anthropic juist op de rem trapt, in november gingen 6 procent minder bedrijven failliet maar de horeca had het zwaar, en zondagnacht pieken de Geminiden met tot zo'n 68 vallende sterren per uur.",
+      "today": [],
+      "week": [
+        {
+          "when": "Zo 13 dec",
+          "text": "In de nacht van zondag op maandag bereikt de meteorenzwerm de Geminiden zijn hoogtepunt: bij helder weer tot zo'n 68 vallende sterren per uur, het best te zien tussen 03:00 en 06:00. De nacht erna kan het nog zo'n 41 per uur opleveren.",
+          "source": {
+            "name": "Weeronline via ANP",
+            "url": "https://persportaal.anp.nl/artikel/e907c452-919b-42d7-a92c-813f4d89b1bb/geminiden-pieken-in-nacht-naar-maandag-mogelijk-68-vallende-sterren-per-uur"
+          }
+        },
+        {
+          "when": "Di 15 dec",
+          "text": "De Eerste Kamer stemt over het Belastingplan 2027. Gaat het erdoor, dan zakt onder meer de startersaftrek voor nieuwe ondernemers in 2027 van € 2.123 naar € 10, zonder overgangsregeling.",
+          "source": {
+            "name": "Eerste Kamer",
+            "url": "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027"
+          }
+        },
+        {
+          "when": "Do 17 dec",
+          "text": "Om 14:15 maakt de Europese Centrale Bank haar laatste rentebesluit van het jaar bekend. Beleggers rekenen op een verhoging van de depositorente van 2,5 naar 2,75 procent, wat hypotheek- en spaarrentes verder omhoog kan duwen.",
+          "source": {
+            "name": "Raisin",
+            "url": "https://www.raisin.com/nl-nl/economie/ecb-rentebesluit/"
+          }
+        },
+        {
+          "when": "Za 19 dec",
+          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Minder faillissementen in november, maar de horeca heeft het zwaar",
+          "text": "In november gingen 289 bedrijven en instellingen failliet, meldt het CBS. Dat is 6 procent minder dan in november vorig jaar en 33 minder dan in oktober. Onder de faillissementen waren 28 eenmanszaken. Over de eerste elf maanden van dit jaar staat de teller op 3.272: ongeveer 3 procent minder dan in dezelfde periode van 2025 en zo'n 17 procent minder dan in 2024.\n\nDe horeca springt er in negatieve zin uit. Daar gingen in november ruim 28 op elke 100.000 bedrijven failliet, tegen bijna 16 een jaar eerder. In de bouw, de handel, het vervoer en de ICT ging het juist beter dan vorig jaar.",
+          "why": "Voor ondernemers een teken dat de economie overeind blijft, al zit de horeca duidelijk in de knel.",
+          "img": {
+            "commons": "File:Kamer van Koophandel Gouda.JPG"
+          },
+          "wiki": "Bankruptcy",
+          "sources": [
+            {
+              "name": "CBS",
+              "url": "https://www.cbs.nl/nl-nl/nieuws/2026/50/in-november-6-procent-minder-faillissementen-dan-een-jaar-eerder"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "OpenAI brengt nieuw topmodel uit, Anthropic trapt juist op de rem",
+          "text": "OpenAI heeft vrijdag GPT-6.3 Astra uitgebracht, zijn nieuwe vlaggenschip. Het model begrijpt voor het eerst zelf geluid en beeld: het hoort bijvoorbeeld toon en achtergrondgeluid, in plaats van alleen een uitgeschreven tekst te lezen. In de programmeertool Codex en voor ontwikkelaars komt een stand waarin het uren, soms meer dan een dag, zelfstandig aan één opdracht kan doorwerken. Betalende ChatGPT-gebruikers (Plus, Pro, Business, Edu en Enterprise) krijgen het vanaf nu; Plus, Pro en Business mogen het drie keer zo veel gebruiken als de vorige versie. De prijs voor ontwikkelaars blijft gelijk. Volgens topman Sam Altman is het model een antwoord op de kritiek op GPT-6.2, dat vorige maand tegenviel. OpenAI's eigen veiligheidsrapport schat het risico op misbruik voor cyberaanvallen in als 'kritiek', het hoogste niveau.\n\nConcurrent Anthropic kiest deze week een andere koers. Het bedrijf meldt dat zijn interne model, Model 7, de eigen alarmgrens voor zelfstandig AI-onderzoek heeft gepasseerd: het bedacht voor het eerst zelf verbeteringen die meteen in gebruik konden. Anthropic stelt daarom de training van zijn volgende topmodel uit tot januari en wacht langer als de beveiliging en de controle op het gedrag van de modellen achterblijven.",
+          "why": "Wie ChatGPT betaald gebruikt, krijgt vanaf nu een model dat ook beeld en geluid begrijpt en langer zelfstandig aan een klus kan werken.",
+          "img": {
+            "commons": "File:Pioneer Building, San Francisco (2019) -1.jpg"
+          },
+          "wiki": "OpenAI",
+          "sources": [
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+            },
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 627,
+        "title": "Bij Nineve verslaat keizer Heraclius de Perzen",
+        "text": "Op 12 december 627 versloeg het leger van de Oost-Romeinse (Byzantijnse) keizer Heraclius bij de ruïnes van Nineve, in het noorden van het huidige Irak, een Perzisch leger onder generaal Rahzadh. Het was het slot van een oorlog die al 25 jaar duurde. In 602 had de Perzische koning Khosrow II de moord op keizer Mauricius aangegrepen om Byzantium aan te vallen. Zijn legers namen in 614 Jeruzalem in, waar ze het Ware Kruis meenamen, het belangrijkste relikwie van de christenheid, en daarna Egypte, de graanschuur van het rijk. In 626 stonden Perzen samen met Avaren en Slaven zelfs voor de muren van Constantinopel.\n\nHeraclius koos niet voor verdediging maar trok diep het Perzische rijk in. Bij Nineve had hij naar schatting 25.000 tot 50.000 man; zijn 40.000 Turkse bondgenoten waren al vertrokken. Rahzadh had er ongeveer 12.000, en 3.000 versterkingen kwamen te laat. Na zo'n acht uur vechten sneuvelde Rahzadh. Byzantijnse kronieken laten Heraclius hem zelf in een tweegevecht doden, maar historici twijfelen daaraan. Schattingen van de Perzische doden lopen uiteen van 6.000 tot 12.000; aan Byzantijnse kant zouden er zo'n 50 zijn gevallen.\n\nHeraclius plunderde daarna Khosrows paleis in Dastagird en vond er 300 eerder buitgemaakte Romeinse veldtekens terug. Voor de Perzische elite was de maat vol: begin 628 zetten edelen en leger Khosrow af en doodden hem met pijlen. Zijn zoon Kavad II sloot vrede, gaf alle veroverde gebieden terug en ook het Ware Kruis. Beide rijken waren uitgeput. Vanaf 633 vielen Arabische legers ze binnen: Perzië ging ten onder, Byzantium verloor Syrië en Egypte.",
+        "now": "Doordat de Arabieren het uitgeputte Perzië kort daarna veroverden, is Iran nu een islamitisch land en wordt het Perzisch in Arabisch schrift geschreven.",
+        "fact": "Nineve was de laatste slag in bijna zeven eeuwen oorlog tussen Rome en Perzië.",
+        "place": {
+          "name": "Nineve, Irak",
+          "lat": 36.359,
+          "lon": 43.153,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:Piero della Francesca - 8. Battle between Heraclius and Chosroes - WGA17551.jpg"
+        },
+        "wiki": "Byzantine–Sasanian_War_of_602–628",
+        "sources": [
+          {
+            "name": "Wikipedia (Slag bij Nineve)",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)"
+          },
+          {
+            "name": "Wikipedia (Byzantijns-Perzische oorlog 602-628)",
+            "url": "https://www.wikiwand.com/en/articles/Byzantine-Sassanid_War_of_602-628"
+          },
+          {
+            "name": "World History Encyclopedia (Khosrow II)",
+            "url": "https://worldhistory.org/Khosrow_II"
+          }
+        ]
+      },
+      "business": {
+        "title": "Ritz-Carlton: elke medewerker mag 2.000 dollar uitgeven zonder te vragen",
+        "who": "Horst Schulze en Ritz-Carlton · personeel en verantwoordelijkheid geven",
+        "text": "Bij de luxehotelketen Ritz-Carlton mag elke medewerker, van receptionist tot kamermeisje, tot 2.000 dollar uitgeven om een gast tevreden te maken, zonder eerst een leidinggevende te vragen. De regel komt van Horst Schulze, medeoprichter en jarenlang president van de keten. Hij vertelt graag over een kamermeisje uit Atlanta: een gast had bij het uitchecken zijn laptop met een belangrijke presentatie laten liggen en belde in paniek vanuit Hawaï. Zij vloog er zelf heen, bracht de laptop naar Honolulu en vloog terug. Straf kreeg ze niet; ze deed waarvoor ze was opgeleid.\n\nDie vrijheid staat niet los. Elke dienst begint, in alle hotels wereldwijd, met een bijeenkomst van 15 tot 20 minuten waarin één van de twaalf servicewaarden wordt besproken. Zo weet iedereen wat 'goed' betekent en kan de leiding het oordeel aan het personeel overlaten. In 1992 en 1999 won Ritz-Carlton, in 1999 met 36 hotels en 17.000 medewerkers, de Amerikaanse Malcolm Baldrige-kwaliteitsprijs: als enige hotelketen twee keer.",
+        "lesson": "Wie wil groeien, moet beslissingen durven loslaten. Geef medewerkers een duidelijke norm én een eigen budget, dan lossen ze problemen meteen op in plaats van ze naar boven te schuiven.",
+        "img": {
+          "commons": "File:Ritz-Carlton Montreal, Montréal, Québec (29441627543).jpg"
+        },
+        "wiki": "The_Ritz-Carlton_Hotel_Company",
+        "sources": [
+          {
+            "name": "Hospitality Net (Shep Hyken)",
+            "url": "https://www.hospitalitynet.org/opinion/4102475/an-empowerment-lesson-from-the-ritz-carlton"
+          },
+          {
+            "name": "Hospitality Net (Forbes, Carmine Gallo)",
+            "url": "https://www.hospitalitynet.org/external/4092452/how-a-luxury-brand-spends-10-minutes-a-day-to-create-five-star-service"
+          },
+          {
+            "name": "NIST Baldrige-blog",
+            "url": "https://www.nist.gov/blogs/blogrige/ritz-carlton-practices-building-world-class-service-culture"
+          },
+          {
+            "name": "Hospitality Net (Baldrige 1999)",
+            "url": "https://www.hospitalitynet.org/news/4003868/revolutionizing-the-service-industry-the-ritz-carlton-hotel-company-wins-coveted-malcolm-baldrige-national-quality-award-for-second-time"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Wat is een vallende ster eigenlijk?",
+        "text": "Een vallende ster is geen ster, maar een stukje ruimtepuin, meestal niet groter dan een zandkorrel. De aarde botst er met enorme snelheid op: de korreltjes van de Geminiden, de zwerm die zondagnacht piekt, komen binnen met bijna 34 kilometer per seconde, ruim 120.000 kilometer per uur.\n\nRond 100 kilometer hoogte loopt het korreltje vast in de lucht. Het drukt de dunne lucht vóór zich zo hard samen dat die gloeiend heet wordt, en die hitte laat het steentje verdampen. Je ziet dus niet het korreltje zelf, maar een streep gloeiend gas.\n\nEen meteorenzwerm ontstaat doordat de aarde elk jaar op hetzelfde moment door een spoor van puin trekt. Meestal is dat stof van een komeet, maar de Geminiden komen van 3200 Phaethon, een rotsblok van ruim 5 kilometer dat elke 1,4 jaar om de zon draait. Omdat alle korrels in dezelfde richting binnenkomen, lijken ze uit één punt te komen: het sterrenbeeld Tweelingen.",
+        "short": "Een vallende ster is een zandkorrel uit de ruimte die zo snel binnenkomt dat de lucht ervoor gaat gloeien.",
+        "img": {
+          "commons": "File:Geminids over Gemini North 2020 20201213 sworl-cc.jpg"
+        },
+        "wiki": "Geminids",
+        "sources": [
+          {
+            "name": "NASA",
+            "url": "https://science.nasa.gov/geminids/"
+          },
+          {
+            "name": "Space.com",
+            "url": "https://www.space.com/3113-meteors-meteor-showers-science.html"
+          },
+          {
+            "name": "Weeronline",
+            "url": "https://www.weeronline.nl/nieuws/wat-zijn-vallende-sterren"
+          },
+          {
+            "name": "National Geographic",
+            "url": "https://www.nationalgeographic.com/science/article/geminids-meteor-shower-phaethon-asteroid"
+          }
+        ]
+      },
+      "brief": [
+        "Volgens de Amerikaanse president Trump hebben Rusland en Oekraïne ingestemd met gevechtspauzes rond Kerst, Oud en Nieuw en de orthodoxe Kerst (24-26 december, 31 december-2 januari en 6-8 januari); het Kremlin bevestigt dat, Zelensky steunt de pauzes."
+      ]
+    },
     {
       "date": "2026-12-11",
       "intro": "Europa is het eens over de digitale euro, die ondernemers rond 2029 ook moeten accepteren, november was wereldwijd de eerste maand ooit met meer dan 2 graden opwarming, en TIME kiest Anthropic-topman Dario Amodei als Persoon van het Jaar.",
