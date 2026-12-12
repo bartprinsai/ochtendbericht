@@ -624,6 +624,30 @@
       "titel": "TIME kiest Anthropic-topman Dario Amodei als Persoon van het Jaar",
       "lezer": "Bart",
       "stem": -1
+    },
+    {
+      "dag": "2026-12-12",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Ritz-Carlton: elke medewerker mag 2.000 dollar uitgeven zonder te vragen",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-12",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Bij Nineve verslaat keizer Heraclius de Perzen",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-12",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Minder faillissementen in november, maar de horeca heeft het zwaar",
+      "lezer": "Bart",
+      "stem": 1
     }
   ]
 }
