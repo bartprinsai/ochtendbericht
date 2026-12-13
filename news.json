@@ -1,6 +1,174 @@
 {
-  "updated": "2026-12-12T06:50:33+01:00",
+  "updated": "2026-12-13T06:51:17+01:00",
   "days": [
+    {
+      "date": "2026-12-13",
+      "intro": "In België is de regering van premier De Wever gevallen over de begroting, vannacht pieken de Geminiden, en donderdag verhoogt de ECB naar verwachting de rente.",
+      "today": [
+        {
+          "time": "Avond",
+          "text": "In de nacht naar maandag pieken de Geminiden: vanaf zo'n 21:00 zijn vallende sterren te zien, het meest rond 02:00; het KNMI verwacht alleen in het noordoosten wat regen, maar of het opklaart is onzeker.",
+          "source": {
+            "name": "KNMI",
+            "url": "https://www.knmi.nl/nederland-nu/weer/verwachtingen"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Di 15 dec",
+          "text": "De Eerste Kamer stemt over het Belastingplan 2027. Gaat het erdoor, dan zakt onder meer de startersaftrek voor nieuwe ondernemers in 2027 van € 2.123 naar € 10, zonder overgangsregeling.",
+          "source": {
+            "name": "Eerste Kamer",
+            "url": "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027"
+          }
+        },
+        {
+          "when": "Do 17 dec",
+          "text": "Om 14:15 maakt de Europese Centrale Bank haar laatste rentebesluit van het jaar bekend. Alle 73 economen in een Reuters-peiling verwachten een verhoging van de depositorente van 2,5 naar 2,75 procent; hypotheek- en spaarrentes kunnen daardoor verder stijgen.",
+          "source": {
+            "name": "Reuters via Global Banking & Finance",
+            "url": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/"
+          }
+        },
+        {
+          "when": "Za 19 dec",
+          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Wereld",
+          "title": "Belgische regering gevallen over de begroting",
+          "text": "De Belgische regering van premier Bart De Wever (N-VA) is zaterdag gevallen. Koning Filip aanvaardde het ontslag, nadat de vijf coalitiepartijen het na maanden onderhandelen niet eens werden over de begroting. België moet van de Europese begrotingsregels flink bezuinigen; volgens De Wever liep de benodigde ingreep op van zo'n 10 naar ongeveer 13 miljard euro. Het linkse Vooruit wilde onder meer de lasten voor rijke Belgen verhogen, de andere partijen (N-VA, MR, Les Engagés en CD&V) gingen daar niet in mee. De regering zat sinds februari 2025. Begin november bood De Wever al eens zijn ontslag aan, maar toen weigerde de koning.\n\nDe ploeg handelt nu alleen nog lopende zaken af. Of er vervroegde verkiezingen komen, is nog niet zeker: daarvoor moet een meerderheid van de Kamer zichzelf ontbinden, en niet alle partijen willen dat. Van januari tot en met maart werkt België met voorlopige budgetten. Beleggers waren al voorzichtig: België betaalt rond 4 procent rente op tienjarige staatsleningen, tegen zo'n 3,5 procent een half jaar geleden. Duitsland zit rond 3,1 procent.",
+          "why": "Wie zaken doet met Belgische klanten of leveranciers, moet rekenen op maanden onzekerheid over belastingen en regels bij de zuiderburen.",
+          "img": {
+            "commons": "File:Bruxelles Palais de la Nation 01.jpg"
+          },
+          "wiki": "Palace_of_the_Nation",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2643492-belgisch-kabinet-gevallen-over-begroting-waarschijnlijk-nieuwe-verkiezingen"
+            },
+            {
+              "name": "BNR",
+              "url": "https://www.bnr.nl/nieuws/internationaal/10616916/koning-filip-accepteert-ontslag-belgische-regering-maar-nog-geen-verkiezingen"
+            },
+            {
+              "name": "In de Gazette",
+              "url": "https://www.indegazette.be/de-regering-de-wever-is-gevallen-alle-politieke-reacties-op-een-begrotingscrisis-van-dertien-miljard-euro-die-belgie-opnieuw-in-onzekerheid-stort/"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1642,
+        "title": "Abel Tasman ziet als eerste Europeaan Nieuw-Zeeland",
+        "text": "Op 13 december 1642 zag de bemanning van Abel Tasman rond het middaguur 'een groot, hoog verheven land' opdoemen: de bergen aan de westkust van het Zuidereiland van Nieuw-Zeeland, waarschijnlijk bij het huidige Punakaiki. Tasman, geboren in Lutjegast in Groningen, voer voor de Verenigde Oost-Indische Compagnie (VOC). Gouverneur-generaal Antonio van Diemen had hem op 14 augustus vanuit Batavia (nu Jakarta) uitgestuurd met twee schepen, de Heemskerck en de Zeehaen, en 110 man. Hij moest het grote Zuidland zoeken dat in het zuiden werd vermoed, en kijken of daar handel te drijven viel. Op 24 november had hij al Tasmanië gevonden, dat hij Van Diemensland noemde.\n\nTasman dacht dat de nieuwe kust vastzat aan Staten Landt, een eiland dat Le Maire en Schouten in 1616 bij Zuid-Amerika hadden ontdekt, en gaf het die naam. Op 18 december ankerden de schepen in een baai in het noorden van het eiland. De volgende ochtend beantwoordden de Nederlanders het hoorngeschal van Māori van de Ngāti Tūmatakōkiri met trompetten, wat waarschijnlijk als uitdaging werd opgevat. Kano's ramden een sloep van de Zeehaen en vier matrozen kwamen om. De Nederlanders vuurden met musketten en kanonnen, voeren weg en noemden de plek Moordenaersbaai, nu Golden Bay. Tasman zette nooit voet aan land.\n\nVia Tonga en Fiji kwam hij op 15 juni 1643 terug in Batavia, na tien maanden varen. De VOC-bazen waren teleurgesteld: hij had geen nieuwe handelspartners of grondstoffen gevonden.",
+        "now": "Nieuw-Zeeland draagt nog altijd een Nederlandse naam, naar de provincie Zeeland, en de Tasmanzee, Tasmanië en het Abel Tasman National Park bij Golden Bay herinneren aan de reis.",
+        "fact": "De volgende Europeaan die Nieuw-Zeeland bereikte, was James Cook in 1769: 127 jaar later.",
+        "place": {
+          "name": "Westkust Zuidereiland, Nieuw-Zeeland",
+          "lat": -41.4,
+          "lon": 172.0,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:Gilsemans 1642.jpg"
+        },
+        "wiki": "Golden_Bay",
+        "sources": [
+          {
+            "name": "NZHistory",
+            "url": "https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz"
+          },
+          {
+            "name": "Atlas of Mutual Heritage",
+            "url": "https://www.atlasofmutualheritage.nl/en/id/10728"
+          },
+          {
+            "name": "NZHistory (eerste contact)",
+            "url": "https://nzhistory.govt.nz/page/first-contact-between-maori-and-europeans"
+          },
+          {
+            "name": "Princeton University Library",
+            "url": "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/pacific/tasman/tasman.html"
+          },
+          {
+            "name": "Te Ara",
+            "url": "https://www.teara.govt.nz/en/european-discovery-of-new-zealand/2"
+          }
+        ]
+      },
+      "business": {
+        "title": "Southwest verkocht een vliegtuig en vloog toch hetzelfde rooster",
+        "who": "Southwest Airlines · systemen, efficiëntie en werken met krappe middelen",
+        "text": "In het voorjaar van 1972 stond de Texaanse prijsvechter Southwest Airlines er slecht voor. Het bedrijf vloog nog geen jaar, had 1,6 miljoen dollar verlies geleden en had volgens de eigen geschiedschrijving op een moment nog maar 143 dollar op de bank. Topman Lamar Muse verkocht in mei daarom een van zijn vier Boeing 737's, met een kleine winst. Maar klanten rekenden op onder meer elk uur een vlucht tussen Dallas en Houston, en dat rooster wilde Southwest houden.\n\nMet drie toestellen kon dat alleen als een vliegtuig tien minuten na aankomst alweer vertrok; eerder rekende het bedrijf 25 minuten. Operationeel baas Bill Franklin liet de grondploegen werken als een pitstopteam in de autosport, piloten hielpen mee en vaste zitplaatsen waren er niet. Het lukte. In 1973 maakte Southwest voor het eerst winst, en daarna 47 jaar op rij, tot de coronacrisis in 2020. In 1978 rekende het bedrijf voor dat twintig minuten per keer twee extra vliegtuigen zou hebben gekost.",
+        "lesson": "Een vliegtuig, machine of medewerker die stilstaat, kost geld zonder iets op te leveren. Wie zijn middelen sneller laat draaien, heeft er minder van nodig; soms dwingt juist een tekort je tot het systeem dat je later een voorsprong geeft.",
+        "img": {
+          "commons": "File:Southwest 737-200 N29SW.jpg"
+        },
+        "wiki": "Southwest_Airlines",
+        "sources": [
+          {
+            "name": "Southwest Airlines (50 jaar)",
+            "url": "https://southwest50.com/our-stories/a-turning-point-the-birth-of-the-10-minute-turn"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org/2015/06/28/418147961/the-man-who-saved-southwest-airlines-with-a-10-minute-idea"
+          },
+          {
+            "name": "Wikipedia (History of Southwest Airlines)",
+            "url": "https://www.wikiwand.com/en/articles/History_of_Southwest_Airlines"
+          },
+          {
+            "name": "KESQ (eerste verlies in 48 jaar)",
+            "url": "https://kesq.com/money/2021/01/28/southwest-airlines-reports-first-loss-in-48-years/"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe warmt een magnetron je eten op?",
+        "text": "Het hart van een magnetron is een buis die zelf ook magnetron heet. Die maakt microgolven: radiogolven met een frequentie van 2,45 gigahertz en een golflengte van ruim 12 centimeter. Een gewone magnetron stuurt zo'n 600 tot 1.200 watt aan golven de ruimte in waar je bord staat. Het eerste exemplaar, de Radarange uit 1946, was bijna 1,80 meter hoog en woog ruim 340 kilo.\n\nWatermoleculen in je eten hebben aan de ene kant een kleine plus- en aan de andere kant een minlading. Het veld van de microgolven klapt 2,45 miljard keer per seconde om, en de watermoleculen draaien steeds mee. Zo botsen en schuren ze tegen hun buren, en die extra beweging is warmte. Droog eten, met weinig water, wordt daarom veel trager heet.\n\nDe golven kaatsen heen en weer tegen de metalen wanden. Zo ontstaan vaste plekken waar het veld sterk is, om de ruim 6 centimeter, met koudere plekken ertussen. Het draaiplateau beweegt je eten langs die plekken. Het gaasje in de deur heeft gaatjes die veel kleiner zijn dan de golflengte: licht kan erdoor, de microgolven niet.",
+        "short": "Een magnetron laat de watermoleculen in je eten miljarden keren per seconde ronddraaien, en dat geschuur maakt het eten warm.",
+        "img": {
+          "commons": "File:GE Turntable Microwave Oven.jpg"
+        },
+        "wiki": "Microwave_oven",
+        "sources": [
+          {
+            "name": "McGill Office for Science and Society",
+            "url": "https://www.mcgill.ca/oss/article/general/device-causes-water-molecules-flip-back-and-forth-some-245-billion-times-second-what-it"
+          },
+          {
+            "name": "Wikipedia (Microwave oven)",
+            "url": "https://extension.wikiwand.com/en/Microwave_cooking"
+          },
+          {
+            "name": "TU Delft (hot spots in de magnetron)",
+            "url": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html"
+          },
+          {
+            "name": "Quantum Universe",
+            "url": "https://www.quantumuniverse.nl/magnetron-of-microgolfoven?pdf=6566"
+          },
+          {
+            "name": "APS News",
+            "url": "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave"
+          }
+        ]
+      },
+      "brief": [],
+      "learned": {
+        "text": "Deze week kwamen er 47 duimpjes binnen: 44 keer 👍 en 3 keer 👎. De ondernemersles en Hoe werkt het? kregen alleen 👍, van jullie allebei; Op deze dag kreeg 8 keer 👍, vooral van Bart. Bij het nieuws vielen geld en rente (inflatie, de Fed, de digitale euro, de faillissementen) en klimaat (de Golfstroom, de warmste november) goed. De drie 👎 kwamen van Bart: twee berichten over energieregels per januari (thuisbatterij en groen gas) en TIME's Persoon van het Jaar. Anne stemde vooral op de lessen, dus over haar smaak in het nieuws durf ik nog weinig te zeggen.\n\nDe komende week laat ik kleine wijzigingen in energierekeningen en -regels weg, tenzij het om echt veel geld gaat, en kies ik bij AI voor wat bedrijven doen en kunnen, niet voor titels en prijzen."
+      }
+    },
     {
       "date": "2026-12-12",
       "intro": "OpenAI lanceert met GPT-6.3 Astra een nieuw topmodel terwijl Anthropic juist op de rem trapt, in november gingen 6 procent minder bedrijven failliet maar de horeca had het zwaar, en zondagnacht pieken de Geminiden met tot zo'n 68 vallende sterren per uur.",
