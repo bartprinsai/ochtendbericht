@@ -65,6 +65,11 @@
       "date": "2026-12-13",
       "who": "Southwest Airlines · systemen, efficiëntie en werken met krappe middelen",
       "title": "Southwest verkocht een vliegtuig en vloog toch hetzelfde rooster"
+    },
+    {
+      "date": "2026-12-14",
+      "who": "Long-Term Capital Management · hefboom, risico en overmoed",
+      "title": "LTCM: slimme modellen, te veel geleend geld"
     }
   ],
   "history": [
@@ -132,6 +137,11 @@
       "date": "2026-12-13",
       "year": 1642,
       "title": "Abel Tasman ziet als eerste Europeaan Nieuw-Zeeland"
+    },
+    {
+      "date": "2026-12-14",
+      "year": 1972,
+      "title": "De laatste mensen verlaten de maan"
     }
   ],
   "howto": [
@@ -186,6 +196,10 @@
     {
       "date": "2026-12-13",
       "title": "Hoe warmt een magnetron je eten op?"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Hoe is een eurobiljet beveiligd tegen namaak?"
     }
   ]
 }

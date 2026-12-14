@@ -1,6 +1,159 @@
 {
-  "updated": "2026-12-13T06:51:17+01:00",
+  "updated": "2026-12-14T06:46:11+01:00",
   "days": [
+    {
+      "date": "2026-12-14",
+      "intro": "OpenAI zegt met een eigen AI-model het beroemde Riemann-vermoeden en het abc-vermoeden te hebben bewezen, vanmiddag om 17:30 laat de ECB zien hoe de nieuwe eurobiljetten eruit gaan zien, en morgen stemt de Eerste Kamer over het Belastingplan 2027.",
+      "today": [
+        {
+          "time": "17:30",
+          "text": "ECB-president Christine Lagarde maakt bekend hoe de nieuwe eurobiljetten eruit gaan zien: met het thema 'Europese cultuur' of 'Rivieren en vogels'; bijna 10 miljoen Europeanen deden mee aan de peiling, de biljetten komen begin jaren 2030 in omloop en de huidige blijven geldig.",
+          "source": {
+            "name": "dpa-AFX via onvista",
+            "url": "https://www.onvista.de/news/2026/12-14-ezb-praesentiert-design-neuer-euro-banknoten-0-10-26591551"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Di 15 dec",
+          "text": "De Eerste Kamer stemt over het Belastingplan 2027. Gaat het erdoor, dan zakt onder meer de startersaftrek voor nieuwe ondernemers in 2027 van € 2.123 naar € 10 en de zelfstandigenaftrek naar € 900.",
+          "source": {
+            "name": "Ondernemers Dagblad",
+            "url": "https://ondernemersdagblad.nl/agenda/"
+          }
+        },
+        {
+          "when": "Do 17 dec",
+          "text": "Om 14:15 maakt de Europese Centrale Bank haar laatste rentebesluit van het jaar bekend. Alle 73 economen in een Reuters-peiling verwachten een verhoging van de depositorente van 2,5 naar 2,75 procent; hypotheek- en spaarrentes kunnen daardoor verder stijgen.",
+          "source": {
+            "name": "Reuters via Global Banking & Finance",
+            "url": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/"
+          }
+        },
+        {
+          "when": "Za 19 dec",
+          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Tech & AI",
+          "title": "OpenAI claimt bewijs van het Riemann-vermoeden, eerste computercontroles slagen",
+          "text": "OpenAI heeft zaterdag twaalf nieuwe wiskundige manuscripten online gezet, gemaakt door een intern AI-model dat nog niet openbaar is. Het opvallendste stuk, van zo'n 150 pagina's, claimt een bewijs voor de uitgebreide versie van de Riemann-hypothese. Het gewone Riemann-vermoeden, uit 1859, gaat over hoe priemgetallen verdeeld zijn en is een van de zeven Millenniumproblemen waarvoor het Clay-instituut 1 miljoen dollar uitlooft; de uitgebreide versie omvat het als bijzonder geval. Een ander stuk claimt een bewijs voor het abc-vermoeden, ook een beroemd open probleem uit de getaltheorie.\n\nDe bewijzen zijn ook geschreven in Lean, een programmeertaal waarmee een computer elke stap kan narekenen. MIT-wiskundige Andrew Sutherland liet bijna 200.000 regels Lean controleren: alles klopte, en een tweede controle aan de Universiteit van Waterloo kwam tot hetzelfde. Dat bewijst nog niet alles: de computer toetst alleen of het bewijs klopt voor de stelling zoals die in Lean is opgeschreven, niet of die stelling precies het echte vermoeden is. Het werk is ook nog niet door vakgenoten beoordeeld, en in oktober trok OpenAI drie eerdere manuscripten in na een tekenfout. Wiskundige Abhishek Saha noemt het bewijs vreemd en moeilijk te volgen; het leunt op twee andere AI-stukken van meer dan 200 en meer dan 100 pagina's. Het Clay-instituut liet bij een eerdere claim in november, van een wiskundige van Anthropic die met Claude werkte, al weten dat een computercontrole niet genoeg is: mensen moeten een bewijs ook begrijpen.",
+          "why": "Houdt het stand, dan is dat het sterkste bewijs tot nu toe dat AI zelfstandig nieuw denkwerk op het hoogste niveau kan doen.",
+          "img": {
+            "commons": "File:RiemannCriticalLine.svg"
+          },
+          "wiki": "Riemann_hypothesis",
+          "sources": [
+            {
+              "name": "Implicator",
+              "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+            },
+            {
+              "name": "DEV Community",
+              "url": "https://dev.to/paullovelace/openai-claims-the-extended-riemann-hypothesis-two-outside-lean-checks-pass-and-what-that-does-not-2o08"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1972,
+        "title": "De laatste mensen verlaten de maan",
+        "text": "Op 14 december 1972 stegen Eugene Cernan en Harrison Schmitt met de bovenste helft van hun maanlander Challenger op van de maan. Ze waren op 11 december geland in Taurus-Littrow, een dal aan de rand van de Mare Serenitatis. NASA koos die plek om gesteente te vinden dat ouder was dan de grote inslagbekkens, en om te zoeken naar jonge vulkanische sporen. Schmitt was geoloog: de eerste wetenschapper op de maan. In drie wandelingen van samen 22 uur reden ze met hun maanauto ruim 30 kilometer en verzamelden ze ruim 110 kilo gesteente. Bij de krater Shorty vonden ze oranje grond: glasbolletjes uit een vulkanische lavafontein van zo'n 3,5 miljard jaar oud. Na 75 uur op het oppervlak, een record, koppelden ze in een baan om de maan weer aan bij Ronald Evans in moederschip America. Op 19 december landden ze in de Grote Oceaan.\n\nApollo 17 was de laatste van zes maanlandingen. Het Apollo-programma kostte 25,8 miljard dollar, omgerekend zo'n 309 miljard dollar van nu. Na het winnen van de race in 1969 nam de belangstelling in Washington snel af; om te bezuinigen schrapte NASA in 1970 Apollo 18, 19 en 20.\n\nDe Sovjet-Unie had de race om de eerste mens op de maan verloren en liet het daarna vooral aan robots over. Haar Luna-sondes haalden automatisch maangrond op. NASA wees voor Apollo 17 zelfs een landingsplek af, omdat een Sovjetsonde daar ook makkelijk kon komen; de Luna 20 deed dat inderdaad.",
+        "now": "Sinds Apollo 17 is niemand meer op de maan geweest. In april 2026 vlogen vier astronauten met Artemis II wel weer om de maan heen; een landing bij de zuidpool staat gepland voor 2028.",
+        "fact": "De beroemde foto 'The Blue Marble', van de hele aarde in één beeld, werd gemaakt door de bemanning van Apollo 17 op weg naar de maan.",
+        "img": {
+          "commons": "File:Apollo 17 LM Ascent Stage.jpg"
+        },
+        "wiki": "Taurus–Littrow",
+        "sources": [
+          {
+            "name": "NASA (missiegegevens)",
+            "url": "https://nasa.gov/missions/apollo/apollo-17-mission-details"
+          },
+          {
+            "name": "NASA (terugreis)",
+            "url": "https://www.nasa.gov/feature/50-years-ago-apollo-17-heads-home-to-earth"
+          },
+          {
+            "name": "Wikipedia (Apollo 17)",
+            "url": "https://en.wikipedia.org/wiki/Apollo_17"
+          },
+          {
+            "name": "The Planetary Society (kosten)",
+            "url": "https://www.planetary.org/space-policy/cost-of-apollo"
+          },
+          {
+            "name": "NASA NSSDC (geschrapte missies)",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_18_20.html"
+          },
+          {
+            "name": "NASA (Artemis II)",
+            "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+          }
+        ]
+      },
+      "business": {
+        "title": "LTCM: slimme modellen, te veel geleend geld",
+        "who": "Long-Term Capital Management · hefboom, risico en overmoed",
+        "text": "In februari 1994 begon oud-Salomon-handelaar John Meriwether het hedgefonds Long-Term Capital Management (LTCM), met ruim 1 miljard dollar. In het team zaten Myron Scholes en Robert Merton, die in 1997 de Nobelprijs voor economie kregen. Het fonds verdiende aan kleine prijsverschillen tussen bijna gelijke obligaties, die volgens de modellen vanzelf zouden verdwijnen. Per transactie viel weinig te halen, dus leende LTCM enorm: begin 1998 stond tegenover 4,7 miljard eigen vermogen ruim 124 miljard aan schuld, een hefboom van meer dan 25 keer. Het werkte: ruim 40 procent rendement in 1995 en in 1996. Eind 1997 gaf het fonds zelfs 2,7 miljard dollar terug aan beleggers, zonder de posities kleiner te maken.\n\nIn augustus 1998 stopte Rusland met betalen op zijn schulden. Beleggers vluchtten naar de veiligste obligaties en de prijsverschillen werden groter in plaats van kleiner. LTCM verloor die maand 44 procent en in minder dan vier maanden 4,6 miljard dollar. Op 23 september legden veertien banken, op initiatief van de New Yorkse centrale bank, 3,6 miljard dollar in om een chaotische uitverkoop te voorkomen. De oude eigenaren hielden 10 procent over; begin 2000 werd het fonds opgeheven.",
+        "lesson": "Met veel geleend geld kan één onwaarschijnlijke gebeurtenis alles wegvagen, hoe slim je model ook is. Zorg eerst dat je een slechte periode overleeft: wie niet omvalt, krijgt nog nieuwe kansen.",
+        "img": {
+          "commons": "File:2015 Federal Reserve Bank of New York from west.jpg"
+        },
+        "wiki": "Federal_Reserve_Bank_of_New_York_Building",
+        "sources": [
+          {
+            "name": "Federal Reserve History",
+            "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
+          },
+          {
+            "name": "Wikipedia (Long-Term Capital Management)",
+            "url": "https://en.wikipedia.org/wiki/Long-Term_Capital_Management"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe is een eurobiljet beveiligd tegen namaak?",
+        "text": "Een eurobiljet is niet gemaakt van papier uit hout, maar van puur katoenvezel. Daardoor voelt het stevig en knisperig en gaat het langer mee. Al bij het maken van dat 'papier' komen er twee beveiligingen in: een watermerk, een afbeelding die je tegen het licht ziet doordat het papier daar dikker en dunner is gemaakt, en een veiligheidsdraad, die tegen het licht een donkere lijn met piepkleine letters is.\n\nDaarna wordt er gedrukt, in elf zwaar beveiligde drukkerijen in Europa. Bij diepdruk komt de inkt zo dik op het biljet dat je ribbels voelt aan de randen en bij het grote getal. Het zilveren hologram wordt er met hitte op geperst en toont bij kantelen een portret en het bedrag. Het 'smaragdgroene getal' linksonder verkleurt bij kantelen van groen naar diepblauw. Onder uv-licht lichten delen op, en minuscule letters zijn alleen met een loep te lezen. Een printer of kopieerapparaat kan dat allemaal niet tegelijk namaken.\n\nDat werkt: in 2025 haalden centrale banken zo'n 444.000 valse biljetten uit omloop, ongeveer 14 per miljoen echte. Meer dan de helft was een biljet van 50 euro.",
+        "short": "Katoen met een watermerk en draad erin, voelbare inkt en onderdelen die bij kantelen veranderen: samen te moeilijk om na te maken, en controleren doe je met 'voelen, kijken, kantelen'.",
+        "img": {
+          "commons": "File:EUR 10 2S Hologram.jpg"
+        },
+        "wiki": "Euro_banknotes",
+        "sources": [
+          {
+            "name": "ECB (productie)",
+            "url": "https://www.ecb.europa.eu/euro/intro/production/html/index.en.html"
+          },
+          {
+            "name": "ECB (vals geld 2025)",
+            "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.pr260227~66abdc6895.en.html"
+          },
+          {
+            "name": "DNB",
+            "url": "https://www.dnb.nl/betalen/contant-geld-eurobiljetten-en-euromunten/"
+          },
+          {
+            "name": "Wikipedia (Euro banknotes)",
+            "url": "https://en.wikipedia.org/wiki/Euro_banknotes"
+          }
+        ]
+      },
+      "brief": [
+        "Bij een aardbeving met een kracht van 5,4 tot 5,8 in de Chinese provincie Gansu zijn maandagochtend vroeg (lokale tijd) tientallen mensen om het leven gekomen."
+      ]
+    },
     {
       "date": "2026-12-13",
       "intro": "In België is de regering van premier De Wever gevallen over de begroting, vannacht pieken de Geminiden, en donderdag verhoogt de ECB naar verwachting de rente.",
