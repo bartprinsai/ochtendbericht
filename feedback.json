@@ -675,10 +675,26 @@
     },
     {
       "dag": "2026-12-14",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "De laatste mensen verlaten de maan",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-14",
       "soort": "hoe",
       "rubriek": "Hoe werkt het?",
       "titel": "Hoe is een eurobiljet beveiligd tegen namaak?",
       "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-14",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe is een eurobiljet beveiligd tegen namaak?",
+      "lezer": "Anne",
       "stem": 1
     },
     {
@@ -691,9 +707,57 @@
     },
     {
       "dag": "2026-12-14",
+      "soort": "kort",
+      "rubriek": "Kort gemeld",
+      "titel": "Bij een aardbeving met een kracht van 5,4 tot 5,8 in de Chinese provincie Gansu zijn maandagochtend vroeg (lokale tijd) tientallen mensen om het leven gekomen.",
+      "lezer": "Anne",
+      "stem": -1
+    },
+    {
+      "dag": "2026-12-14",
       "soort": "nieuws",
       "rubriek": "Tech & AI",
       "titel": "OpenAI claimt bewijs van het Riemann-vermoeden, eerste computercontroles slagen",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-15",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Hotelgasten volgen andere gasten, niet het milieu",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-15",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Hotelgasten volgen andere gasten, niet het milieu",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-15",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Rusland stapt uit de Eerste Wereldoorlog",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-15",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe ontstaan eb en vloed?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-15",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe ontstaan eb en vloed?",
       "lezer": "Bart",
       "stem": 1
     }
