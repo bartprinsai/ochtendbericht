@@ -1,6 +1,166 @@
 {
-  "updated": "2026-12-15T06:44:34+01:00",
+  "updated": "2026-12-16T06:38:57+01:00",
   "days": [
+    {
+      "date": "2026-12-16",
+      "intro": "Na jaren getouwtrek ligt de nieuwe box 3 vast: vanaf 2029 betaal je belasting over echte winst op je beleggingen, de Eerste Kamer stemde ook in met het Belastingplan 2027 met een kleinere zelfstandigenaftrek, en morgen maakt de ECB haar rentebesluit bekend.",
+      "today": [],
+      "week": [
+        {
+          "when": "Do 17 dec",
+          "text": "Om 14:15 maakt de Europese Centrale Bank haar laatste rentebesluit van het jaar bekend. Economen rekenen vrijwel unaniem op een verhoging van de depositorente van 2,5 naar 2,75 procent; hypotheek- en spaarrentes kunnen daardoor verder stijgen.",
+          "source": {
+            "name": "De Aandeelhouder",
+            "url": "https://www.deaandeelhouder.nl/nieuws/2026/12/15/beursblik-ecb-zal-rente-hoogstwaarschijnlijk-verhogen/"
+          }
+        },
+        {
+          "when": "Za 19 dec",
+          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
+          }
+        },
+        {
+          "when": "Ma 21 dec",
+          "text": "De kortste dag van het jaar: de zon staat in Nederland maar zo'n 7 tot 8 uur boven de horizon. Daarna worden de dagen weer langer.",
+          "source": {
+            "name": "Rodi Media",
+            "url": "https://www.rodi.nl/zaanstad/nieuws/362192/wanneer-is-de-kortste-dag-"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Nieuwe box 3 is een feit: vanaf 2029 belasting over echte winst",
+          "text": "De Eerste Kamer heeft dinsdag ingestemd met een nieuw stelsel voor de belasting op sparen en beleggen. Vanaf 2029 betaal je in box 3 niet langer over een rendement dat de Belastingdienst veronderstelt, maar over wat je echt verdient. Rente en dividend worden elk jaar belast. Voor aandelen, fondsen en obligaties geldt een vermogenswinstbelasting: je betaalt pas als je verkoopt, over de winst die je dan maakt. Dat geldt ook voor vastgoed. Goud en crypto blijven voorlopig een uitzondering: daar wordt eerst nog elk jaar de waardestijging belast; vanaf 2030 moeten ook die onder de nieuwe regels vallen.\n\nVolgens de plannen van het kabinet gaan de tarieven naar 35,5 procent over de eerste 60.000 euro box 3-inkomen per jaar en 38,5 procent daarboven, met een vrijstelling van 1.800 euro per persoon. In 2027 en 2028 blijft het huidige systeem gelden, waarbij je met tegenbewijs kunt aantonen dat je minder verdiende. Hoe de overstap precies gaat, bijvoorbeeld welke aankoopwaarde voor bestaande beleggingen telt, werkt staatssecretaris Eerenberg nog uit; in het voorjaar volgt een brief. De oppositie vindt het plan te duur en te onzeker: zij stemde tegen.",
+          "why": "Voor jullie ETF's (VUSA en VWRL) betekent het dat er vanaf 2029 pas belasting over koerswinst komt als je verkoopt; dividend blijft elk jaar belast.",
+          "img": {
+            "commons": "File:Binnenhof, Den Haag 2019.jpg"
+          },
+          "wiki": "Senate_(Netherlands)",
+          "sources": [
+            {
+              "name": "Eerste Kamer",
+              "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"
+            },
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2644035-ook-eerste-kamer-steunt-box-3-met-belasting-op-winst-in-plaats-van-rendement"
+            },
+            {
+              "name": "De Zaak (dossier box 3)",
+              "url": "https://www.dezaak.nl/dossier/box-3/"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "Belastingplan 2027 aangenomen: zzp'ers houden minder aftrek over",
+          "text": "Ook het Belastingplan 2027 is dinsdag door de Eerste Kamer gekomen. Daarmee staat vast dat de zelfstandigenaftrek volgend jaar daalt van 1.200 naar 900 euro. De startersaftrek, die nu nog 2.123 euro is, zakt naar 10 euro en verdwijnt daarna. De stakingsaftrek, voor wie zijn bedrijf stopt, gaat van 3.630 naar 908 euro. Een starter met 60.000 euro winst ziet zijn totale aftrek volgens De Zaak dalen van 3.323 naar 910 euro.\n\nIn hetzelfde pakket zit een wet die het voor start-ups en scale-ups fiscaal aantrekkelijker maakt om personeel te belonen met aandelenopties. De senaat nam verder unaniem een motie aan die het kabinet vraagt een betaalbare manier te zoeken om de belastingvrije personeelskorting op producten van de eigen werkgever terug te brengen.",
+          "why": "Reken voor 2027 op een iets hogere belastingaanslag over je winst uit onderneming.",
+          "img": {
+            "commons": "File:Kamer van Koophandel Gouda.JPG"
+          },
+          "wiki": "Tax_and_Customs_Administration",
+          "sources": [
+            {
+              "name": "Eerste Kamer",
+              "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_stemt_voor_pakket"
+            },
+            {
+              "name": "Salaris Vanmorgen",
+              "url": "https://www.salarisvanmorgen.nl/2026/12/15/eerste-kamer-stemt-in-met-pakket-belastingplan-2027-motie-behoud-personeelskorting-aangenomen/"
+            },
+            {
+              "name": "De Zaak",
+              "url": "https://www.dezaak.nl/financien/belastingen/prinsjesdag-wat-verandert-er-voor-ondernemers/"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1773,
+        "title": "Boston gooit de thee in zee",
+        "text": "Op de avond van 16 december 1773 klommen in Boston tientallen mannen, deels verkleed als Mohawk-indianen, aan boord van de schepen Dartmouth, Eleanor en Beaver. Ze kieperden 342 kisten thee in de haven: zo'n 42.000 kilo, destijds 9.659 pond waard, omgerekend ongeveer 1,7 miljoen dollar nu. Eerder die dag waren 5.000 à 7.000 mensen samengekomen in het Old South Meeting House, op een stad van zo'n 16.000 inwoners. Gouverneur Thomas Hutchinson had geweigerd de schepen zonder te lossen te laten vertrekken.\n\nDe aanleiding was de Tea Act van mei 1773. De Britse Oost-Indische Compagnie zat in de problemen: haar pakhuizen lagen vol onverkochte thee en de hongersnood in Bengalen had haar inkomsten gedrukt. Londen liet de Compagnie daarom rechtstreeks aan Amerika verkopen, zonder tussenhandel. Legale thee werd daardoor goedkoper (2 shilling per pond, net onder de 2 shilling en 1 penny van gesmokkelde, vaak Nederlandse thee), maar de omstreden invoerheffing van 3 pence per pond bleef. Premier Lord North wilde zo de Compagnie redden én het recht van het parlement om de koloniën te belasten overeind houden. Voor de kolonisten, en voor de smokkelaars, was dat precies het probleem: geen belasting zonder vertegenwoordiging.\n\nLonden sloeg hard terug. In 1774 sloot de Boston Port Act de haven tot de thee was betaald, en andere wetten beperkten het zelfbestuur van Massachusetts. Dat dreef de koloniën naar elkaar toe: in september 1774 kwam het Eerste Continentale Congres bijeen, en op 19 april 1775 begon bij Lexington en Concord de oorlog die tot de Amerikaanse onafhankelijkheid leidde.",
+        "now": "'Tea Party' werd een begrip voor belastingprotest: in 2009 noemde een Amerikaanse protestbeweging tegen overheidsuitgaven zich ernaar. In Boston liggen nagebouwde schepen met een museum.",
+        "fact": "Benjamin Franklin, toch een voorvechter van de koloniën, vond dat Boston de Oost-Indische Compagnie de vernietigde thee moest vergoeden.",
+        "place": {
+          "name": "Boston, Verenigde Staten",
+          "lat": 42.353,
+          "lon": -71.052,
+          "span": 0.5
+        },
+        "img": {
+          "commons": "File:Destruction of tea at Boston Harbor LCCN91795889.jpg"
+        },
+        "wiki": "Boston_Tea_Party",
+        "sources": [
+          {
+            "name": "Wikipedia (Boston Tea Party)",
+            "url": "https://www.wikiwand.com/en/Boston_Tea_Party"
+          },
+          {
+            "name": "History.com",
+            "url": "https://www.history.com/this-day-in-history/december-16/the-boston-tea-party"
+          },
+          {
+            "name": "World History Encyclopedia",
+            "url": "https://www.worldhistory.org/Boston_Tea_Party/"
+          }
+        ]
+      },
+      "business": {
+        "title": "Lego bijna failliet door te veel nieuwe ideeën",
+        "who": "Lego en Jørgen Vig Knudstorp · groeien, focus en complexiteit",
+        "text": "Rond 2000 probeerde Lego te groeien met van alles tegelijk: pretparken, nieuwe productlijnen en steeds meer speciale steentjes. Het aantal verschillende onderdelen liep op tot zo'n 12.900. Het pakte slecht uit. In 2003 daalde de omzet met 26 procent en leed Lego 935 miljoen Deense kronen verlies; in 2004 werd dat 1,9 miljard kronen (zo'n 255 miljoen euro), en de schulden liepen op tot meer dan 800 miljoen dollar.\n\nDe 35-jarige Jørgen Vig Knudstorp werd in 2004 de eerste topman van buiten de familie. Hij snoeide hard: het aantal onderdelen ging ruwweg door de helft, ruim duizend banen verdwenen en de vier Legoland-parken gingen in 2005 voor 375 miljoen euro voor 70 procent naar investeerder Blackstone en Merlin Entertainments. Lego richtte zich weer op de kern: bouwstenen. Al in 2005 maakte het weer winst, al kwam bijna de helft daarvan uit verkochte bezittingen. In 2025 zette Lego 83,5 miljard kronen om, met 16,7 miljard kronen nettowinst.",
+        "lesson": "Groei door steeds meer producten en zijsporen voelt als vooruitgang, maar vreet geld en aandacht. Kijk regelmatig welk aanbod echt winst oplevert en durf de rest te schrappen.",
+        "img": {
+          "commons": "File:Pile of light gray LEGO bricks at a LEGO store.jpg"
+        },
+        "wiki": "Lego",
+        "sources": [
+          {
+            "name": "RTÉ (2005)",
+            "url": "https://www.rte.ie/news/business/2005/0713/65393-lego-business/"
+          },
+          {
+            "name": "History for Operators",
+            "url": "https://historyforoperators.substack.com/p/the-lego-turnaround"
+          },
+          {
+            "name": "Exponenta (op basis van jaarverslagen)",
+            "url": "https://exponenta.marketing/en/blog/lego-2004-loss-and-comeback/"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe kookt een inductieplaat zonder zelf heet te worden?",
+        "text": "Onder de glazen plaat van een inductiekookplaat ligt een spoel: een opgerold koperdraad. Daar loopt een wisselstroom doorheen die zo'n 25.000 tot 50.000 keer per seconde van richting verandert. Daardoor ontstaat een snel wisselend magnetisch veld vlak boven de plaat.\n\nZet je er een pan met een ijzerhoudende bodem op, dan wekt dat veld in de bodem zelf kleine elektrische stroompjes op. Het metaal biedt weerstand tegen die stroompjes en wordt daardoor heet: de pan is dus zelf het verwarmingselement. Het glas wordt alleen warm doordat de hete pan erop staat. Een aluminium of koperen pan zonder speciale bodem werkt niet. Handige test: blijft een magneet aan de bodem plakken, dan is de pan geschikt.\n\nOmdat de warmte direct in de pan ontstaat, gaat er weinig verloren. Bij inductie komt zo'n 75 tot 85 procent van de energie in het eten terecht, bij een gewone elektrische kookplaat iets minder en bij gas maar 30 tot 45 procent; de rest verdwijnt in de lucht rond de pan.",
+        "short": "Een snel wisselend magnetisch veld laat stroompjes in de bodem van de pan lopen, zodat de pan zichzelf opwarmt in plaats van de plaat.",
+        "img": {
+          "commons": "File:Induction Cooktop Rolling Boil.jpg"
+        },
+        "wiki": "Induction_cooking",
+        "sources": [
+          {
+            "name": "PBS NOVA",
+            "url": "https://www.pbs.org/wgbh/nova/article/how-induction-stoves-work/"
+          },
+          {
+            "name": "Energy Star",
+            "url": "https://www.energystar.gov/about/2021_residential_induction_cooking_tops"
+          },
+          {
+            "name": "Wikipedia (Induction cooking)",
+            "url": "https://en.wikipedia.org/wiki/Induction_cooking"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-15",
       "intro": "De nieuwe eurobiljetten krijgen vogels en rivieren, vanmiddag stemt de Eerste Kamer over het Belastingplan 2027 met een veel kleinere startersaftrek en zelfstandigenaftrek, en donderdag verhoogt de ECB naar verwachting de rente.",
@@ -2137,118 +2297,6 @@
         ]
       },
       "brief": []
-    },
-    {
-      "date": "2026-12-02",
-      "intro": "Beleggingslegende Warren Buffett is op 96-jarige leeftijd overleden, en een groot Zweeds onderzoek laat zien dat matige drinkers langer leven, al bewijst dat weinig.",
-      "today": [],
-      "items": [
-        {
-          "topic": "Economie & geld",
-          "title": "Warren Buffett (96) overleden",
-          "text": "Warren Buffett, die Berkshire Hathaway uitbouwde tot een van de grootste bedrijven ter wereld, is dinsdag op 96-jarige leeftijd overleden. Dat maakte Berkshire bekend. Buffett had de dagelijkse leiding al aan Greg Abel overgedragen en trad in september af als voorzitter; zijn zoon Howard Buffett leidt nu de raad van bestuur. Het concern bezit onder meer Duracell en Dairy Queen en heeft grote belangen in Coca-Cola en Apple.",
-          "why": "De opvolging was al geregeld, dus voor beleggers in Berkshire verandert er bestuurlijk weinig.",
-          "sources": [
-            {
-              "name": "NOS",
-              "url": "https://nos.nl/artikel/2641897-bekende-amerikaanse-investeerder-en-filantroop-warren-buffett-96-overleden"
-            },
-            {
-              "name": "Business Wire (Berkshire Hathaway)",
-              "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
-            }
-          ],
-          "img": {
-            "commons": "File:Berkshire Hathaway Annual Meeting 2025.jpg"
-          },
-          "wiki": "Berkshire_Hathaway"
-        },
-        {
-          "topic": "Wetenschap & gezondheid",
-          "title": "Groot Zweeds onderzoek: matige drinkers leven langer, maar dat bewijst weinig",
-          "text": "Onderzoekers van het Karolinska Institutet en de Universiteit van Uppsala volgden ruim 81.000 Zweden van middelbare leeftijd 28 jaar lang. Wie per week 25 tot 200 gram alcohol dronk (grofweg 2,5 tot 20 Nederlandse glazen), overleed ongeveer een vijfde minder vaak dan lichte drinkers. Mensen die nooit dronken, overleden juist minder vaak aan hart- en vaatziekten en aan kanker, en zware drinkers kregen bijna drie keer zo vaak een dodelijke leverziekte. Het onderzoek toont alleen een verband aan en geen oorzaak; andere typen onderzoek vinden meestal geen gezondheidswinst van matig drinken.",
-          "why": "Het advies van de Gezondheidsraad blijft: liever niet drinken, en anders hooguit één glas per dag.",
-          "img": {
-            "commons": "File:Common alcoholic beverages.jpg"
-          },
-          "wiki": "Alcoholic_drink",
-          "sources": [
-            {
-              "name": "Welingelichte Kringen",
-              "url": "https://welingelichtekringen.nl/gezondheid/alcohol-drinkadvies-mannen-sterfte"
-            }
-          ]
-        }
-      ],
-      "brief": [],
-      "history": {
-        "year": 1942,
-        "title": "Eerste kettingreactie: het begin van het atoomtijdperk",
-        "text": "Op 2 december 1942 om 15:25 uur lokale tijd bracht een team onder leiding van de Italiaanse natuurkundige Enrico Fermi voor het eerst een kernreactie gecontroleerd op gang. Dat gebeurde in een squashzaal onder de tribune van het Stagg Field-stadion van de Universiteit van Chicago. De reactor, Chicago Pile-1, was een stapel van ruim 350 ton grafiet met daarin zo'n 50 ton uranium en uraniumoxide. Er was geen koeling en geen afscherming. De reactie kwam op gang doordat een natuurkundige de laatste regelstaaf van cadmium centimeter voor centimeter uit de stapel trok. Hij draaide ruim vier minuten op een vermogen van een halve watt; 49 mensen keken toe.\n\nDe proef was onderdeel van het Manhattanproject, dat uiteindelijk ongeveer 2 miljard dollar kostte en op zijn hoogtepunt zo'n 130.000 mensen werk gaf. De drijfveer was angst: de Amerikanen dachten dat nazi-Duitsland al ver was met een atoombom.\n\nDie angst bleek ongegrond. Het Duitse kernprogramma rond Werner Heisenberg kreeg weinig geld en prioriteit. In maart 1945 probeerden de Duitsers in een kelder in Haigerloch hun eigen reactor op gang te krijgen, maar die werd nooit kritisch. Tweeënhalf jaar na de proef in Chicago vielen de Amerikaanse bommen op Hiroshima en Nagasaki.",
-        "sources": [
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
-          }
-        ],
-        "now": "Elke kerncentrale werkt nog steeds volgens hetzelfde principe als die stapel grafiet in Chicago, ook de centrale in Borssele.",
-        "fact": "Het geslaagde experiment werd in code doorgebeld: 'De Italiaanse zeevaarder is in de Nieuwe Wereld geland.'",
-        "place": {
-          "name": "Chicago, Verenigde Staten",
-          "lat": 41.7925,
-          "lon": -87.601,
-          "span": 0.6
-        },
-        "wiki": "Chicago_Pile-1",
-        "img": {
-          "commons": "File:Time, 3-22 p.m, December 2, 1942. Place, Racquets Court under West Stands of Stagg Field, University of Chicago.... - NARA - 542144.tif"
-        }
-      },
-      "business": {
-        "title": "Buffett en de snoepwinkel van 25 miljoen",
-        "who": "Warren Buffett · See's Candies",
-        "text": "In 1972 wilde Warren Buffett het Californische snoepbedrijf See's Candies kopen. Het bedrijf verkocht zo'n 16 miljoen pond chocolade per jaar, had 30 miljoen dollar omzet en minder dan 5 miljoen winst voor belasting. De familie vroeg 30 miljoen dollar; Buffett wilde niet verder dan 25 miljoen. Bijna ging de deal daardoor niet door. Uiteindelijk ging de familie akkoord met 25 miljoen.\n\nHet werd een van zijn beste aankopen ooit. See's groeide nauwelijks in volume, maar kon zijn prijzen elk jaar iets verhogen, gemiddeld net boven de inflatie, zonder klanten te verliezen. Mensen kochten See's als cadeau en wilden geen goedkoper merk. Er hoefde bovendien weinig geld terug in het bedrijf. In 2019 zei Buffett dat de investering van 25 miljoen al ruim 2 miljard dollar winst voor belasting had opgeleverd. Dat geld gebruikte hij om andere bedrijven te kopen.",
-        "lesson": "Een merk waar klanten aan gehecht zijn, kan zijn prijs verhogen zonder klanten te verliezen. Dat is meer waard dan snelle groei. En wie te krenterig onderhandelt over een topbedrijf, loopt het mis.",
-        "sources": [
-          {
-            "name": "Business Insider",
-            "url": "https://www.businessinsider.in/stock-market/news/warren-buffettaposs-dream-business-is-a-little-chocolate-maker-thataposs-generated-a-8000-return-for-him-here-are-5-reasons-why-he-loves-seeaposs-candies-/slidelist/96400299.cms"
-          },
-          {
-            "name": "Morningstar",
-            "url": "https://www.morningstar.com/columns/rekenthaler-report/not-all-great-stocks-are-hares"
-          }
-        ],
-        "wiki": "See's_Candies",
-        "img": {
-          "commons": "File:See's Candies headquarters - December 2025 - Sarah Stierch 01.jpg"
-        }
-      },
-      "howto": {
-        "title": "Hoe weet je telefoon waar je bent?",
-        "text": "Rond de aarde draaien ruim dertig GPS-satellieten, op ongeveer 20.000 kilometer hoogte. Elke satelliet heeft een atoomklok aan boord en zendt steeds hetzelfde bericht uit: ik ben hier, en het is nu precies zo laat.\n\nJe telefoon vangt die signalen op en kijkt hoe lang ze onderweg waren. Het signaal reist met de lichtsnelheid, dus uit die paar honderdsten van een seconde volgt de afstand tot elke satelliet. Met drie afstanden weet je telefoon in principe waar je bent. Er is een vierde satelliet nodig, omdat de klok in je telefoon lang niet zo nauwkeurig is als een atoomklok.\n\nEr speelt nog iets mee: door Einsteins relativiteitstheorie lopen de klokken in de satellieten elke dag zo'n 38 miljoenste seconde voor. Dat klinkt als niets, maar zonder correctie zou je plaats er elke dag ongeveer 11 kilometer verder naast zitten.",
-        "short": "Je telefoon rekent uit hoe lang tijdsignalen van satellieten onderweg zijn en bepaalt zo tot op een paar meter waar je staat.",
-        "img": {
-          "commons": "File:GPS Satellite NASA art-iif.jpg"
-        },
-        "wiki": "Global_Positioning_System",
-        "sources": [
-          {
-            "name": "Wikipedia: GPS",
-            "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
-          },
-          {
-            "name": "Wikipedia: foutenanalyse GPS",
-            "url": "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"
-          }
-        ]
-      },
-      "week": [
-        {
-          "when": "Za 5 dec",
-          "text": "Sinterklaasavond (pakjesavond)."
-        }
-      ]
     }
   ]
 }
