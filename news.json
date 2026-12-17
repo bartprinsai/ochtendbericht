@@ -1,6 +1,235 @@
 {
-  "updated": "2026-12-16T06:38:57+01:00",
+  "updated": "2026-12-17T06:40:31+01:00",
   "days": [
+    {
+      "date": "2026-12-17",
+      "intro": "Boodschappen werden in Nederland flink harder duurder dan in de buurlanden, ING verwacht dat huizenprijzen in 2027 nauwelijks nog stijgen, en vanmiddag om 14:15 maakt de ECB haar rentebesluit bekend.",
+      "today": [
+        {
+          "time": "14:15",
+          "text": "De Europese Centrale Bank maakt haar laatste rentebesluit van het jaar bekend; alle 73 economen in een Reuters-peiling rekenen op een verhoging van de depositorente van 2,50 naar 2,75 procent.",
+          "source": {
+            "name": "Raisin",
+            "url": "https://www.raisin.com/nl-nl/nieuws/ecb-renteverwachting-17-december-2026/"
+          }
+        },
+        {
+          "time": "Hele dag",
+          "text": "Fortnite: vandaag begint Winterfest 2026 (met de update v44.10), dat duurt tot 8 januari.",
+          "source": {
+            "name": "Beebom",
+            "url": "https://beebom.com/fortnite-winterfest-2026-start-date/"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Vr 18 dec",
+          "text": "Verlichte tractoroptocht door Stede Broec, Enkhuizen en Drechterland.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/nieuws_enkhuizen/verlichte-tractoroptocht-op-18-december-door-stede-broec-enkhuizen-en-drechterland/"
+          }
+        },
+        {
+          "when": "Za 19 dec",
+          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
+          }
+        },
+        {
+          "when": "Ma 21 dec",
+          "text": "De kortste dag van het jaar: de zon staat in Nederland maar zo'n 7 tot 8 uur boven de horizon. Daarna worden de dagen weer langer.",
+          "source": {
+            "name": "Rodi Media",
+            "url": "https://www.rodi.nl/zaanstad/nieuws/362192/wanneer-is-de-kortste-dag-"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Wereld",
+          "title": "EU en India tekenen groot handelsakkoord",
+          "text": "De Europese Unie en India hebben woensdag in Brussel een vrijhandelsakkoord ondertekend. De onderhandelingen begonnen al in 2007. Samen tellen de EU en India bijna 2 miljard inwoners en zijn ze goed voor ongeveer een kwart van de wereldeconomie; onderling handelen ze nu al voor ruim 180 miljard euro per jaar.\n\nVolgens de Europese Commissie verdwijnen of dalen 90 procent van de invoerheffingen, wat Europese exporteurs zo'n 4 miljard euro per jaar scheelt. India verlaagt bijvoorbeeld de heffing op Europese auto's van tot 110 procent naar 10 procent (voor maximaal 250.000 auto's per jaar) en op wijn van 150 naar 20 à 30 procent. De EU schrapt de heffing op ongeveer 93 procent van wat India hierheen verkoopt; gevoelige landbouwproducten zoals rundvlees, suiker en rijst blijven beschermd. Het Europees Parlement moet nog instemmen en India moet het akkoord zelf goedkeuren. De afspraken kunnen in 2027 ingaan.",
+          "why": "Voor bedrijven die naar India exporteren of daar inkopen, worden zaken doen met dat land straks goedkoper en makkelijker.",
+          "img": {
+            "commons": "File:Jawaharlal Nehru Trust Port.jpg"
+          },
+          "wiki": "Jawaharlal_Nehru_Port",
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+            },
+            {
+              "name": "Europese Commissie",
+              "url": "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "Boodschappen hier veel harder duurder geworden dan in buurlanden",
+          "text": "Boodschappen werden in Nederland tussen 2021 en 2025 bijna 34 procent duurder. Dat is flink meer dan in Duitsland (24,6 procent), België (bijna 24 procent) en Frankrijk (ruim 19 procent). Dat blijkt uit onderzoek van toezichthouder ACM naar de prijzen van zo'n 200.000 producten, inclusief btw en kortingen. Frisdrank steeg met 46 procent het hardst, gevolgd door snoep, snacks en ijs (38 procent) en zuivel en eieren (38 procent). Gemiddeld zijn boodschappen hier nu 10 procent duurder dan in Duitsland en 2 procent duurder dan in Frankrijk, maar 8 procent goedkoper dan in België.\n\nVolgens de ACM komt de stijging vooral door hogere belastingen en hogere loon- en energiekosten, niet door grotere winsten van supermarkten. Bij A-merken werkt de concurrentie wel slechter: daar stegen de marges van supermarkten, terwijl die op huismerken daalden. Ook lijken fabrikanten supermarkten te belemmeren om goedkoper in het buitenland in te kopen. De ACM wil dat supermarkten bij aanbiedingen duidelijker de prijs per stuk na korting tonen, en begint twee vervolgonderzoeken.",
+          "why": "Wie wil besparen, kan het beste naar huismerken kijken: een A-merk in de aanbieding is volgens de ACM soms nog duurder dan een huismerk zonder korting.",
+          "img": {
+            "commons": "File:Price comparisons of supermarkets, Hillegersberg, Rotterdam (2023).jpg"
+          },
+          "wiki": "Supermarket",
+          "sources": [
+            {
+              "name": "ACM",
+              "url": "https://www.acm.nl/nl/node/28855"
+            },
+            {
+              "name": "Nieuws.nl (ANP)",
+              "url": "https://nieuws.nl/economie/supermarktprijzen-in-nederland-sterker-gestegen-dan-in-buurlanden"
+            },
+            {
+              "name": "Nieuwe Oogst",
+              "url": "https://www.nieuweoogst.nl/nieuws/2026/12/16/supermarktprijzen-stijgen-hier-harder-dan-in-buurlanden"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "ING: huizenprijzen stijgen in 2027 nauwelijks nog",
+          "text": "De woningmarkt wordt volgend jaar iets minder krap. ING verwacht dat een koophuis eind 2027 gemiddeld maar zo'n 1 procent meer kost dan eind 2026, en dat er 4 procent minder bestaande woningen worden verkocht: ongeveer 233.000. Een belangrijke reden is de vergrijzing. In 2025 kwamen al zo'n 60.000 koopwoningen vrij doordat 65-plussers naar een huurhuis verhuisden of overleden, en het aantal vrijgekomen huizen van 75-plussers steeg tussen 2019 en 2025 met 40 procent. Daarnaast worden er meer nieuwbouwwoningen opgeleverd, waarna kopers hun oude huis te koop zetten. Beleggers verkopen dit jaar naar schatting zo'n 35.000 voormalige huurhuizen; volgend jaar worden dat er minder.\n\nTegelijk kunnen huishoudens in 2027 bij een gelijk inkomen ongeveer 2 procent meer lenen, door loonstijgingen en ruimere leennormen van het Nibud. Dat houdt de prijzen overeind. Hoge prijzen, de gestegen hypotheekrente en onrust in de wereld maken kopers wel voorzichtiger.",
+          "why": "Wie in 2027 een huis wil kopen, krijgt waarschijnlijk wat meer keuze, maar moet niet op een prijsdaling rekenen; voor jullie eigen woning betekent het een vrijwel gelijkblijvende waarde.",
+          "img": {
+            "commons": "File:Tuinstraat 45-53, Alkmaar.JPG"
+          },
+          "wiki": "Terraced_house",
+          "sources": [
+            {
+              "name": "InFinance",
+              "url": "https://infinance.nl/artikel/huizenprijzen-vrijwel-stabiel-in-2027-woningverkopen-dalen/"
+            },
+            {
+              "name": "Vastgoedjournaal",
+              "url": "https://vastgoedjournaal.nl/news/75392/ing-huizenprijzen-in-2027-vrijwel-stabiel-woningmarkt-minder-krap"
+            },
+            {
+              "name": "NL Times",
+              "url": "https://nltimes.nl/2026/12/16/dutch-housing-market-cool-next-year-housing-stock-increases-ing"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "OpenAI zegt ook het vermoeden van Beal te hebben bewezen",
+          "text": "Een nog niet uitgebracht AI-model van OpenAI heeft volgens het bedrijf het vermoeden van Beal bewezen: een getallenprobleem dat de Amerikaanse bankier en amateurwiskundige Andrew Beal in 1993 opstelde. Het gaat over sommen van machten van hele getallen, zoals A³ + B⁴ = C⁵. Volgens het vermoeden hebben A, B en C bij zo'n oplossing altijd een gemeenschappelijke deler. Klopt het bewijs, dan volgt daaruit ook de beroemde laatste stelling van Fermat. Op een bewijs staat een prijs van 1 miljoen dollar van de American Mathematical Society, maar die gaat pas naar een bewijs dat door vakgenoten is beoordeeld en gepubliceerd.\n\nMIT-wiskundige Andrew Sutherland liet de computerversie van het bewijs nakijken door het programma Lean, dat elke redeneerstap controleert: die doorstond alle tests. Die versie gebruikt volgens OpenAI wel een andere redenering dan het artikel, en of ze precies bewijst wat het artikel beweert, is daarmee nog niet zeker. Het is de zoveelste grote wiskundeclaim van AI-bedrijven in korte tijd, na onder meer het abc-vermoeden en de Riemann-hypothese.",
+          "why": "AI wordt in hoog tempo beter in echt nieuw denkwerk, niet alleen in teksten en code.",
+          "img": {
+            "commons": "File:Pioneer Building, San Francisco (2019) -1.jpg"
+          },
+          "wiki": "OpenAI",
+          "sources": [
+            {
+              "name": "CP24 (AFP)",
+              "url": "https://www.cp24.com/news/world/2026/12/16/openai-says-it-has-solved-another-million-dollar-math-problem/"
+            },
+            {
+              "name": "The AI Rankings",
+              "url": "https://theairankings.com/daily/2026-12-16/"
+            },
+            {
+              "name": "Notebookcheck",
+              "url": "https://notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1903,
+        "title": "De gebroeders Wright vliegen 12 seconden",
+        "text": "Op 17 december 1903 om 10:35 uur vloog bij Kill Devil Hills, vlak bij Kitty Hawk in North Carolina, voor het eerst een bestuurbaar vliegtuig met motor en piloot op eigen kracht. Orville Wright stuurde, zijn broer Wilbur rende ernaast. De vlucht duurde 12 seconden en ging 37 meter ver, op hooguit 3 meter hoogte. Er stond een harde tegenwind van zo'n 43 kilometer per uur: door de lucht ging het toestel 55 km/u, over de grond maar 11 km/u. Vijf omstanders zagen het gebeuren.\n\nDe broers, fietsenmakers uit Dayton (Ohio), vlogen die ochtend om de beurt. De vierde vlucht, met Wilbur aan het roer, duurde 59 seconden en haalde 260 meter. Daarna greep een windvlaag het toestel, dat over de kop sloeg en zo beschadigd raakte dat het nooit meer vloog. De Flyer had een spanwijdte van ruim 12 meter. De motor van 12 pk en 82 kilo was in zes weken gebouwd door hun monteur Charlie Taylor, naar schetsen in plaats van bouwtekeningen.\n\nHun bekendste concurrent, Samuel Langley van het Smithsonian, had ruim 50.000 dollar overheidsgeld gekregen. Zijn Aerodrome werd in oktober en op 8 december 1903 vanaf een woonboot gelanceerd en stortte beide keren in de rivier de Potomac. Negen dagen na die tweede mislukking vlogen de Wrights, met een veel kleiner budget.",
+        "now": "Orville restaureerde het wrak; het hing tot 1948 in het Science Museum in Londen en staat sindsdien in het Smithsonian in Washington. Elk vliegtuig wordt nog altijd bestuurd langs dezelfde drie assen die de Wrights uitwerkten: omhoog en omlaag, kantelen en draaien.",
+        "fact": "Om de mannen van het nabije reddingsstation te waarschuwen dat ze gingen vliegen, lieten de broers een laken wapperen; een van die mannen, John Daniels, maakte de beroemde foto.",
+        "place": {
+          "name": "Kill Devil Hills, Verenigde Staten",
+          "lat": 36.014,
+          "lon": -75.668,
+          "span": 0.5
+        },
+        "img": {
+          "commons": "File:First flight2.jpg"
+        },
+        "wiki": "Wright_Flyer",
+        "sources": [
+          {
+            "name": "National Park Service",
+            "url": "https://www.nps.gov/articles/firstflight.htm"
+          },
+          {
+            "name": "NASA",
+            "url": "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/"
+          },
+          {
+            "name": "Wright Brothers Aeroplane Company (motor)",
+            "url": "https://wright-brothers.org/Information_Desk/Just_the_Facts/Engines_&_Props/1903_Engine.htm"
+          },
+          {
+            "name": "National Museum of the US Air Force (Langley)",
+            "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197544/the-aerodrome-samuel-pierpont-langley/"
+          }
+        ]
+      },
+      "business": {
+        "title": "Albert Heijn begon een prijzenoorlog die alleen hij kon volhouden",
+        "who": "Albert Heijn en de supermarktoorlog van 2003 · prijzen en concurreren op prijs",
+        "text": "Op 20 oktober 2003 verlaagde Albert Heijn de prijs van 1.000 producten blijvend met zo'n 10 procent. De marktleider had een duur imago: maar 9 procent van de klanten zag AH als goedkoop. C1000, Super de Boer, Dirk en Plus moesten wel volgen. In negen rondes werden bijna 6.000 AH-producten goedkoper, de prijzen van levensmiddelen daalden zo'n 5 procent en supermarkten liepen samen naar schatting 1,7 miljard euro per jaar mis.\n\nAlbert Heijn was het grootst en bleef volgens het jaarverslag van moederbedrijf Ahold winstgevend. Het marktaandeel steeg van 26,7 naar 28,1 procent en het aandeel klanten dat AH goedkoop vond van 9 naar 29 procent. Kleinere ketens kwamen klem te zitten: Laurus verkocht in 2006 Edah en Konmar, en in 2009 nam Jumbo het overgebleven Super de Boer over voor 552 miljoen euro. Deze week concludeerde de ACM dat Albert Heijn nog altijd marktleider is, met een groeiend aandeel.",
+        "lesson": "Een prijzenoorlog win je alleen als je hem langer kunt volhouden dan je concurrent. Ben je kleiner, ga dan niet mee omlaag, maar concurreer op iets anders dan de laagste prijs.",
+        "img": {
+          "commons": "File:Albert Heijn België Lier 01.JPG"
+        },
+        "wiki": "Albert_Heijn",
+        "sources": [
+          {
+            "name": "ESB (Erasmus Food Management Institute, 2005)",
+            "url": "https://esb.nu/prijsoorlog-en-prijsbeleving/"
+          },
+          {
+            "name": "Allesupermarkten",
+            "url": "https://www.allesupermarkten.com/informatie/de-supermarktoorlog/"
+          },
+          {
+            "name": "Wikipedia (Super de Boer)",
+            "url": "https://en.wikipedia.org/wiki/Super_de_Boer"
+          },
+          {
+            "name": "Nieuwe Oogst (ACM-onderzoek)",
+            "url": "https://www.nieuweoogst.nl/nieuws/2026/12/16/supermarktprijzen-stijgen-hier-harder-dan-in-buurlanden"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Waarom krijg je in de winter vaker een schok van een deurklink?",
+        "text": "Als twee materialen langs elkaar wrijven, bijvoorbeeld je schoenzolen over vloerbedekking of een trui over je haar, springen er piepkleine elektrische deeltjes (elektronen) van het ene materiaal naar het andere. Je lichaam raakt zo elektrisch geladen. Normaal lekt die lading ongemerkt weg via een dun laagje vocht dat in vochtige lucht op alles ligt. In de winter lukt dat veel slechter: koude buitenlucht bevat weinig water, en als je die binnen opwarmt, kan de luchtvochtigheid zakken tot onder de 10 procent.\n\nDan bouwt de lading zich op tot duizenden volt. Op een vinylvloer is bij 20 procent luchtvochtigheid zo'n 12.000 volt gemeten, bij 80 procent maar 250 volt. Op vloerbedekking kan het oplopen tot 20.000 volt of meer. Raak je iets van metaal aan, dan springt de lading in één keer over als vonkje. Pas boven ongeveer 3.000 volt voel je dat.\n\nGevaarlijk is het niet. De spanning is hoog, maar de stroom duurt minder dan een miljoenste seconde en de hoeveelheid energie is heel klein. Het prikt alleen in de zenuwen van je huid.",
+        "short": "Droge winterlucht laat de lading die je door wrijving opbouwt niet weglekken, dus springt die met een vonkje over zodra je metaal aanraakt.",
+        "img": {
+          "commons": "File:Balloons (static electricity).png"
+        },
+        "wiki": "Static_electricity",
+        "sources": [
+          {
+            "name": "McGill Office for Science and Society",
+            "url": "https://www.mcgill.ca/oss/article/environment-general-science/how-can-i-stop-getting-static-shocks"
+          },
+          {
+            "name": "Biology Insights",
+            "url": "https://biologyinsights.com/how-many-volts-is-a-static-shock/"
+          },
+          {
+            "name": "Live Science",
+            "url": "https://livescience.com/4077-shocking-truth-static-electricity.html"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-16",
       "intro": "Na jaren getouwtrek ligt de nieuwe box 3 vast: vanaf 2029 betaal je belasting over echte winst op je beleggingen, de Eerste Kamer stemde ook in met het Belastingplan 2027 met een kleinere zelfstandigenaftrek, en morgen maakt de ECB haar rentebesluit bekend.",
@@ -2132,167 +2361,6 @@
           {
             "name": "arXiv (Gidney, 2025)",
             "url": "https://arxiv.org/abs/2505.15917"
-          }
-        ]
-      },
-      "brief": []
-    },
-    {
-      "date": "2026-12-03",
-      "intro": "Het Nederlandse bedrijf Icecat sleept OpenAI voor 155 miljoen euro voor de rechter, klantgegevens van HEMA en Hornbach zijn gelekt, en voor zzp'ers is vandaag de laatste dag om per 1 januari de KOR aan te vragen.",
-      "today": [
-        {
-          "time": "Hele dag",
-          "text": "Laatste dag om je aan te melden voor de kleineondernemersregeling (KOR) per 1 januari 2027: de aanvraag moet minstens 4 weken vooraf binnen zijn bij de Belastingdienst, anders kan het pas per het volgende kwartaal.",
-          "source": {
-            "name": "Belastingdienst",
-            "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/aanmelden-kor"
-          }
-        }
-      ],
-      "week": [
-        {
-          "when": "Za 5 dec",
-          "text": "Sinterklaasavond (pakjesavond)."
-        },
-        {
-          "when": "Za 5 dec",
-          "text": "Fortnite: Chapter 7 en het Treasure Hunters-seizoen eindigen met een live-evenement; Chapter 8 begint naar verwachting dezelfde dag. Ook de OG Pass loopt dan af.",
-          "source": {
-            "name": "Beebom",
-            "url": "https://beebom.com/fortnite-og-pass-ends-this-december-next-era-planned-for-2027/"
-          }
-        }
-      ],
-      "items": [
-        {
-          "topic": "Tech & AI",
-          "title": "Nederlands bedrijf eist 155 miljoen van OpenAI",
-          "text": "Het Amsterdamse Icecat, dat productinformatie van fabrikanten verzamelt en in licentie geeft aan webwinkels als Bol en Amazon, is als eerste Nederlandse bedrijf een rechtszaak begonnen tegen OpenAI. Volgens Icecat heeft OpenAI zijn productdata zonder licentie gebruikt om ChatGPT te trainen, deels zelfs van achter een beveiliging, en geeft ChatGPT nu gedetailleerde productspecificaties weer. Icecat eist ongeveer 155 miljoen euro, gebaseerd op gemiste licentie-inkomsten over vier jaar. OpenAI is het oneens met de claims en zegt zich aan de wet te hebben gehouden.",
-          "why": "De zaak kan bepalen of AI-bedrijven moeten betalen voor databases en teksten die ondernemers online zetten.",
-          "img": {
-            "commons": "File:Pioneer Building, San Francisco (2019) -1.jpg"
-          },
-          "wiki": "OpenAI",
-          "sources": [
-            {
-              "name": "NOS",
-              "url": "https://nos.nl/artikel/2641948-voor-het-eerst-sleept-nederlands-bedrijf-openai-voor-rechter-eist-155-miljoen"
-            },
-            {
-              "name": "NL Times",
-              "url": "https://nltimes.nl/2026/12/02/amsterdam-based-icecat-sues-openai-155-million-euros-chatgpt-training-data"
-            }
-          ]
-        },
-        {
-          "topic": "Tech & AI",
-          "title": "Klantgegevens HEMA en Hornbach gelekt na hack",
-          "text": "Bij het Amerikaanse Bazaarvoice, dat voor webwinkels reviewverzoeken verstuurt, is een server gehackt. Daarbij zijn gegevens van klanten van onder meer HEMA en Hornbach buitgemaakt: namen, e-mailadressen, woonplaatsen, bestelnummers, besteldata en betaalde bedragen. Bij HEMA gaat het om online bestellingen tussen 10 september en 22 oktober; wachtwoorden en betaalgegevens zijn volgens HEMA niet gelekt. Bij Hornbach is nog onduidelijk welke klanten geraakt zijn.",
-          "why": "Wie in die periode online bestelde: let extra op nepmails die echte bestelgegevens noemen en klik niet op onverwachte links.",
-          "img": {
-            "commons": "File:Frankfurt, Germany - Hema storefront in 2024.jpg"
-          },
-          "wiki": "HEMA_(store)",
-          "sources": [
-            {
-              "name": "NOS",
-              "url": "https://nos.nl/artikel/2642009-gegevens-klanten-hema-en-hornbach-op-straat-na-hack-bij-softwarebedrijf"
-            }
-          ]
-        },
-        {
-          "topic": "Wetenschap & gezondheid",
-          "title": "Sanquin gooit bloed weg van donoren die afslankmiddel gebruiken",
-          "text": "Bloedbank Sanquin vernietigt bloed van donoren die pas na het doneren melden dat ze Ozempic of een vergelijkbaar GLP-1-middel gebruiken. Het gaat om ongeveer drie meldingen per maand, op zo'n 30.000 bloedzakken. Het is niet bekend of deze middelen schadelijk zijn voor ongeboren kinderen, daarom kiest Sanquin voor voorzichtigheid. Bloed wordt niet getest op medicijnen. Sanquin overweegt een extra vraag op het donorformulier. Vorig jaar gebruikten naar schatting 262.000 Nederlanders zo'n middel.",
-          "why": "Wie bloed geeft en een afslank- of diabetesmiddel gebruikt, moet dat vooraf melden.",
-          "img": {
-            "commons": "File:Packaged blood donations (MAMAS CA44-216-16), National Museum of Health and Medicine (5477416698).jpg"
-          },
-          "wiki": "Blood_donation",
-          "sources": [
-            {
-              "name": "NOS",
-              "url": "https://nos.nl/artikel/2641900-bloedbank-sanquin-moet-bloed-weggooien-omdat-donoren-afslankmedicatie-gebruiken"
-            },
-            {
-              "name": "NL Times",
-              "url": "https://nltimes.nl/2026/12/02/blood-bank-sanquin-increasingly-disgarding-donated-blood-ozempic"
-            }
-          ]
-        }
-      ],
-      "history": {
-        "year": 1967,
-        "title": "De eerste harttransplantatie",
-        "text": "In de nacht van 2 op 3 december 1967 vond in het Groote Schuur-ziekenhuis in Kaapstad de eerste transplantatie van een menselijk hart plaats. Een team van zo'n dertig chirurgen, anesthesisten, verpleegkundigen en technici onder leiding van de Zuid-Afrikaanse chirurg Christiaan Barnard begon rond 01:00 uur; de operatie duurde ongeveer zes uur. Vlak voor 06:00 uur werd het nieuwe hart met een elektrische schok aan het kloppen gebracht.\n\nDe ontvanger was Louis Washkansky, een 55-jarige zakenman met diabetes. Na drie hartaanvallen werkte nog maar ongeveer een derde van zijn hart, en ook zijn nieren en lever faalden. Het donorhart kwam van de 25-jarige Denise Darvall, die een dag eerder samen met haar moeder was aangereden; haar moeder overleed ter plekke. Haar vader gaf na een paar minuten toestemming. Haar nieren gingen naar de tienjarige Jonathan van Wyk, wat onder de apartheid omstreden was: hij was zwart, zij wit.\n\nHet nieuwe hart werkte, maar om afstoting te voorkomen kreeg Washkansky middelen die zijn afweer onderdrukten. Hij overleed op 21 december aan een longontsteking, achttien dagen na de operatie. Ook een vraag die toen nog niet geregeld was speelde mee: hersendood als criterium bestond nog niet; de Harvard-criteria kwamen pas in 1968.",
-        "now": "Wereldwijd worden nu elk jaar duizenden harttransplantaties gedaan, en de discussie over hersendood en donorregistratie die toen begon, loopt nog steeds.",
-        "fact": "Darvalls vader zei later dat hij ongeveer vier minuten nodig had om te beslissen.",
-        "place": {
-          "name": "Kaapstad, Zuid-Afrika",
-          "lat": -33.9411,
-          "lon": 18.4627,
-          "span": 0.5
-        },
-        "img": {
-          "commons": "File:Groote Schuur Hospital, Observatory, Cape Town, Western Cape. 05.JPG"
-        },
-        "wiki": "Groote_Schuur_Hospital",
-        "sources": [
-          {
-            "name": "Wikipedia (Louis Washkansky)",
-            "url": "https://en.wikipedia.org/wiki/Louis_Washkansky"
-          },
-          {
-            "name": "Wikipedia (Denise Darvall)",
-            "url": "https://en.wikipedia.org/wiki/Denise_Darvall"
-          },
-          {
-            "name": "University of Cape Town",
-            "url": "https://health.uct.ac.za/node/127576"
-          }
-        ]
-      },
-      "business": {
-        "title": "Blockbuster lachte om Netflix van 50 miljoen",
-        "who": "Blockbuster en Netflix · innoveren en je verdienmodel",
-        "text": "In 2000 vlogen de oprichters van Netflix, Reed Hastings en Marc Randolph, naar Dallas om hun bedrijf voor 50 miljoen dollar aan Blockbuster te verkopen. Netflix verloor toen geld met het verhuren van dvd's per post. Blockbuster wees het aanbod af. Dat leek logisch: de keten had op zijn hoogtepunt zo'n 9.000 winkels en ongeveer 6 miljard dollar omzet per jaar. Alleen al aan boetes voor te laat ingeleverde films haalde Blockbuster in 2000 rond de 800 miljoen dollar binnen.\n\nJuist dat verdienmodel werd een blok aan het been. Klanten ergerden zich aan de boetes, en Netflix werkte met een abonnement zonder boetes. Blockbuster begon pas in 2004 een eigen online dienst, die eind 2006 2 miljoen abonnees had, maar intern botste dat met de winkels en de boete-inkomsten. In 2010 vroeg Blockbuster met ongeveer 1 miljard dollar schuld faillissement aan. Netflix had later meer dan 183 miljoen abonnees en ruim 20 miljard dollar omzet.",
-        "lesson": "Een winstgevende inkomstenbron die klanten ergert, maakt je kwetsbaar voor een concurrent die het probleem wegneemt. Durf je eigen verdienmodel aan te vallen voordat een ander het doet.",
-        "img": {
-          "commons": "File:2008-09-24 Blockbuster in Durham.jpg"
-        },
-        "wiki": "Blockbuster_LLC",
-        "sources": [
-          {
-            "name": "CNBC",
-            "url": "https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html"
-          },
-          {
-            "name": "Fortune",
-            "url": "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/"
-          }
-        ]
-      },
-      "howto": {
-        "title": "Hoe ruikt een rookmelder brand?",
-        "text": "Een rookmelder ruikt niet echt: hij kijkt. In de gangbare optische rookmelder zit een klein donker kamertje met een lampje dat een lichtbundel uitzendt. Zolang de lucht schoon is, gaat het licht er gewoon langs. Komen er rookdeeltjes in het kamertje, dan verstoren die de lichtbundel en slaat de melder alarm. Het oudere type, de ionisatiemelder, is in Nederland sinds 2005 niet meer te koop.\n\nRook stijgt eerst op en vult een kamer van boven naar beneden, daarom hoort een melder aan het plafond. Sinds 1 juli 2022 is in elke Nederlandse woning minstens één rookmelder per verdieping verplicht. Een ingebouwde lithiumbatterij gaat vijf tot tien jaar mee.\n\nDe melder is vooral belangrijk omdat je 's nachts rook niet ruikt. In een brandproef was in een kamer naast de brand al na ongeveer 3,5 minuut geen overleven meer mogelijk als de binnendeuren openstonden; met gesloten deuren was dat meer dan 10 minuten.",
-        "short": "Een rookmelder slaat alarm zodra rookdeeltjes een lichtstraal in de melder verstoren, en geeft je zo de paar minuten die je nodig hebt om naar buiten te gaan.",
-        "img": {
-          "commons": "File:Smoke detector.jpg"
-        },
-        "wiki": "Smoke_detector",
-        "sources": [
-          {
-            "name": "Lemonade",
-            "url": "https://www.lemonade.com/nl/inboedel/uitgelegd/rookmelder-verplicht/"
-          },
-          {
-            "name": "Kassa (BNNVARA)",
-            "url": "https://www.bnnvara.nl/kassa/artikelen/wat-moet-je-weten-over-rookmelders-lees-het-hier"
-          },
-          {
-            "name": "Omgevingsweb",
-            "url": "https://omgevingsweb.nl/nieuws/proef-laat-zien-gesloten-binnendeuren-verdubbelen-je-vluchttijd/"
           }
         ]
       },
