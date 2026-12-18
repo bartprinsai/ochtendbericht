@@ -1,6 +1,224 @@
 {
-  "updated": "2026-12-17T06:40:31+01:00",
+  "updated": "2026-12-18T06:37:21+01:00",
   "days": [
+    {
+      "date": "2026-12-18",
+      "intro": "De ECB verhoogt de rente voor de derde keer dit jaar, naar 2,75 procent, maar de grote banken geven daar weinig van door; de werkloosheid loopt op naar 4,2 procent, en Science kiest AI in de wiskunde als doorbraak van het jaar.",
+      "today": [
+        {
+          "time": "Avond",
+          "text": "Verlichte tractoroptocht door Stede Broec, Enkhuizen en Drechterland.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/nieuws_enkhuizen/verlichte-tractoroptocht-op-18-december-door-stede-broec-enkhuizen-en-drechterland/"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Za 19 dec",
+          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
+          }
+        },
+        {
+          "when": "Ma 21 dec",
+          "text": "De kortste dag van het jaar: de zon staat in Nederland maar zo'n 7 tot 8 uur boven de horizon. Daarna worden de dagen weer langer.",
+          "source": {
+            "name": "Rodi Media",
+            "url": "https://www.rodi.nl/zaanstad/nieuws/362192/wanneer-is-de-kortste-dag-"
+          }
+        },
+        {
+          "when": "Vr 25 dec",
+          "text": "Eerste kerstdag; zaterdag 26 december is het tweede kerstdag."
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "ECB verhoogt rente naar 2,75 procent, grote banken geven weinig door",
+          "text": "De Europese Centrale Bank heeft donderdag de rente met 0,25 procentpunt verhoogd. De depositorente, wat banken krijgen voor geld dat ze bij de ECB stallen, gaat van 2,50 naar 2,75 procent. Het is de derde verhoging dit jaar, na juni en september; de nieuwe tarieven gelden vanaf 23 december. Aanleiding is de energieschok die in maart begon en volgens de ECB hardnekkiger blijkt dan gedacht. De inflatie in de eurozone was in november 3,7 procent. De ECB verwacht gemiddeld 3,1 procent in zowel 2026 als 2027, 2,3 procent in 2028 en pas in 2029 weer de gewenste 2 procent. De economie groeit de komende jaren naar verwachting met 1,4 procent per jaar.\n\nECB-president Lagarde wilde zich niet vastleggen op verdere stappen. Van de 73 economen die Reuters peilde, verwachten er 38 in maart nog een verhoging naar 3 procent; de volgende vergadering is op 4 februari. Het is een van Lagardes laatste besluiten: de Spanjaard Pablo Hernández de Cos neemt begin volgend jaar het roer over. Spaarders bij de grote banken merken er weinig van: Rabobank geeft 1,60 procent, ABN AMRO 1,35 procent en ING 1,25 procent, bij ING al ongewijzigd sinds april 2025.",
+          "why": "Sparen bij de grote banken levert nauwelijks meer op, terwijl de rente op nieuwe leningen eerder nog wat stijgt dan daalt.",
+          "img": {
+            "commons": "File:Seat of the European Central Bank and Frankfurt Skyline at dawn 20150422 1.jpg"
+          },
+          "wiki": "Seat_of_the_European_Central_Bank",
+          "sources": [
+            {
+              "name": "TPO",
+              "url": "https://tpo.nl/2026/12/17/ecb-depositotarief-omhoog-inflatieraming-energieschok/"
+            },
+            {
+              "name": "Analist.nl",
+              "url": "https://www.analist.nl/economischnieuws/1548800-ecb-verhoogt-rente-opnieuw-en-brengt-depositorente-op-2-75"
+            },
+            {
+              "name": "Raisin",
+              "url": "https://www.raisin.com/nl-nl/nieuws/ecb-rentebesluit-december-2026-stijgt-naar-2-75-procent/"
+            },
+            {
+              "name": "SpaarrentesVergelijken.net",
+              "url": "https://www.spaarrentesvergelijken.net/ecb-verhoogt-rente-december-2026/"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "Werkloosheid loopt op naar 4,2 procent",
+          "text": "In november waren 425.000 mensen werkloos, 4,2 procent van de beroepsbevolking, meldt het CBS. In oktober was dat nog 4,0 procent en in juni 3,8 procent, het laagste punt van dit jaar. De afgelopen drie maanden kwamen er gemiddeld 6.000 werklozen per maand bij, terwijl het aantal mensen met betaald werk met gemiddeld 5.000 per maand daalde. Vergeleken met een jaar eerder zijn er 17.000 werklozen meer. Ook het aantal WW-uitkeringen steeg, naar ruim 201.000: 1,2 procent meer dan eind oktober.",
+          "why": "De arbeidsmarkt wordt langzaam minder krap: personeel vinden wordt voor ondernemers iets makkelijker, maar het is ook een teken dat de economie afkoelt.",
+          "img": {
+            "commons": "File:Hoofdkantoor CBS, Leidschenveen, Den Haag, Nederland.jpg"
+          },
+          "wiki": "Statistics_Netherlands",
+          "sources": [
+            {
+              "name": "CBS",
+              "url": "https://www.cbs.nl/nl-nl/nieuws/2026/51/werkloosheid-stijgt-in-november-naar-4-2-procent"
+            },
+            {
+              "name": "NL Times",
+              "url": "https://nltimes.nl/2026/12/17/netherlands-unemployment-climbs-42-percent-november"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "Recordboete voor TikTok: EU wil af van eindeloos scrollen",
+          "text": "De Europese Commissie heeft TikTok een boete van 1,91 miljard euro gegeven, de hoogste ooit onder de Digital Services Act: de Europese wet die grote platforms sinds 2023 verplicht risico's voor gebruikers aan te pakken. Volgens de Commissie heeft TikTok de schadelijke gevolgen van zijn verslavende ontwerp voor de lichamelijke en geestelijke gezondheid genegeerd, vooral bij minderjarigen. Ze noemt onder meer eindeloos scrollen, automatisch afspelen en de sterk op de gebruiker afgestemde videostroom. Volgens cijfers die de Commissie aanhaalt, zit 15 procent van de minderjarige gebruikers meer dan vier uur per dag op de app.\n\nTikTok moet de app aanpassen: verslavende functies uitzetten, schermtijdpauzes invoeren die echt werken en minderjarigen 's nachts weren. Eind mei 2027 moet er een plan liggen, anders volgen dwangsommen. TikTok, met zo'n 189 miljoen gebruikers in de EU, is het naar eigen zeggen 'sterk oneens' met het besluit en gaat in beroep bij de Europese rechter.",
+          "why": "Brussel pakt niet alleen meer aan wat er op een platform staat, maar ook hoe een app is ontworpen; dat kan straks ook andere sociale media raken.",
+          "img": {
+            "commons": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg"
+          },
+          "wiki": "Berlaymont_building",
+          "sources": [
+            {
+              "name": "Europese Commissie",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+            },
+            {
+              "name": "Stock Analysis",
+              "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+            }
+          ]
+        },
+        {
+          "topic": "Wetenschap & gezondheid",
+          "title": "Science: AI in de wiskunde is de doorbraak van 2026",
+          "text": "Het wetenschappelijk tijdschrift Science heeft de opmars van AI in de wiskunde uitgeroepen tot doorbraak van het jaar. Volgens het blad staat AI nu zonder twijfel aan het front van het wiskundig onderzoek. Het noemt onder meer de bewijzen die AI-bedrijven dit jaar claimden. Anthropic-wiskundige Levent Alpöge kondigde in november een met hulp van het AI-model Claude gevonden bewijs aan voor het 167 jaar oude Riemann-vermoeden. OpenAI claimde een oplossing voor een probleem rond de Navier-Stokes-vergelijkingen, die beschrijven hoe vloeistoffen stromen. Beide horen bij de zeven Millenniumproblemen, met elk een prijs van 1 miljoen dollar. Het Clay Mathematics Institute, dat die prijzen uitlooft, wacht verplicht twee jaar voordat het een bewijs beoordeelt. Veel AI-bewijzen zijn zo lang en ingewikkeld dat mensen ze nog niet goed hebben kunnen controleren; OpenAI zette op één avond 722 door AI geschreven artikelen online en trok er drie binnen een dag weer in.\n\nOp de lijst van negen andere doorbraken staan onder meer de eerste kernklokken (klokken die lopen op trillingen in een atoomkern, gebouwd door teams in Europa en China), een veelbelovend medicijn tegen alvleesklierkanker en de vondst van skeletten van twintig Homo naledi, een uitgestorven mensachtige, in Zuid-Afrika.",
+          "why": "AI verandert niet alleen kantoorwerk maar ook fundamenteel onderzoek; de grote vraag is nu wie al die bewijzen moet nakijken.",
+          "img": {
+            "commons": "File:Complex zeta.jpg"
+          },
+          "wiki": "Riemann_hypothesis",
+          "sources": [
+            {
+              "name": "Xinhua",
+              "url": "https://english.news.cn/20261218/fdc6af9fcacf4010a7fdff5ebd8ec900/c.html"
+            },
+            {
+              "name": "Newsy Today",
+              "url": "https://www.newsy-today.com/science-names-ai-transformation-of-mathematics-2026-breakthrough-of-the-year/"
+            },
+            {
+              "name": "BrightSurf (AAAS)",
+              "url": "https://www.brightsurf.com/news/LDE2ZQ08/breakthrough-of-the-year-ais-transformation-of-mathematics.html"
+            },
+            {
+              "name": "BigGo Finance",
+              "url": "https://finance.biggo.com/news/32228465-5582-4a2b-977f-122340b58421"
+            }
+          ]
+        },
+        {
+          "topic": "Geschiedenis",
+          "title": "Stenen werktuigen: mensen trokken 100.000 jaar geleden al naar Oman",
+          "text": "Archeologen hebben op het Nejd-plateau in Dhofar, in het zuiden van Oman, de sporen gevonden van een groep moderne mensen die zo'n 100.000 jaar geleden vanuit Afrika Arabië binnentrok. Botten zijn er niet gevonden, wel veel bewerkte steen: vooral kernen en afslagen, en een paar punten die waarschijnlijk als speerpunt of mes dienden. Ze zijn gemaakt met een herkenbare techniek die na ongeveer 150.000 jaar geleden in de Nijlvallei ontstond. De lagen bij drie opgegraven vindplaatsen zijn 95.000 tot 110.000 jaar oud; dat is bepaald door te meten wanneer zandkorrels voor het laatst zonlicht zagen. In het gebied van zo'n 250 bij 150 kilometer zijn ruim 250 plekken met dit soort werktuigen bekend. De studie verscheen in Science.\n\nDe groep stak waarschijnlijk over bij de zuidpunt van de Rode Zee, toen de zeespiegel lager en de zeestraat smaller was, en kwam in een natte periode waarin de woestijn grasland was. Toen het klimaat weer droger werd, verdween ze. Volgens de onderzoekers is zo'n vroege poging om Afrika te verlaten nu voor het eerst van aankomst tot verdwijnen te volgen. De blijvende uittocht waar alle mensen buiten Afrika van afstammen, begon pas zo'n 70.000 jaar geleden.",
+          "img": {
+            "commons": "File:Journal.pone.0028239.g011 Dhofar Mountains Oman.png"
+          },
+          "wiki": "Dhofar_Governorate",
+          "sources": [
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/stone-tools-reveal-pioneer-humans-left-africa-for-oman-100000-years-ago/"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1865,
+        "title": "De Verenigde Staten schaffen de slavernij af",
+        "text": "Op 18 december 1865 verklaarde de Amerikaanse minister van Buitenlandse Zaken William Seward dat het 13e amendement deel uitmaakte van de grondwet. De tekst telt 47 woorden en verbiedt slavernij en dwangarbeid overal in de Verenigde Staten, 'behalve als straf voor een misdaad'. Daarmee kwam een einde aan een systeem waarin bij de volkstelling van 1860 bijna 4 miljoen mensen gevangen zaten.\n\nDe weg ernaartoe liep via de Burgeroorlog. President Lincoln verklaarde op 1 januari 1863 met de Emancipatieproclamatie de slaven vrij in de opstandige zuidelijke staten, juist waar hij die vrijheid niet kon afdwingen. In de staten die de Unie wel in handen had, mocht slavernij blijven bestaan. De proclamatie was bovendien een oorlogsmaatregel die na de oorlog kon worden aangevochten; een grondwetswijziging niet. De Senaat stemde op 8 april 1864 in, het Huis van Afgevaardigden op 31 januari 1865, met 119 tegen 56 stemmen. Lincoln tekende een dag later, ruim twee maanden voordat hij werd vermoord.\n\nDrie kwart van de 36 staten moest instemmen: 27. Binnen een maand waren het er 18, daarna stokte het. Lincolns opvolger Andrew Johnson eiste van de verslagen zuidelijke staten dat ze de slavernij verboden als ze terug wilden in de Unie. Zo trokken uitgerekend South Carolina, Alabama, North Carolina en Georgia het amendement eind 1865 over de streep. Georgia werd op 6 december de 27e staat.",
+        "now": "De uitzondering 'als straf voor een misdaad' werd in het Zuiden na de oorlog gebruikt om vooral zwarte gevangenen als goedkope arbeidskrachten te verhuren; over die zin wordt in de VS nog altijd gediscussieerd. Mississippi stemde pas in 1995 alsnog met het amendement in.",
+        "fact": "Delaware en Kentucky, die in de oorlog aan de kant van het Noorden stonden, stemden tegen; juist daar werden de laatste slaven pas door dit amendement vrij.",
+        "img": {
+          "commons": "File:13th Amendment Pg1of1 AC.jpg"
+        },
+        "wiki": "Thirteenth_Amendment_to_the_United_States_Constitution",
+        "sources": [
+          {
+            "name": "National Archives",
+            "url": "https://prologue.blogs.archives.gov/2015/12/03/on-exhibit-abolishing-slavery"
+          },
+          {
+            "name": "National Constitution Center",
+            "url": "https://constitutioncenter.org/amp/blog/on-this-day-the-united-states-formally-outlaws-slavery"
+          },
+          {
+            "name": "Smithsonian NMAAHC",
+            "url": "https://nmaahc.si.edu/explore/stories/13th-amendment-constitution-united-states"
+          }
+        ]
+      },
+      "business": {
+        "title": "Amazon verhuurde zijn eigen computers en vond zijn winstmachine",
+        "who": "Amazon Web Services · groeien met wat je intern al goed kunt",
+        "text": "Begin jaren 2000 was Amazon een webwinkel met kleine marges, die veel had geïnvesteerd in computersystemen om de eigen site draaiende te houden. Het bedrijf besloot die infrastructuur ook aan anderen te verhuren. In maart 2006 kwam opslagdienst S3, in augustus rekendienst EC2. Wie een website of app bouwde, hoefde geen eigen servers meer te kopen, maar huurde rekenkracht per uur en opslag per gigabyte.\n\nDat werd Amazon Web Services (AWS), een van de grootste 'clouds' waarop bedrijven hun software draaien. In 2024 haalde AWS 107,6 miljard dollar omzet, 19 procent meer dan een jaar eerder. Het bedrijfsresultaat was 39,8 miljard dollar: 58 procent van de totale winst van Amazon (68,6 miljard), terwijl AWS maar ongeveer een zesde van de omzet levert. De webwinkel waarmee het allemaal begon, is daarmee niet meer de belangrijkste bron van winst.",
+        "lesson": "Kijk niet alleen naar wat je verkoopt, maar ook naar wat je moest bouwen om het te kunnen verkopen. Een systeem of werkwijze die je intern goed beheerst, kan voor anderen een product zijn waarvoor ze graag betalen.",
+        "img": {
+          "commons": "File:Amazon Spheres 05.jpg"
+        },
+        "wiki": "Amazon_Web_Services",
+        "sources": [
+          {
+            "name": "Amazon (jaarcijfers 2024)",
+            "url": "https://ir.aboutamazon.com/news-release/news-release-details/2025/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx"
+          },
+          {
+            "name": "Wikipedia (Amazon Web Services)",
+            "url": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe weet een radiogestuurde klok precies hoe laat het is?",
+        "text": "Veel wekkers, klokken en weerstations in Nederland zetten zichzelf gelijk met een radiosignaal uit Duitsland. In Mainflingen, zo'n 27 kilometer ten zuidoosten van Frankfurt, staat zender DCF77. Die zendt op de lange golf (77,5 kilohertz) met een vermogen van 50 kilowatt en is officieel tot 2.000 kilometer ver te ontvangen, dus ook in heel Nederland. Sinds 1973 stuurt hij behalve een vaste toon ook de datum en tijd mee.\n\nDat gaat heel traag: één bit, een 0 of een 1, per seconde. Aan het begin van elke seconde wordt het signaal even zwakker: 0,1 seconde betekent een 0, 0,2 seconde een 1. In de laatste seconde van elke minuut gebeurt dat niet; zo weet de klok dat er een nieuwe minuut begint. In één minuut komen zo de minuten, uren, dag, maand, jaar en zomer- of wintertijd binnen.\n\nDe tijd zelf komt van atoomklokken van het Duitse meetinstituut PTB in Braunschweig. Die tellen de trillingen van cesiumatomen: precies 9.192.631.770 per seconde. Het zendsignaal wijkt over een hele dag minder dan een miljoenste seconde af. Een gewone wekker vangt de start van een seconde op ongeveer een tiende seconde nauwkeurig op.",
+        "short": "Een zender bij Frankfurt stuurt elke minuut de tijd van een atoomklok mee, met één bit per seconde, en je klok leest die uit.",
+        "img": {
+          "commons": "File:Sendeanlage Mainhausen Mainflingen DCF77 Zeitzeichen Luftbild.jpg"
+        },
+        "wiki": "DCF77",
+        "sources": [
+          {
+            "name": "Wikipedia (DCF77)",
+            "url": "https://en.wikipedia.org/wiki/DCF77"
+          },
+          {
+            "name": "Meinberg",
+            "url": "https://www.meinbergglobal.com/english/info/dcf77.htm"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-17",
       "intro": "Boodschappen werden in Nederland flink harder duurder dan in de buurlanden, ING verwacht dat huizenprijzen in 2027 nauwelijks nog stijgen, en vanmiddag om 14:15 maakt de ECB haar rentebesluit bekend.",
@@ -2189,178 +2407,6 @@
           {
             "name": "Radar (AVROTROS)",
             "url": "https://radar.avrotros.nl/artikel/strooizout-wat-is-het-en-hoe-werkt-het-8040"
-          }
-        ]
-      },
-      "brief": []
-    },
-    {
-      "date": "2026-12-04",
-      "intro": "Een AI-ontdekking over versleuteling laat de bitcoin kelderen, een hack legt vlak voor pakjesavond de meeste cadeaukaarten plat, en eigenaren van zonnepanelen slepen de staat voor de rechter over het einde van de salderingsregeling.",
-      "today": [],
-      "week": [
-        {
-          "when": "Za 5 dec",
-          "text": "Sinterklaasavond (pakjesavond)."
-        },
-        {
-          "when": "Za 5 dec",
-          "text": "Fortnite: om 20:00 (deuren open 19:20) sluit het live-evenement 'Out Of Time' Chapter 7 af. Chapter 8 begint daarna; het precieze tijdstip heeft Epic nog niet bekendgemaakt.",
-          "source": {
-            "name": "Fortnite Out Of Time Wiki",
-            "url": "https://www.fortniteoutoftime.wiki/en/event/fortnite-out-of-time-live-event"
-          }
-        },
-        {
-          "when": "Wo 9 dec",
-          "text": "Om 20:00 Nederlandse tijd maakt de Amerikaanse centrale bank (Fed) haar rentebesluit bekend. Beleggers rekenen vrijwel zeker op een verhoging met een kwart procentpunt, vanaf de huidige 3,75 tot 4 procent.",
-          "source": {
-            "name": "Regards of Wall Street",
-            "url": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
-          }
-        }
-      ],
-      "items": [
-        {
-          "topic": "Economie & geld",
-          "title": "Zonnepaneelbezitters slepen staat voor de rechter om einde saldering",
-          "text": "Belangenclub Salderingsclaim, met 170.000 aangesloten eigenaren van zonnepanelen, is een rechtszaak begonnen tegen de Staat. Volgens de club is het onrechtmatig dat de salderingsregeling op 1 januari 2027 in één keer stopt, terwijl de overheid jarenlang een geleidelijke afbouw over zes jaar had beloofd. Veel mensen kochten op basis van die belofte panelen. Het gaat om een proefzaak bij de kantonrechter namens één gemiddeld huishouden met 10 tot 16 panelen; de uitkomst moet duidelijk maken of de Staat schade moet vergoeden. Een anonieme financier betaalt de proceskosten, eventueel tot aan de Hoge Raad. Leden betalen alleen bij succes 75 euro. In Nederland hebben ruim 3 miljoen huishoudens zonnepanelen.",
-          "why": "Met zonnepanelen krijg je vanaf 1 januari voor teruggeleverde stroom alleen nog een vergoeding van je energieleverancier; de rechtszaak verandert daar voorlopig niets aan.",
-          "img": {
-            "commons": "File:Solar panel on a roof The Netherlands 2.JPG"
-          },
-          "wiki": "Solar_power_in_the_Netherlands",
-          "sources": [
-            {
-              "name": "NL Times",
-              "url": "https://nltimes.nl/2026/12/03/dutch-group-sues-government-abrupt-end-solar-net-metering"
-            }
-          ]
-        },
-        {
-          "topic": "Economie & geld",
-          "title": "Hack legt meeste cadeaukaarten plat vlak voor pakjesavond",
-          "text": "Intersolve uit Woudenberg, dat de techniek levert achter ruim 80 procent van de Nederlandse cadeaukaarten, is getroffen door een cyberaanval. Het bedrijf ontdekte de aanval woensdagavond en haalde rond 22:00 zijn hele platform offline. Sindsdien zijn kaarten van meer dan 800 merken niet te kopen of te verzilveren, waaronder de VVV-cadeaukaart en kaarten van HEMA, Bol, Wehkamp en Hunkemöller. Bol accepteert voorlopig geen betaling met cadeaubonnen. Wanneer alles weer werkt, is onbekend: Intersolve start pas opnieuw als dat veilig kan, en onderzoekt ook of er persoonsgegevens zijn buitgemaakt.",
-          "why": "Een kaart die nu niet werkt, is niet automatisch zijn tegoed kwijt: bewaar kaart en kassabon. Wie nog een cadeau voor pakjesavond zoekt, kan beter iets anders kopen.",
-          "img": {
-            "commons": "File:Gift card assortment.jpg"
-          },
-          "wiki": "Gift_card",
-          "sources": [
-            {
-              "name": "NOS",
-              "url": "https://nos.nl/artikel/2642060-grootste-deel-nederlandse-cadeaukaarten-werkt-niet-door-hack"
-            },
-            {
-              "name": "ID.nl",
-              "url": "https://id.nl/zekerheid-en-gemak/alarm-en-beveiliging/alarm-beveiliging/veel-cadeaukaarten-onbruikbaar-door-grote-hack"
-            }
-          ]
-        },
-        {
-          "topic": "Tech & AI",
-          "title": "AI-ontdekking over versleuteling: VS wil sneller over, bitcoin keldert",
-          "text": "Anthropic maakte maandag bekend dat zijn AI-modellen een nieuwe, theoretische aanpak hebben gevonden voor wiskundige problemen waarop versleuteling rust. Woensdag riep de Amerikaanse inlichtingendienst NSA op om sneller over te stappen op 'kwantumveilige' versleuteling: AI-bedrijven hadden de dienst ingelicht over vondsten die samen met de vooruitgang in kwantumcomputers een serieus risico kunnen vormen. Andere Amerikaanse veiligheidsdiensten benadrukten dat er geen directe, grootschalige dreiging is. Donderdag steunden Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI en Oracle de oproep in een gezamenlijke verklaring. De bitcoin, die op deze wiskunde leunt, zakte donderdag zo'n 14 procent naar ongeveer 51.000 dollar, het laagste punt in twee jaar. Aandelen van beveiligingsbedrijven stegen juist met dubbele cijfers.",
-          "why": "Je bankapp en websites blijven voorlopig veilig, maar techbedrijven en banken moeten hun beveiliging de komende jaren versneld vervangen.",
-          "img": {
-            "commons": "File:National Security Agency, 2013.jpg"
-          },
-          "wiki": "National_Security_Agency",
-          "sources": [
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
-            },
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
-            }
-          ]
-        },
-        {
-          "topic": "Wetenschap & gezondheid",
-          "title": "Sterkste El Niño ooit gemeten bereikt binnenkort zijn hoogtepunt",
-          "text": "De huidige El Niño, de periodieke opwarming van de Grote Oceaan rond de evenaar, is de sterkste sinds de metingen in 1950 begonnen. Dat meldt de Wereld Meteorologische Organisatie (WMO). Het zeewater in het midden en oosten van de Grote Oceaan is van december tot februari naar verwachting gemiddeld 3,6 graden warmer dan normaal; dieper in zee is het plaatselijk meer dan 8 graden. Het hoogtepunt valt in december en januari, maar El Niño houdt bijna zeker aan tot in maart 2027. Hij duwt de wereldwijde temperatuur tijdelijk omhoog: 2026 wordt een van de warmste jaren ooit en 2027 wordt naar verwachting nog warmer. Volgens een eerste schatting kunnen door droogte en overstromingen 49 miljoen mensen extra in acute voedselnood komen.",
-          "why": "Op het Nederlandse weer is het effect klein, maar mislukte oogsten elders kunnen doorwerken in voedselprijzen.",
-          "img": {
-            "commons": "File:1997 El Nino TOPEX.jpg"
-          },
-          "wiki": "El_Niño–Southern_Oscillation",
-          "sources": [
-            {
-              "name": "WMO",
-              "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
-            }
-          ]
-        }
-      ],
-      "history": {
-        "year": 1829,
-        "title": "Brits-Indië verbiedt weduweverbranding",
-        "text": "Op 4 december 1829 tekende gouverneur-generaal Lord William Bentinck in Calcutta 'Regulation XVII'. Daarmee werd sati, het levend verbranden of begraven van een hindoeweduwe samen met haar overleden man, strafbaar in het gebied van het presidentschap Fort William: Bengalen, Bihar en Orissa. Wie meehielp, kon worden vervolgd voor doodslag, ook als de weduwe zelf had ingestemd. Landeigenaren en ambtenaren die een geplande verbranding niet meldden, riskeerden een boete tot 200 roepie of zes maanden cel; bij verzwarende omstandigheden, zoals een gedrogeerde weduwe, kon de doodstraf volgen.\n\nDe Britse Oost-Indische Compagnie hield sinds 1815 bij hoe vaak sati voorkwam. In Bengalen steeg het aantal geregistreerde gevallen van 378 in 1815 naar 839 in 1818; een zendingsrapport kwam voor 1815–1824 op 5.369 gevallen. Toch aarzelde de Compagnie lang: bestuurders en officieren vreesden onrust onder hindoe-elites en de eigen Indiase soldaten als de Britten zich met religie bemoeiden. Hindoe-hervormer Ram Mohan Roy voerde sinds 1812 campagne: hij betoogde dat de heilige geschriften sati niet voorschreven en ging naar crematieplaatsen om weduwen om te praten. Ook zendelingen zoals William Carey drongen aan op een verbod.\n\nConservatieve hindoes onder leiding van Radhakanta Deb en de Dharma Sabha zagen het verbod als inmenging in hun godsdienst. Bentinck wees een petitie van enkele duizenden hindoes af; in 1832 hield ook de Privy Council in Londen het verbod in stand. Op 2 februari 1830 gold het al in de presidentschappen Madras en Bombay. In de vorstenstaten ging de praktijk nog decennia door, tot een algemeen verbod in 1861.",
-        "now": "India kreeg in 1987 een eigen wet tegen sati, nadat dat jaar in Rajasthan opnieuw een weduwe op de brandstapel was gestorven. De discussie over hoe ver een staat mag ingrijpen in religieuze gebruiken, speelt nog steeds.",
-        "fact": "William Carey vertaalde de verordening in het Bengaals en was daar volgens de overlevering nog dezelfde dag mee klaar.",
-        "place": {
-          "name": "Calcutta (Kolkata), India",
-          "lat": 22.5726,
-          "lon": 88.3639,
-          "span": 3
-        },
-        "img": {
-          "commons": "File:Lord-william-bentinck-2.jpg"
-        },
-        "wiki": "Lord_William_Bentinck",
-        "sources": [
-          {
-            "name": "Wikipedia (Bengal Sati Regulation, 1829)",
-            "url": "https://en.wikipedia.org/wiki/Bengal_Sati_Regulation,_1829"
-          },
-          {
-            "name": "Wikipedia (Sati)",
-            "url": "https://en.wikipedia.org/wiki/Sati_(practice)"
-          },
-          {
-            "name": "EBSCO Research Starters",
-            "url": "https://www.ebsco.com/research-starters/history/british-abolish-suttee-india"
-          }
-        ]
-      },
-      "business": {
-        "title": "De conciërge die bijna 8 miljoen naliet",
-        "who": "Ronald Read · beleggen, geduld en gedrag (The Psychology of Money)",
-        "text": "Ronald Read (1921–2014) uit Vermont werkte bijna 25 jaar als pompbediende en monteur bij een tankstation en daarna 17 jaar parttime als conciërge bij warenhuis J.C. Penney. Hij reed in een tweedehands Toyota Yaris, parkeerde waar het gratis was en hield zijn versleten jas bij elkaar met een veiligheidsspeld. Toen hij in 2014 op 92-jarige leeftijd overleed, bleek hij bijna 8 miljoen dollar te bezitten. Hij liet 4,8 miljoen na aan het ziekenhuis van Brattleboro en 1,2 miljoen aan de bibliotheek.\n\nZijn methode was saai. Hij kocht aandelen van grote bedrijven die dividend uitkeerden en die hij begreep, belegde het dividend opnieuw en verkocht bijna nooit. Techbedrijven liet hij links liggen. Bij zijn dood bezat hij aandelen in minstens 95 bedrijven; de certificaten lagen als een stapel van 13 centimeter in zijn kluis. Omdat hij zo breed gespreid had, deed zelfs het faillissement van Lehman Brothers, waarin hij ook belegde, weinig pijn. Morgan Housel gebruikt zijn verhaal in The Psychology of Money als bewijs dat succes met geld meer met gedrag dan met slimheid te maken heeft.",
-        "lesson": "Vermogen bouw je vooral met tijd, spreiding en beneden je stand leven, niet met slimme timing. Wie decennialang rustig kan volhouden, verslaat vaak wie slimmer maar ongeduldiger is.",
-        "img": {
-          "commons": "File:Brattleboro, Vermont.jpg"
-        },
-        "wiki": "Brattleboro,_Vermont",
-        "sources": [
-          {
-            "name": "Wikipedia (Ronald Read)",
-            "url": "https://en.wikipedia.org/wiki/Ronald_Read_(philanthropist)"
-          },
-          {
-            "name": "CNBC",
-            "url": "https://www.cnbc.com/amp/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html"
-          }
-        ]
-      },
-      "howto": {
-        "title": "Hoe houdt het slotje in je browser je gegevens geheim?",
-        "text": "Staat er een slotje naast het webadres (https), dan versleutelt je telefoon alles wat je verstuurt. Dat begint met een slimme handdruk. De website stuurt een openbare sleutel mee die iedereen mag zien: daarmee kun je iets op slot doen, maar alleen de website heeft de geheime sleutel om het weer te openen. Zo spreken je telefoon en de website veilig een tijdelijke code af, en daarmee worden daarna je wachtwoorden en betaalgegevens versleuteld.\n\nDe veiligheid zit in rekensommen die de ene kant op makkelijk zijn en terug extreem moeilijk. Bij de veelgebruikte methode RSA vermenigvuldig je twee enorme priemgetallen; bij RSA-2048 telt de uitkomst ruim 600 cijfers. Uitzoeken welke twee getallen erin zaten, kost een gewone computer zo absurd veel tijd dat het praktisch onmogelijk is.\n\nEen grote kwantumcomputer zou dat wel snel kunnen. Google schatte in 2025 dat een machine met ongeveer een miljoen qubits (de rekeneenheden van een kwantumcomputer) RSA-2048 in minder dan een week kan kraken; in 2019 dacht men nog aan 20 miljoen qubits. Daarom stappen overheden en techbedrijven over op nieuwe, 'kwantumveilige' rekensommen. De Amerikaanse standaardenorganisatie NIST wil de oude methodes na 2035 niet meer toestaan.",
-        "short": "Het slotje werkt dankzij rekensommen die makkelijk te maken maar vrijwel onmogelijk terug te rekenen zijn; omdat kwantumcomputers dat kunnen veranderen, komen er nieuwe sommen.",
-        "img": {
-          "commons": "File:HTTPS and padlock in website address bar.jpg"
-        },
-        "wiki": "HTTPS",
-        "sources": [
-          {
-            "name": "Google (blog, mei 2025)",
-            "url": "https://blog.google/security/tracking-cost-of-quantum-factori/?hl=en"
-          },
-          {
-            "name": "arXiv (Gidney, 2025)",
-            "url": "https://arxiv.org/abs/2505.15917"
           }
         ]
       },
