@@ -771,6 +771,14 @@
     },
     {
       "dag": "2026-12-16",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Lego bijna failliet door te veel nieuwe ideeën",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-16",
       "soort": "hist",
       "rubriek": "Op deze dag",
       "titel": "Boston gooit de thee in zee",
@@ -783,6 +791,14 @@
       "rubriek": "Hoe werkt het?",
       "titel": "Hoe kookt een inductieplaat zonder zelf heet te worden?",
       "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-16",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe kookt een inductieplaat zonder zelf heet te worden?",
+      "lezer": "Anne",
       "stem": 1
     },
     {
@@ -800,6 +816,94 @@
       "titel": "Nieuwe box 3 is een feit: vanaf 2029 belasting over echte winst",
       "lezer": "Bart",
       "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Albert Heijn begon een prijzenoorlog die alleen hij kon volhouden",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Albert Heijn begon een prijzenoorlog die alleen hij kon volhouden",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "De gebroeders Wright vliegen 12 seconden",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "De gebroeders Wright vliegen 12 seconden",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Waarom krijg je in de winter vaker een schok van een deurklink?",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Waarom krijg je in de winter vaker een schok van een deurklink?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Boodschappen hier veel harder duurder geworden dan in buurlanden",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "nieuws",
+      "rubriek": "Wereld",
+      "titel": "EU en India tekenen groot handelsakkoord",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "ING: huizenprijzen stijgen in 2027 nauwelijks nog",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "ING: huizenprijzen stijgen in 2027 nauwelijks nog",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-17",
+      "soort": "nieuws",
+      "rubriek": "Tech & AI",
+      "titel": "OpenAI zegt ook het vermoeden van Beal te hebben bewezen",
+      "lezer": "Bart",
+      "stem": -1
     }
   ]
 }
