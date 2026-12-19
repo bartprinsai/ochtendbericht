@@ -1,6 +1,243 @@
 {
-  "updated": "2026-12-18T06:37:21+01:00",
+  "updated": "2026-12-19T06:50:12+01:00",
   "days": [
+    {
+      "date": "2026-12-19",
+      "intro": "De Nederlandse economie groeit dit jaar met 1,8 procent veel harder dan verwacht, maar de inflatie blijft hoog; vanaf 1 januari kan een zzp'er onder 39 euro per uur zich makkelijker werknemer noemen, en Boskalis verhuist na 116 jaar zijn zetel naar Luxemburg.",
+      "today": [
+        {
+          "time": "10:00",
+          "text": "Wintermarkt Stedebroec op het plein bij winkelcentrum Streekhof aan de Middend in Bovenkarspel, van 10:00 tot 16:00.",
+          "source": {
+            "name": "Visit Enkhuizen",
+            "url": "https://visitenkhuizen.nl/en/evenement/wintermarkt-stedebroec-3/"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Ma 21 dec",
+          "text": "De kortste dag van het jaar: de zon staat in Nederland maar zo'n 7 tot 8 uur boven de horizon. Daarna worden de dagen weer langer.",
+          "source": {
+            "name": "Rodi Media",
+            "url": "https://www.rodi.nl/zaanstad/nieuws/362192/wanneer-is-de-kortste-dag-"
+          }
+        },
+        {
+          "when": "Vr 25 dec",
+          "text": "Eerste kerstdag; zaterdag 26 december is het tweede kerstdag."
+        },
+        {
+          "when": "Vóór 31 dec",
+          "text": "Overstappen van zorgverzekering? Zeg je huidige polis uiterlijk 31 december op; je hebt dan tot 31 januari om een nieuwe af te sluiten, die met terugwerkende kracht op 1 januari ingaat. De basispremie wordt in 2027 gemiddeld € 173 per maand, bijna € 15 meer dan nu, en het eigen risico gaat naar € 400.",
+          "source": {
+            "name": "Overstappen.nl",
+            "url": "https://www.overstappen.nl/nieuws/zorgpremies-2027-bekend-alle-polissen-duurder-premiekloof-stijgt-naar-649-euro-per-jaar/"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Wereld",
+          "title": "Japan verhoogt rente naar hoogste stand in 31 jaar",
+          "text": "De Japanse centrale bank heeft vrijdag de rente verhoogd van 1,25 naar 1,5 procent, het hoogste niveau in ongeveer 31 jaar. Het is de derde verhoging dit jaar, na juni en september; zeven van de negen bestuursleden stemden voor. De inflatie in Japan liep in november op naar 2,5 procent, vooral door duurdere energie: stroom kostte ruim 10 procent meer dan een jaar eerder. Volgens de bank sijpelen de hogere prijzen nu duidelijk door naar andere producten en diensten. Ze wil de rente verder verhogen als economie en prijzen zich ontwikkelen zoals verwacht; het volgende besluit valt op 22 januari. Daarmee gaat Japan dezelfde kant op als de ECB, die donderdag de rente verhoogde, en de Amerikaanse centrale bank eerder deze maand.",
+          "why": "Ook buiten Europa stijgt de rente door duurdere energie: geld lenen wordt wereldwijd duurder in plaats van goedkoper.",
+          "img": {
+            "commons": "File:Bank of Japan headquarters in Tokyo, Japan.jpg"
+          },
+          "wiki": "Bank_of_Japan_Headquarters",
+          "sources": [
+            {
+              "name": "Stock Analysis",
+              "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+            },
+            {
+              "name": "SmartScope",
+              "url": "https://smartscope.blog/en/blog/bank-japan-raises-policy-rate-around-1-5-2026/"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "DNB: economie groeit veel harder dan verwacht, inflatie blijft hoog",
+          "text": "De Nederlandse economie groeit dit jaar met 1,8 procent, verwacht De Nederlandsche Bank in haar najaarsraming. Dat is een vol procentpunt meer dan DNB in juni dacht. De belangrijkste aanjager is de wereldwijde investeringsgolf in kunstmatige intelligentie: daardoor groeit de wereldhandel en verkopen Nederlandse chipbedrijven en hun toeleveranciers meer. Ook huishoudens geven meer uit, dankzij hogere inkomens en een lage werkloosheid. Volgend jaar blijft de groei rond 1,8 procent, in 2028 zakt die naar 1,4 procent.\n\nDe keerzijde is de inflatie: 2,8 procent dit jaar, 2,9 procent in 2027 en pas in 2028 weer 2,3 procent. De duurdere energie werkt met vertraging door in andere prijzen, en de krappe arbeidsmarkt duwt de lonen omhoog. Een gemiddeld huishouden is volgend jaar 5,4 procent van zijn besteedbaar inkomen kwijt aan energie, tegen 4,8 procent dit jaar. Wordt energie nog veel duurder, dan rekent DNB in het zwaarste scenario met 0,9 procent groei en 4,5 procent inflatie in 2027. De werkloosheid blijft rond 4 procent.",
+          "why": "Werk en omzet blijven er voorlopig, maar boodschappen en energie worden ook volgend jaar sneller duurder dan de 2 procent waar de ECB naar streeft.",
+          "img": {
+            "commons": "File:NederlandscheBank.jpg"
+          },
+          "wiki": "De_Nederlandsche_Bank",
+          "sources": [
+            {
+              "name": "DNB",
+              "url": "https://www.dnb.nl/algemeen-nieuws/persbericht-2026/economie-groeit-harder-dan-verwacht-inflatie-hardnekkig"
+            },
+            {
+              "name": "DNB (achtergrond)",
+              "url": "https://www.dnb.nl/algemeen-nieuws/achtergrond-2026/de-uitvoer-stuwt-de-nederlandse-groei-maar-energieprijzen-blijven-knellen"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "Vanaf 1 januari: zzp'er onder 39 euro per uur kan zich makkelijker werknemer noemen",
+          "text": "Op 1 januari gaat het rechtsvermoeden van een arbeidsovereenkomst in, heeft het kabinet vrijdag bevestigd. Een zzp'er die 39 euro of minder per uur verdient, kan zich er dan makkelijker op beroepen eigenlijk werknemer te zijn. Niet de zzp'er hoeft dat te bewijzen: de opdrachtgever moet aantonen dat er géén arbeidsovereenkomst is, bijvoorbeeld omdat er geen gezagsverhouding is en hij niet bepaalt hoe het werk wordt gedaan. Lukt dat niet, dan geldt de zzp'er als werknemer, met recht op onder meer loondoorbetaling bij ziekte en ontslagbescherming.\n\nDe Eerste Kamer nam de wet in juni aan; de uurgrens gaat jaarlijks mee met het minimumloon. Een laag tarief is niet verboden en maakt iemand niet automatisch werknemer: de rechter blijft naar de hele situatie kijken. Alleen de zzp'er zelf, of iemand namens hem, kan zich op het rechtsvermoeden beroepen; de Belastingdienst, de Arbeidsinspectie en het UWV kunnen het niet zelf toepassen.",
+          "why": "Werk je als zzp'er voor zo'n tarief, of huur je zzp'ers in onder die grens, leg dan vooraf goed vast waarom het om zelfstandig werk gaat.",
+          "img": {
+            "commons": "File:Kamer van Koophandel Gouda.JPG"
+          },
+          "wiki": "Tax_and_Customs_Administration",
+          "sources": [
+            {
+              "name": "Rijksoverheid",
+              "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/wet-rechtsvermoeden-gaat-vanaf-1-januari-in"
+            },
+            {
+              "name": "Onderneming.nl",
+              "url": "https://www.onderneming.nl/nieuws/wetgeving/wet-rechtsvermoeden-arbeidsovereenkomst-aangenomen-gevolgen-voor-zzpers-en-opdrachtgevers/"
+            },
+            {
+              "name": "Taxlive",
+              "url": "https://www.taxlive.nl/nl/documenten/vn-vandaag/wet-invoering-rechtsvermoeden-van-arbeidsovereenkomst-op-basis-van-uurtarief-aangenomen-door-eerste-kamer/"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "Boskalis verhuist na 116 jaar zijn zetel naar Luxemburg",
+          "text": "Baggeraar en maritiem bouwer Boskalis verplaatst zijn statutaire zetel en hoofdkantoor van Papendrecht naar Luxemburg. Het bedrijf, opgericht in 1910, maakte het vrijdag bekend in de Staatscourant. Boskalis zegt te kiezen voor een stabiel en voorspelbaar ondernemingsklimaat. De directe aanleiding is volgens president-commissaris en oud-topman Peter Berdowski de WAMCA, de wet die het makkelijker maakt om als groep een schadeclaim tegen een bedrijf te beginnen. Advocatenkantoren stappen daardoor volgens hem vaker naar de rechter.\n\nVolgens het bedrijf heeft de verhuizing geen gevolgen voor het personeel in Nederland; Boskalis heeft wereldwijd zo'n 11.000 medewerkers en doet ongeveer 85 procent van zijn werk in het buitenland. Minister Heinen (Financiën) sprak van 'een verkeerde trend', minister Herbert (Economische Zaken) noemde het 'heel teleurstellend'. Premier Jetten zei dat het kabinet de WAMCA al laat onderzoeken. Eerder verhuisden Unilever (2020) en Shell (2022) hun hoofdkantoor naar Londen.",
+          "why": "Na Shell en Unilever weer een bekend Nederlands bedrijf dat vertrekt; dat vergroot de druk op het kabinet om regels voor ondernemers eenvoudiger en voorspelbaarder te maken.",
+          "img": {
+            "commons": "File:Royal Boskalis Westminster Headquarters.jpg"
+          },
+          "wiki": "Boskalis",
+          "sources": [
+            {
+              "name": "TPO",
+              "url": "https://tpo.nl/2026/12/18/boskalis-zetel-luxemburg-wamca-verhuizing/"
+            },
+            {
+              "name": "Rijksoverheid (persconferentie)",
+              "url": "https://www.rijksoverheid.nl/documenten/2026/12/18/letterlijke-tekst-persconferentie-na-ministerraad-18-december-2026"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "Anthropic deelt honderden door AI gevonden biologische ideeën, met tot 100 miljoen dollar om ze te testen",
+          "text": "AI-bedrijf Anthropic heeft een openbare catalogus gepubliceerd met 270 mogelijke ontdekkingen in de moleculaire biologie, gevonden door zijn AI-model Claude. Duizenden Claude-agenten, AI-programma's die zelfstandig taken uitvoeren, zochten twee maanden lang in openbare gegevens over DNA en eiwitten. Ze kregen bijvoorbeeld tot 64.000 letters ruw DNA en moesten daar zelf opvallende patronen in vinden. Andere agenten controleerden de vondsten tegen bestaand onderzoek; wetenschappers van Anthropic kozen welke erin kwamen. Het zijn de eerste 270 van tienduizenden kandidaten.\n\nAnthropic noemt ze 'conjectures': vermoedens met sterk bewijs die nog niet met experimenten zijn bevestigd. Voorbeelden zijn aanwijzingen dat sommige virussen hun erfelijk materiaal in groepjes van acht letters lezen in plaats van de gebruikelijke drie, en een nieuwe familie geurreceptoren bij haaien. Geen enkel vermoeden is door andere wetenschappers beoordeeld, en Anthropic erkent dat een deel onjuist zal blijken of al bekend is. Universiteiten en non-profitinstellingen kunnen per vermoeden 120.000 dollar plus 100.000 dollar aan Claude-tegoed krijgen om het te testen, in totaal tot 100 miljoen dollar. De uitkomst moet binnen zes maanden openbaar, ook als het vermoeden niet klopt.",
+          "why": "Na de wiskunde schuift AI nu ook op naar biologisch onderzoek; of de ideeën kloppen, moet het lab uitwijzen.",
+          "img": {
+            "commons": "File:Illumina Genome Analyzer II System.jpg"
+          },
+          "wiki": "Genome",
+          "sources": [
+            {
+              "name": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+            },
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/conjectures"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1948,
+        "title": "Nederland valt de Indonesische hoofdstad Yogyakarta aan",
+        "text": "Op 19 december 1948 om half zes in de ochtend bombardeerden Nederlandse vliegtuigen het vliegveld Maguwo bij Yogyakarta, toen de hoofdstad van de Republiek Indonesië. Daarna landden zo'n 900 parachutisten uit 23 Dakota's. Het vliegveld, verdedigd door 47 licht bewapende cadetten, was na 25 minuten in Nederlandse handen. Nog dezelfde dag viel het grootste deel van de stad. President Soekarno, vicepresident Hatta en oud-premier Sjahrir werden gevangengenomen en naar het eiland Bangka gebracht.\n\nHet was de tweede 'politionele actie', zoals Nederland zijn grote operaties noemde om ze als binnenlandse ordehandhaving te presenteren. Indonesië had in 1945 de onafhankelijkheid uitgeroepen; Nederland wilde de dekolonisatie zelf sturen en de Republiek vervangen door een meegaander bestuur. Hoge vertegenwoordiger Beel zegde het Renville-akkoord van januari 1948 op, legercommandant Spoor wilde het Republikeinse leger in één klap uitschakelen.\n\nMilitair lukte de aanval, politiek werd het een nederlaag. Het Indonesische leger voerde onder de doodzieke generaal Soedirman een guerrilla, de VN-Veiligheidsraad eiste een staakt-het-vuren en de Verenigde Staten dreigden de Marshallhulp stop te zetten. In mei 1949 gaf Nederland toe; op 27 december 1949 droeg het de soevereiniteit over. In de hele oorlog stuurde Nederland ruim 200.000 militairen; meer dan 100.000 Indonesiërs en zo'n 5.000 Nederlandse militairen kwamen om.",
+        "now": "In 2022 concludeerde een groot onderzoek van onder meer het KITLV, het NIOD en het NIMH dat het Nederlandse leger in Indonesië stelselmatig extreem geweld gebruikte; premier Rutte bood daarvoor excuses aan. Na de oorlog kwamen ruim 300.000 mensen uit Indonesië naar Nederland, onder wie zo'n 12.500 Molukse KNIL-militairen en hun gezinnen.",
+        "fact": "Indonesië herdenkt 19 december elk jaar als Hari Bela Negara, de Dag van de Verdediging van de Staat, ter ere van de noodregering die na de val van Yogyakarta op Sumatra werd opgezet om te laten zien dat de Republiek nog bestond.",
+        "place": {
+          "name": "Yogyakarta, Indonesië",
+          "lat": -7.8,
+          "lon": 110.37,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:Nederlandse troepen trekken Djokjakarta binnen. Links een brandende auto, Bestanddeelnr 5111.jpg"
+        },
+        "wiki": "Operation_Kraai",
+        "sources": [
+          {
+            "name": "Wikipedia (Operation Kraai)",
+            "url": "https://en.wikipedia.org/wiki/Operation_Kraai"
+          },
+          {
+            "name": "NIOD (oorlog in cijfers)",
+            "url": "https://www.niod.nl/en/frequently-asked-questions/indonesian-war-independence-numbers"
+          },
+          {
+            "name": "Canon van Nederland",
+            "url": "https://www.canonvannederland.nl/en/indonesie"
+          },
+          {
+            "name": "Universiteit Leiden",
+            "url": "https://www.universiteitleiden.nl/en/news/2022/02/how-the-netherlands-systematically-used-extreme-violence-in-indonesia-and-hushed-this-up-afterwards"
+          },
+          {
+            "name": "BPS Indonesië (Hari Bela Negara)",
+            "url": "https://cilegonkota.bps.go.id/en/news/2024/12/19/132/hari-bela-negara-tahun-2024.html"
+          }
+        ]
+      },
+      "business": {
+        "title": "Een filmpje van 4.500 dollar dat Gillette pijn deed",
+        "who": "Dollar Shave Club · marketing en een helder aanbod",
+        "text": "In 2011 begonnen Michael Dubin en Mark Levine in Los Angeles Dollar Shave Club: scheermesjes in een abonnement, elke maand per post. Het goedkoopste pakket kostte 1 dollar per maand plus 2 dollar verzendkosten. Op 6 maart 2012 zette Dubin een filmpje op YouTube waarin hij zelf door een magazijn loopt en droog en grappig vertelt dat zijn mesjes goed én goedkoop zijn. Het kostte 4.500 dollar, betaald van zijn spaargeld. Binnen twee dagen kwamen er zo'n 12.000 bestellingen binnen.\n\nIn 2012 had marktleider Gillette 72 procent van de Amerikaanse scheermesjesmarkt. Vier jaar later, in 2016, had Dollar Shave Club 3,2 miljoen abonnees en de helft van de online verkoop van scheermesjes, ruim twee keer zoveel als Gillette. In juli 2016 kocht Unilever het bedrijf voor 1 miljard dollar contant.",
+        "lesson": "Een eenvoudig aanbod dat een echte ergernis van de klant oplost, plus één eerlijke boodschap met persoonlijkheid, kan meer doen dan een groot reclamebudget.",
+        "img": {
+          "commons": "File:Welcome Package Dollar Shave Club.jpg"
+        },
+        "wiki": "Dollar_Shave_Club",
+        "sources": [
+          {
+            "name": "TechCrunch (2012)",
+            "url": "https://techcrunch.com/2012/03/06/dollar-shave-club/amp/"
+          },
+          {
+            "name": "Entrepreneur",
+            "url": "https://www.entrepreneur.com/growing-a-business/how-dollar-shave-clubs-founder-built-a-1-billion-company/290539"
+          },
+          {
+            "name": "Fortune",
+            "url": "https://fortune.com/2016/07/21/billion-dollar-shave/"
+          },
+          {
+            "name": "Wikipedia (Dollar Shave Club)",
+            "url": "https://en.wikipedia.org/wiki/Dollar_Shave_Club"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Waarom blijft een kerstboom groen als andere bomen kaal zijn?",
+        "text": "Een loofboom laat in de herfst zijn bladeren vallen omdat hij ze 's winters niet kan bijhouden. Door een breed blad verdampt veel water, terwijl de wortels uit bevroren grond nauwelijks water kunnen opnemen. Zonder bladeren droogt de boom niet uit, en hij steekt geen energie in bladeren die toch kapotvriezen.\n\nEen naaldboom, zoals de Nordmannspar die in Nederland verreweg het meest als kerstboom wordt verkocht, doet het anders. Een naald is smal en dik, met weinig oppervlak. Ze zit in een dikke waslaag, en de huidmondjes, de kleine openingen waardoor water verdampt, liggen diep in de naald weggezonken. Zo verliest de naald weinig water. Bij kou trekt water uit de cellen naar de ruimtes ertussen; wat in de cel achterblijft is suikerrijker en bevriest minder snel, zodat ijskristallen de cellen niet kapotmaken.\n\nEen naald blijft meestal twee tot vijf jaar zitten en valt dan van ouderdom af, terwijl er steeds nieuwe bijkomen. Daardoor is de boom nooit kaal. In Nederland worden er per jaar zo'n 2,2 tot 2,5 miljoen echte kerstbomen verkocht.",
+        "short": "Naalden zijn zo gebouwd dat ze weinig water verliezen en tegen vorst kunnen, dus een naaldboom hoeft ze in de winter niet af te gooien.",
+        "img": {
+          "commons": "File:Abies nordmanniana snow.jpg"
+        },
+        "wiki": "Abies_nordmanniana",
+        "sources": [
+          {
+            "name": "Let's Talk Science",
+            "url": "https://letstalkscience.ca/educational-resources/stem-explained/how-do-trees-survive-in-winter"
+          },
+          {
+            "name": "EarthDate",
+            "url": "https://www.earthdate.org/node/410"
+          },
+          {
+            "name": "WorldAtlas",
+            "url": "https://www.worldatlas.com/forests/why-evergreens-keep-their-needles-all-winter.html"
+          },
+          {
+            "name": "Rabobank (kerstbomenmarkt)",
+            "url": "https://www.rabobank.nl/kennis/d011331850-verkoop-van-kerstbomen-stabiel-en-steeds-duurzamer"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-18",
       "intro": "De ECB verhoogt de rente voor de derde keer dit jaar, naar 2,75 procent, maar de grote banken geven daar weinig van door; de werkloosheid loopt op naar 4,2 procent, en Science kiest AI in de wiskunde als doorbraak van het jaar.",
@@ -2234,183 +2471,6 @@
       "learned": {
         "text": "Deze week kwamen er 34 duimpjes binnen: 27 keer 👍 en 7 keer 👎. De lessen vallen goed: de ondernemersles, Op deze dag en Hoe werkt het? kregen bijna alleen 👍, van jullie allebei. Bij het nieuws zie ik een duidelijker patroon. Berichten over hacks, datalekken en rechtszaken (HEMA, de cadeaukaarten, Icecat tegen OpenAI, de zonnepanelen) kregen 👎, vooral van Bart. Nieuws over geld (inflatie, mkb-leningen, Buffett) en over wetenschap en gezondheid (El Niño, Sanquin, het alcoholonderzoek) kreeg 👍, vooral van Anne. De enige 👎 bij een les was de weduweverbranding (Bart); één stem is te weinig voor een conclusie.\n\nDe komende week laat ik hacks, datalekken en rechtszaken daarom weg, tenzij ze jullie direct raken, en zoek ik vaker nieuws over geld en wetenschap. Vandaag heb ik al een paar hack- en beveiligingsberichten overgeslagen. De lessen houd ik zoals ze zijn."
       }
-    },
-    {
-      "date": "2026-12-05",
-      "intro": "Opdrachtgevers zijn voorzichtiger met zzp'ers, maar ook in 2027 komen er geen boetes voor schijnzelfstandigheid, en tegenvallende omzet bij OpenAI zet AI-aandelen en bitcoin flink onder druk.",
-      "today": [
-        {
-          "time": "Hele dag",
-          "text": "Door de hack bij Intersolve blijven de meeste cadeaukaarten ook dit Sinterklaasweekend onbruikbaar; bewaar kaart en kassabon, het tegoed is niet automatisch weg.",
-          "source": {
-            "name": "NU.nl",
-            "url": "https://www.nu.nl/economie/6418822/cadeaukaarten-door-cyberaanval-ook-tijdens-sinterklaasweekend-onbruikbaar.html"
-          }
-        },
-        {
-          "time": "Avond",
-          "text": "Sinterklaasavond: pakjesavond."
-        },
-        {
-          "time": "20:00",
-          "text": "Fortnite: het live-evenement 'Out Of Time' sluit Chapter 7 af (pre-show vanaf 19:20); Chapter 8 begint daarna, maar een precies tijdstip heeft Epic nog niet genoemd.",
-          "source": {
-            "name": "The Click",
-            "url": "https://www.theclick.gg/?p=132491"
-          }
-        }
-      ],
-      "week": [
-        {
-          "when": "Di 8 dec",
-          "text": "Om 06:30 publiceert het CBS de definitieve inflatie over november. Volgens de snelle raming zakte die naar 3,4 procent.",
-          "source": {
-            "name": "CBS publicatiekalender",
-            "url": "https://www.cbs.nl/en-gb/publication-calendar"
-          }
-        },
-        {
-          "when": "Wo 9 dec",
-          "text": "Om 20:00 Nederlandse tijd maakt de Amerikaanse centrale bank (Fed) haar rentebesluit bekend. Beleggers rekenen vrijwel zeker op een verhoging met een kwart procentpunt, vanaf de huidige 3,75 tot 4 procent.",
-          "source": {
-            "name": "Regards of Wall Street",
-            "url": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
-          }
-        }
-      ],
-      "items": [
-        {
-          "topic": "Economie & geld",
-          "title": "Opdrachtgevers huiveriger voor zzp'ers, maar ook in 2027 geen boetes",
-          "text": "Ruim een derde (37 procent) van de zzp'ers die voor opdrachtgevers werken, merkt dat die zich anders opstellen sinds de Belastingdienst in 2025 weer controleert op schijnzelfstandigheid (wet DBA). Ze krijgen minder of kortere opdrachten en vaker extra voorwaarden. Dat blijkt uit onderzoek van de KVK onder 1.718 ondernemers. Twee op de vijf zzp'ers hebben hun manier van werken aangepast, vooral door voor meer opdrachtgevers tegelijk te werken. Van de mkb-bedrijven die zzp'ers inhuren, heeft drie op de vijf maatregelen genomen, zoals minder afhankelijk worden van zzp'ers of contracten aanpassen. Tegelijk zegde minister Aartsen (Werk en Participatie) donderdag in de Tweede Kamer toe dat opdrachtgevers ook in 2027 geen verzuimboetes krijgen voor schijnzelfstandigheid. Die 'zachte landing' duurt tot de nieuwe Zelfstandigenwet ingaat, naar verwachting in 2028. De Belastingdienst blijft wel controleren: naheffingen blijven mogelijk, en bij opzet of grove schuld kan sinds dit jaar ook een boete volgen.",
-          "why": "Voor zzp'ers en hun opdrachtgevers verandert er volgend jaar weinig: de controle blijft, maar een boete voor een verkeerd ingeschatte opdracht komt er voorlopig niet.",
-          "img": {
-            "commons": "File:Kamer van Koophandel Gouda.JPG"
-          },
-          "wiki": "Tax_and_Customs_Administration",
-          "sources": [
-            {
-              "name": "Accountancy Vanmorgen (KVK-onderzoek)",
-              "url": "https://www.accountancyvanmorgen.nl/2026/12/04/handhaving-wet-dba-leidt-tot-minder-zzp-inhuur-en-hogere-kosten-bij-mkb"
-            },
-            {
-              "name": "Accountant.nl",
-              "url": "https://www.accountant.nl/nieuws/2026/12/kvk-opdrachtgevers-terughoudender-met-zzpers-door-naleving-wet"
-            },
-            {
-              "name": "Accountancy Vanmorgen (zachte landing)",
-              "url": "https://www.accountancyvanmorgen.nl/2026/12/04/zachte-landing-handhaving-schijnzelfstandigheid-verlengd-tot-nieuwe-zelfstandigenwet"
-            }
-          ]
-        },
-        {
-          "topic": "Tech & AI",
-          "title": "Omzet OpenAI blijft achter, AI-aandelen en bitcoin onderuit",
-          "text": "OpenAI, het bedrijf achter ChatGPT, zat eind november op een jaaromzet van zo'n 50 miljard dollar. Dat is nauwelijks meer dan twee maanden eerder en bijna 20 procent onder het eigen doel voor het vierde kwartaal, meldde The Wall Street Journal vrijdag. Het nieuwste model, GPT-6.2, sloeg minder aan dan gehoopt. Volgens de Financial Times wil OpenAI bovendien minder nieuw geld ophalen dan gepland: maximaal 20 miljard dollar in plaats van 30 miljard. Omdat OpenAI een van de grootste kopers van rekenkracht is, schrokken beleggers. Chipmaker Nvidia zakte bijna 8 procent, ook door berichten dat het zijn kwartaalverslag opnieuw later indient. In Europa daalden chipbedrijven als ASM International en BE Semiconductor zo'n 3 tot 5 procent. Een zwak Amerikaans banenrapport, met 6.000 banen minder in november, drukte de stemming verder. De Nasdaq sloot 2,4 procent lager, de S&P 500 1,5 procent. Bitcoin zakte voor het eerst in twee jaar onder de 50.000 dollar.",
-          "why": "Een dag van 1,5 procent min is voor je VUSA geen crash, maar het laat zien hoe sterk de beurs leunt op de verwachtingen rond AI.",
-          "img": {
-            "commons": "File:Nasdaq MarketSite (51494550508).jpg"
-          },
-          "wiki": "Nasdaq_MarketSite",
-          "sources": [
-            {
-              "name": "Investing.com",
-              "url": "https://uk.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5018491"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
-            },
-            {
-              "name": "Yahoo Finance (live)",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-            }
-          ]
-        }
-      ],
-      "history": {
-        "year": 1941,
-        "title": "Het Rode Leger slaat terug voor Moskou",
-        "text": "Op 5 december 1941, om drie uur 's nachts en bij zo'n 30 graden vorst, viel het Sovjet-Kalininfront ten noordwesten van Moskou de Duitse linies aan. Een dag later volgden het Westfront van generaal Georgi Zjoekov en het Noordwestfront. Het was het eerste grote tegenoffensief van het Rode Leger in de oorlog. De Duitse Legergroep Midden stond op dat moment vlak voor de hoofdstad: op 2 december had een Duitse verkenningseenheid Chimki bereikt, zo'n 30 kilometer van het Kremlin.\n\nHitler wilde Moskou met Operatie Tyfoon, begonnen op 2 oktober, nog voor de winter innemen. De Duitse legerleiding rekende erop dat het Rode Leger na de enorme verliezen van die zomer en herfst geen reserves meer had. Dat bleek een misrekening. Stalin had in stilte nieuwe legers opgebouwd, deels met divisies uit Siberië en het Verre Oosten, die hij kon missen omdat hij verwachtte dat Japan de Sovjet-Unie niet zou aanvallen. Het tegenoffensief begon met ongeveer 1,1 miljoen man, 774 tanks en zo'n 1.000 vliegtuigen, nauwelijks meer dan de Duitsers. Maar de Duitse troepen waren uitgeput, hadden nauwelijks winteruitrusting, en motoren en wapens bevroren.\n\nKlin viel op 15 december terug in Sovjethanden. Hitler verbood zijn generaals terug te trekken, ontsloeg op 19 december opperbevelhebber Walther von Brauchitsch en nam het bevel over het leger zelf over. Tot maart 1942 dreef het Rode Leger de Duitsers op sommige plekken zo'n 280 kilometer terug. Over de hele slag om Moskou schatten historici de Duitse verliezen op 250.000 tot 400.000 doden en gewonden, de Sovjetverliezen op 600.000 tot 1,3 miljoen. Duitsland had zijn plan om de Sovjet-Unie in één veldtocht te verslaan definitief verloren.",
-        "now": "In Rusland is 5 december wettelijk een 'Dag van militaire eer', ter herinnering aan het begin van het tegenoffensief bij Moskou.",
-        "fact": "Veldmaarschalk Fedor von Bock noteerde op 30 november min 45 graden, maar volgens de officiële Sovjet-weermetingen werd het die december niet kouder dan min 28,8 graden.",
-        "place": {
-          "name": "Moskou, Rusland",
-          "lat": 55.7558,
-          "lon": 37.6173,
-          "span": 3
-        },
-        "img": {
-          "commons": "File:RIAN archive 429 Fresh forces going to the front.jpg"
-        },
-        "wiki": "Battle_of_Moscow",
-        "sources": [
-          {
-            "name": "Wikipedia (Battle of Moscow)",
-            "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow"
-          },
-          {
-            "name": "Warfare History Network",
-            "url": "https://warfarehistorynetwork.com/article/zhukov-strikes-back/"
-          },
-          {
-            "name": "Echoes of Battle",
-            "url": "https://echoesofbattle.com/blog/on-this-day-december-5"
-          },
-          {
-            "name": "World History Encyclopedia",
-            "url": "https://www.worldhistory.org/article/2686/battle-of-moscow-in-1941-2"
-          },
-          {
-            "name": "Wikipedia (Days of Military Honour)",
-            "url": "https://en.wikipedia.org/wiki/Days_of_Military_Honour"
-          }
-        ]
-      },
-      "business": {
-        "title": "Cisco: goed bedrijf, 25 jaar wachten",
-        "who": "Cisco · de dotcom-zeepbel, waardering en geduld",
-        "text": "Cisco maakt de routers en switches waar het internet over loopt. Eind maart 2000 was het even het waardevolste bedrijf ter wereld, met een beurswaarde van ruim 550 miljard dollar. Dat was niet zomaar luchtfietserij: de omzet was gegroeid van zo'n 2 miljard dollar in 1995 naar 19 miljard in 2000. Maar beleggers betaalden per aandeel ongeveer 200 keer de jaarwinst, alsof die groei eindeloos zou doorgaan.\n\nToen de internetzeepbel knapte, viel de omzet terug en zakte het aandeel tot eind 2002 bijna 90 procent. Het bedrijf zelf herstelde wel: in 2023 was de omzet zo'n 56 miljard dollar, bijna drie keer zoveel als in 2000. Toch sloot het aandeel pas op 10 december 2025 weer boven de slotkoers van maart 2000 (80,06 dollar). Wie op de top had gekocht, wachtte ruim 25 jaar om aan de koers niets meer te verliezen.",
-        "lesson": "Een goed bedrijf is niet vanzelf een goede belegging: de prijs die je betaalt bepaalt je rendement. Juist als een hele sector in de mode is, loont spreiding en geduld meer dan achter de hype aan lopen.",
-        "img": {
-          "commons": "File:Cisco Systems Headquarters (Building 10), Cisco San Jose Main Campus.jpg"
-        },
-        "wiki": "Cisco",
-        "sources": [
-          {
-            "name": "Sherwood News",
-            "url": "https://www.sherwood.news/markets/after-a-quarter-century-cisco-surpasses-dot-com-bubble-closing-high/"
-          },
-          {
-            "name": "Wccftech",
-            "url": "https://wccftech.com/24-years-ago-cisco-beat-microsoft-became-worlds-most-valuable-company/"
-          },
-          {
-            "name": "Cisco Heritage",
-            "url": "https://heritage.cisco.com/2000_marketcap/"
-          }
-        ]
-      },
-      "howto": {
-        "title": "Hoe smelt strooizout het ijs?",
-        "text": "Op ijs ligt bijna altijd een flinterdun laagje vloeibaar water. Strooizout, gewoon natriumchloride zoals keukenzout maar grover en minder zuiver, lost daarin op. De opgeloste zoutdeeltjes zitten de watermoleculen in de weg, waardoor die moeilijker weer een vast ijsrooster vormen: het vriespunt zakt. Het ijs aan de rand smelt, daarin lost weer zout op, en zo werkt het zout zich door de ijslaag heen.\n\nHoe kouder het is, hoe slechter het werkt. Het mengsel van zout en smeltwater bevriest pas weer onder ongeveer min 10 graden. Bij min 5 graden smelt een kilo zout zo'n 11,5 kilo ijs. Bij regen heeft strooien weinig zin, omdat het zout dan wegspoelt.\n\nRijkswaterstaat strooit het liefst vooraf, voordat het glad wordt, en maakt het zout eerst nat met pekel (zout water). Dat lost sneller op, blijft beter op de weg liggen en de wagens kunnen 70 in plaats van 40 kilometer per uur rijden. Met 577 strooiwagens zijn alle 3.300 kilometer rijksweg binnen twee uur gestrooid. Aan het begin van de winter ligt er 250 miljoen kilo zout klaar.",
-        "short": "Zout verlaagt het vriespunt van water, zodat ijs smelt en de weg pas onder ongeveer min 10 graden weer bevriest.",
-        "img": {
-          "commons": "File:Nat zoutstrooier van Rijkswaterstaat.JPG"
-        },
-        "wiki": "Winter_service_vehicle",
-        "sources": [
-          {
-            "name": "Rijkswaterstaat",
-            "url": "https://www.rijkswaterstaat.nl/wegen/wegbeheer/winter-op-de-weg/strooien-en-zout"
-          },
-          {
-            "name": "Radar (AVROTROS)",
-            "url": "https://radar.avrotros.nl/artikel/strooizout-wat-is-het-en-hoe-werkt-het-8040"
-          }
-        ]
-      },
-      "brief": []
     }
   ]
 }
