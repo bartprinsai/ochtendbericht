@@ -904,6 +904,30 @@
       "titel": "OpenAI zegt ook het vermoeden van Beal te hebben bewezen",
       "lezer": "Bart",
       "stem": -1
+    },
+    {
+      "dag": "2026-12-18",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Hoe weet een radiogestuurde klok precies hoe laat het is?",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-18",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "ECB verhoogt rente naar 2,75 procent, grote banken geven weinig door",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-18",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Werkloosheid loopt op naar 4,2 procent",
+      "lezer": "Bart",
+      "stem": 1
     }
   ]
 }
