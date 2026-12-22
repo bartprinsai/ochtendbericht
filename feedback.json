@@ -1008,6 +1008,22 @@
       "titel": "Maastricht krijgt monument voor zwarte Amerikaanse bevrijders",
       "lezer": "Bart",
       "stem": -1
+    },
+    {
+      "dag": "2026-12-22",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Röntgen maakt de eerste röntgenfoto van een hand",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-22",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Waarom gebruikt ledverlichting zo weinig stroom?",
+      "lezer": "Anne",
+      "stem": 1
     }
   ]
 }
