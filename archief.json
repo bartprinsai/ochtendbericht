@@ -105,6 +105,11 @@
       "date": "2026-12-21",
       "who": "Coca-Cola · marketing en klanten laten proeven",
       "title": "Coca-Cola gaf miljoenen glazen weg om bekend te worden"
+    },
+    {
+      "date": "2026-12-22",
+      "who": "ASML · klanten laten meefinancieren",
+      "title": "ASML liet zijn klanten de dure EUV-gok meebetalen"
     }
   ],
   "history": [
@@ -212,6 +217,11 @@
       "date": "2026-12-21",
       "year": 1988,
       "title": "Een bom haalt Pan Am-vlucht 103 neer boven Lockerbie"
+    },
+    {
+      "date": "2026-12-22",
+      "year": 1895,
+      "title": "Röntgen maakt de eerste röntgenfoto van een hand"
     }
   ],
   "howto": [
@@ -298,6 +308,10 @@
     {
       "date": "2026-12-21",
       "title": "Hoe leest de kassa een streepjescode?"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Waarom gebruikt ledverlichting zo weinig stroom?"
     }
   ]
 }
