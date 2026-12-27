@@ -1,6 +1,153 @@
 {
-  "updated": "2026-12-26T06:40:20+01:00",
+  "updated": "2026-12-27T06:35:02+01:00",
   "days": [
+    {
+      "date": "2026-12-27",
+      "intro": "De euro verloor dit jaar bijna 9 procent tegenover de dollar, wat jullie ETF's in euro's extra opleverde; donderdag is de eerste jaarwisseling met het vuurwerkverbod, en per 1 januari gaan naast de zelfstandigenaftrek ook de starters-, meewerk- en stakingsaftrek flink omlaag.",
+      "today": [],
+      "week": [
+        {
+          "when": "Do 31 dec",
+          "text": "Eerste jaarwisseling met het landelijke vuurwerkverbod: alleen F1-vuurwerk, zoals sterretjes, knalerwtjes en trektouwtjes, is nog toegestaan. Ander vuurwerk kopen, in huis hebben of afsteken is strafbaar, ook als je het in België of Duitsland hebt gekocht.",
+          "source": {
+            "name": "Rijksoverheid",
+            "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+          }
+        },
+        {
+          "when": "Vr 1 jan",
+          "text": "Naast de zelfstandigenaftrek gaan ook andere ondernemersaftrekken omlaag: de startersaftrek van 2.123 naar 10 euro, de meewerkaftrek (voor een partner die minstens 525 uur per jaar meewerkt in je zaak) met driekwart, en de stakingsaftrek bij het stoppen van je bedrijf van maximaal 3.630 naar 908 euro.",
+          "source": {
+            "name": "ZZP Nederland",
+            "url": "https://www.zzp-nederland.nl/nieuws/dit-verandert-er-1-januari-2027-voor-zelfstandige-ondernemers"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Euro dit jaar bijna 9 procent minder waard tegenover de dollar",
+          "text": "De euro is in 2026 bijna 9 procent in waarde gedaald ten opzichte van de dollar, de grootste daling in één jaar sinds 2015. Eind 2025 kostte een euro nog 1,175 dollar; op 24 december, de laatste officiële koers van de ECB voor de feestdagen, was dat 1,0695 dollar. Wie 100 dollar nodig heeft, betaalt daar nu zo'n 93,50 euro voor, tegen 85,10 euro een jaar geleden.\n\nVolgens BNR-econoom Han de Jong is het een combinatie van een zwakke euro en een sterke dollar. De Amerikaanse economie groeit harder dan de Europese, mede door de grote investeringen in AI, en politieke onrust in Frankrijk drukt op de euro. Opvallend, want door de Amerikaanse importheffingen werd vooraf eerder het omgekeerde verwacht. Het jaar is nog niet om, dus de koers kan nog iets veranderen.",
+          "why": "Voor jullie VUSA en VWRL is het gunstig: de Amerikaanse aandelen daarin zijn alleen al door de duurdere dollar zo'n 9 procent meer euro's waard geworden, terwijl alles wat in dollars wordt afgerekend, zoals Amerikaanse abonnementen en brandstof, juist duurder wordt.",
+          "img": {
+            "commons": "File:ECB headquarters, Frankfurt 140827 1.jpg"
+          },
+          "wiki": "European_Central_Bank",
+          "sources": [
+            {
+              "name": "BNR",
+              "url": "https://www.bnr.nl/nieuws/economie/10617700/waarde-euro-daalt-in-turbulent-2026-negen-procent-ten-opzichte-van-dollar"
+            },
+            {
+              "name": "Crypto Insiders (ECB-koersen)",
+              "url": "https://www.crypto-insiders.nl/finance/euro-verliest-dit-jaar-bijna-9-procent-tegenover-de-dollar/"
+            },
+            {
+              "name": "Business AM",
+              "url": "https://businessam.be/euro-stevent-af-op-grootste-jaarlijkse-daling-sinds-2015-door-sterke-dollar-en-politieke-onrust-in-frankrijk"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1831,
+        "title": "Darwin vertrekt met de Beagle",
+        "text": "Op 27 december 1831 verliet HMS Beagle de haven van Plymouth, nadat het schip twee keer door zware zuidwesterstormen was teruggedreven. De Beagle was een kleine oorlogsbrik uit 1820, zo'n 27,5 meter lang, omgebouwd tot meetschip. Aan boord waren 74 mensen. De Britse marine had kapitein Robert FitzRoy, toen 26, een duidelijke opdracht gegeven: de kusten van Zuid-Amerika in kaart brengen voor de scheepvaart en met 22 scheepschronometers de lengtegraad op plekken rond de wereld nauwkeurig vastleggen.\n\nFitzRoy wilde een ontwikkelde reisgenoot aan boord: een kapitein stond op zo'n lange reis vrijwel alleen, en zijn voorganger op de eerste reis van de Beagle had zich van het leven beroofd. Zo kwam de 22-jarige Charles Darwin aan boord, net afgestudeerd in Cambridge en aanbevolen door zijn hoogleraar John Henslow. Hij kreeg niets betaald en zijn vader was eerst tegen. Darwin was vooral in het begin zwaar zeeziek. De reis was gepland op twee jaar en duurde bijna vijf: pas op 2 oktober 1836 was de Beagle terug.\n\nDarwin bracht in die tijd ruim drie jaar aan land door en zo'n anderhalf jaar op zee. Hij vond reusachtige fossielen van uitgestorven zoogdieren in Argentinië en verzamelde in september 1835 op de Galápagoseilanden alles wat hij aan dieren en planten kon vinden. Zijn kisten met vondsten en aantekeningen vormden de basis voor de evolutietheorie, die hij pas 23 jaar na zijn terugkeer publiceerde. FitzRoy, een gelovig man, keerde zich later juist tegen die theorie.",
+        "now": "Darwins On the Origin of Species uit 1859 is nog altijd de basis van de biologie. Het Beagle-kanaal bij Vuurland, op de grens van Argentinië en Chili, draagt nog steeds de naam van het schip.",
+        "fact": "De Beagle was het eerste schip dat de wind vastlegde met de schaal van Beaufort, dezelfde windkracht die nu in elk weerbericht staat.",
+        "place": {
+          "name": "Plymouth, Verenigd Koninkrijk",
+          "lat": 50.3655,
+          "lon": -4.1427,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:HMS Beagle by Conrad Martens.jpg"
+        },
+        "wiki": "HMS_Beagle",
+        "sources": [
+          {
+            "name": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/smart-news/on-this-day-in-1831-charles-darwin-embarked-on-a-journey-that-led-to-his-groundbreaking-theory-of-evolution-by-natural-selection-180985740/"
+          },
+          {
+            "name": "Darwin Correspondence Project",
+            "url": "https://darwinproject.ac.uk/voyage-beagle"
+          },
+          {
+            "name": "Royal Museums Greenwich",
+            "url": "https://www.rmg.co.uk/discover/explore/hms-beagle"
+          },
+          {
+            "name": "Wikipedia (Second voyage of HMS Beagle)",
+            "url": "https://www.wikiwand.com/en/Voyage_of_the_Beagle"
+          },
+          {
+            "name": "HISTORY",
+            "url": "https://www.history.com/this-day-in-history/december-27/hms-beagle-departs-england"
+          }
+        ]
+      },
+      "business": {
+        "title": "Thuisbezorgd kocht Grubhub voor 7,3 miljard en verkocht het voor een tiende",
+        "who": "Jitse Groen en Just Eat Takeaway · overnemen op het hoogtepunt",
+        "text": "Jitse Groen begon Thuisbezorgd.nl in 2000 als 21-jarige student aan de Universiteit Twente. Na de fusie met het Britse Just Eat was het in 2020 een van de grootste maaltijdplatforms van Europa, en de coronatijd joeg het aandeel op naar een piek van 110,65 euro. In juni 2020 kocht Just Eat Takeaway het Amerikaanse Grubhub voor 7,3 miljard dollar, volledig betaald in eigen aandelen. Uber, dat ook belangstelling had, viste achter het net.\n\nIn de Verenigde Staten groeiden DoorDash en Uber Eats echter veel harder. Begin 2024 ging nog maar 8 procent van de Amerikaanse uitgaven aan bezorgmaaltijden naar Grubhub, tegen 67 procent naar DoorDash en 23 procent naar Uber Eats. In november 2024 verkocht Just Eat Takeaway Grubhub voor 650 miljoen dollar, ongeveer een tiende van de aankoopprijs. Het aandeel stond toen al zo'n 90 procent onder de top. In 2025 nam techinvesteerder Prosus het hele concern over voor 20,30 euro per aandeel, samen 4,1 miljard euro.",
+        "lesson": "Een overname op het hoogtepunt van een hype is duur, ook als je met eigen aandelen betaalt. Kijk niet naar de groei van één uitzonderlijk jaar, maar naar de vraag of het bedrijf sterk blijft als de concurrentie aantrekt.",
+        "img": {
+          "commons": "File:Just Eat delivery hub near the Oval.jpg"
+        },
+        "wiki": "Just_Eat_Takeaway.com",
+        "sources": [
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/chicago/news/grubhub-sold-wonder-group"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2024-11-13/us-startup-buys-just-eat-takeaway-s-grubhub-for-650-million"
+          },
+          {
+            "name": "VRT NWS (2020)",
+            "url": "https://www.vrt.be/vrtnws/nl/2020/06/11/just-eat-takeaway-neemt-grubhub-over-en-wordt-grootste-maaltijdb/"
+          },
+          {
+            "name": "NL Times",
+            "url": "https://nltimes.nl/2025/02/24/just-eat-takeaway-acquired-eu41-billion-deal"
+          },
+          {
+            "name": "Quintessence Vermogensbeheer",
+            "url": "https://quintessencevermogensbeheer.nl/het-einde-van-just-eat-takeaway-als-zelfstandige-beurslieveling/"
+          },
+          {
+            "name": "Wikipedia (Jitse Groen)",
+            "url": "https://en.wikipedia.org/wiki/Jitse_Groen"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Waarom krijg je pas een dag na het sporten spierpijn?",
+        "text": "Spierpijn na een ongewone inspanning, zoals een lange wandeling bergaf of de eerste keer weer naar de sportschool, komt meestal pas na een dag opzetten. Het ergst is het 24 tot 72 uur na de inspanning; binnen ongeveer een week is het weer over. Het komt vooral door bewegingen waarbij een spier zich aanspant terwijl hij langer wordt, zoals je bovenbeenspieren die remmen als je een heuvel of trap afloopt. Dat heet een excentrische beweging.\n\nDaarbij ontstaan piepkleine beschadigingen in de spiervezels en het bindweefsel eromheen. Het lichaam ruimt die op met een ontstekingsreactie, die zo'n 6 tot 12 uur na het sporten op gang komt. Stoffen die daarbij vrijkomen, maken de pijnzenuwen gevoeliger; daarom doet de spier pas later pijn. Melkzuur is niet de oorzaak: dat is binnen een uur na het sporten al uit je bloed verdwenen.\n\nHet goede nieuws: na één keer zijn dezelfde spieren een paar weken beter beschermd tegen die beweging. Rekken voor of na het sporten voorkomt spierpijn niet; rustig bewegen, massage of een warm bad kan wel een beetje helpen.",
+        "short": "Spierpijn is een vertraagde ontstekingsreactie op piepkleine beschadigingen in je spieren, vooral na remmende bewegingen, en niet de schuld van melkzuur.",
+        "img": {
+          "commons": "File:Stockholm HYROX lunges.jpg"
+        },
+        "wiki": "Delayed_onset_muscle_soreness",
+        "sources": [
+          {
+            "name": "Wikipedia (Delayed onset muscle soreness)",
+            "url": "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
+          },
+          {
+            "name": "Fontys Sporthogeschool",
+            "url": "https://fontys.nl/Nieuws/spierpijn.htm"
+          }
+        ]
+      },
+      "brief": [],
+      "learned": {
+        "text": "Het was een stille kerstweek: er kwamen maar vijf duimpjes binnen, allemaal vóór de kerstdagen. Anne gaf 👍 aan de ondernemersles over Action uit Enkhuizen, aan de kleuren in vuurwerk, de ledlamp en de eerste röntgenfoto. Bart gaf 👎 aan het bericht over het monument in Maastricht voor zwarte Amerikaanse bevrijders. Met zo weinig stemmen is het te vroeg voor nieuwe conclusies.\n\nWel past het in wat ik eerder zag: Hoe werkt het? en de lessen vallen goed, en bij nieuws over geschiedenis trekt een herdenking of monument minder dan een echte vondst of nieuw onderzoek. Zulke geschiedenisberichten neem ik daarom alleen nog op als er echt iets nieuws ontdekt is."
+      }
+    },
     {
       "date": "2026-12-26",
       "intro": "Chatbots laten volgens onderzoek in Science vaak hun veilige medische advies los zodra een patiënt tegensputtert, Tweede Kerstdag blijft zacht met 's avonds regen, en per 1 januari daalt de zelfstandigenaftrek naar 900 euro.",
@@ -2448,174 +2595,6 @@
       "brief": [
         "Bij een aardbeving met een kracht van 5,4 tot 5,8 in de Chinese provincie Gansu zijn maandagochtend vroeg (lokale tijd) tientallen mensen om het leven gekomen."
       ]
-    },
-    {
-      "date": "2026-12-13",
-      "intro": "In België is de regering van premier De Wever gevallen over de begroting, vannacht pieken de Geminiden, en donderdag verhoogt de ECB naar verwachting de rente.",
-      "today": [
-        {
-          "time": "Avond",
-          "text": "In de nacht naar maandag pieken de Geminiden: vanaf zo'n 21:00 zijn vallende sterren te zien, het meest rond 02:00; het KNMI verwacht alleen in het noordoosten wat regen, maar of het opklaart is onzeker.",
-          "source": {
-            "name": "KNMI",
-            "url": "https://www.knmi.nl/nederland-nu/weer/verwachtingen"
-          }
-        }
-      ],
-      "week": [
-        {
-          "when": "Di 15 dec",
-          "text": "De Eerste Kamer stemt over het Belastingplan 2027. Gaat het erdoor, dan zakt onder meer de startersaftrek voor nieuwe ondernemers in 2027 van € 2.123 naar € 10, zonder overgangsregeling.",
-          "source": {
-            "name": "Eerste Kamer",
-            "url": "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027"
-          }
-        },
-        {
-          "when": "Do 17 dec",
-          "text": "Om 14:15 maakt de Europese Centrale Bank haar laatste rentebesluit van het jaar bekend. Alle 73 economen in een Reuters-peiling verwachten een verhoging van de depositorente van 2,5 naar 2,75 procent; hypotheek- en spaarrentes kunnen daardoor verder stijgen.",
-          "source": {
-            "name": "Reuters via Global Banking & Finance",
-            "url": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/"
-          }
-        },
-        {
-          "when": "Za 19 dec",
-          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
-          "source": {
-            "name": "OnsWestfriesland",
-            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
-          }
-        }
-      ],
-      "items": [
-        {
-          "topic": "Wereld",
-          "title": "Belgische regering gevallen over de begroting",
-          "text": "De Belgische regering van premier Bart De Wever (N-VA) is zaterdag gevallen. Koning Filip aanvaardde het ontslag, nadat de vijf coalitiepartijen het na maanden onderhandelen niet eens werden over de begroting. België moet van de Europese begrotingsregels flink bezuinigen; volgens De Wever liep de benodigde ingreep op van zo'n 10 naar ongeveer 13 miljard euro. Het linkse Vooruit wilde onder meer de lasten voor rijke Belgen verhogen, de andere partijen (N-VA, MR, Les Engagés en CD&V) gingen daar niet in mee. De regering zat sinds februari 2025. Begin november bood De Wever al eens zijn ontslag aan, maar toen weigerde de koning.\n\nDe ploeg handelt nu alleen nog lopende zaken af. Of er vervroegde verkiezingen komen, is nog niet zeker: daarvoor moet een meerderheid van de Kamer zichzelf ontbinden, en niet alle partijen willen dat. Van januari tot en met maart werkt België met voorlopige budgetten. Beleggers waren al voorzichtig: België betaalt rond 4 procent rente op tienjarige staatsleningen, tegen zo'n 3,5 procent een half jaar geleden. Duitsland zit rond 3,1 procent.",
-          "why": "Wie zaken doet met Belgische klanten of leveranciers, moet rekenen op maanden onzekerheid over belastingen en regels bij de zuiderburen.",
-          "img": {
-            "commons": "File:Bruxelles Palais de la Nation 01.jpg"
-          },
-          "wiki": "Palace_of_the_Nation",
-          "sources": [
-            {
-              "name": "NOS",
-              "url": "https://nos.nl/artikel/2643492-belgisch-kabinet-gevallen-over-begroting-waarschijnlijk-nieuwe-verkiezingen"
-            },
-            {
-              "name": "BNR",
-              "url": "https://www.bnr.nl/nieuws/internationaal/10616916/koning-filip-accepteert-ontslag-belgische-regering-maar-nog-geen-verkiezingen"
-            },
-            {
-              "name": "In de Gazette",
-              "url": "https://www.indegazette.be/de-regering-de-wever-is-gevallen-alle-politieke-reacties-op-een-begrotingscrisis-van-dertien-miljard-euro-die-belgie-opnieuw-in-onzekerheid-stort/"
-            }
-          ]
-        }
-      ],
-      "history": {
-        "year": 1642,
-        "title": "Abel Tasman ziet als eerste Europeaan Nieuw-Zeeland",
-        "text": "Op 13 december 1642 zag de bemanning van Abel Tasman rond het middaguur 'een groot, hoog verheven land' opdoemen: de bergen aan de westkust van het Zuidereiland van Nieuw-Zeeland, waarschijnlijk bij het huidige Punakaiki. Tasman, geboren in Lutjegast in Groningen, voer voor de Verenigde Oost-Indische Compagnie (VOC). Gouverneur-generaal Antonio van Diemen had hem op 14 augustus vanuit Batavia (nu Jakarta) uitgestuurd met twee schepen, de Heemskerck en de Zeehaen, en 110 man. Hij moest het grote Zuidland zoeken dat in het zuiden werd vermoed, en kijken of daar handel te drijven viel. Op 24 november had hij al Tasmanië gevonden, dat hij Van Diemensland noemde.\n\nTasman dacht dat de nieuwe kust vastzat aan Staten Landt, een eiland dat Le Maire en Schouten in 1616 bij Zuid-Amerika hadden ontdekt, en gaf het die naam. Op 18 december ankerden de schepen in een baai in het noorden van het eiland. De volgende ochtend beantwoordden de Nederlanders het hoorngeschal van Māori van de Ngāti Tūmatakōkiri met trompetten, wat waarschijnlijk als uitdaging werd opgevat. Kano's ramden een sloep van de Zeehaen en vier matrozen kwamen om. De Nederlanders vuurden met musketten en kanonnen, voeren weg en noemden de plek Moordenaersbaai, nu Golden Bay. Tasman zette nooit voet aan land.\n\nVia Tonga en Fiji kwam hij op 15 juni 1643 terug in Batavia, na tien maanden varen. De VOC-bazen waren teleurgesteld: hij had geen nieuwe handelspartners of grondstoffen gevonden.",
-        "now": "Nieuw-Zeeland draagt nog altijd een Nederlandse naam, naar de provincie Zeeland, en de Tasmanzee, Tasmanië en het Abel Tasman National Park bij Golden Bay herinneren aan de reis.",
-        "fact": "De volgende Europeaan die Nieuw-Zeeland bereikte, was James Cook in 1769: 127 jaar later.",
-        "place": {
-          "name": "Westkust Zuidereiland, Nieuw-Zeeland",
-          "lat": -41.4,
-          "lon": 172.0,
-          "span": 3
-        },
-        "img": {
-          "commons": "File:Gilsemans 1642.jpg"
-        },
-        "wiki": "Golden_Bay",
-        "sources": [
-          {
-            "name": "NZHistory",
-            "url": "https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz"
-          },
-          {
-            "name": "Atlas of Mutual Heritage",
-            "url": "https://www.atlasofmutualheritage.nl/en/id/10728"
-          },
-          {
-            "name": "NZHistory (eerste contact)",
-            "url": "https://nzhistory.govt.nz/page/first-contact-between-maori-and-europeans"
-          },
-          {
-            "name": "Princeton University Library",
-            "url": "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/pacific/tasman/tasman.html"
-          },
-          {
-            "name": "Te Ara",
-            "url": "https://www.teara.govt.nz/en/european-discovery-of-new-zealand/2"
-          }
-        ]
-      },
-      "business": {
-        "title": "Southwest verkocht een vliegtuig en vloog toch hetzelfde rooster",
-        "who": "Southwest Airlines · systemen, efficiëntie en werken met krappe middelen",
-        "text": "In het voorjaar van 1972 stond de Texaanse prijsvechter Southwest Airlines er slecht voor. Het bedrijf vloog nog geen jaar, had 1,6 miljoen dollar verlies geleden en had volgens de eigen geschiedschrijving op een moment nog maar 143 dollar op de bank. Topman Lamar Muse verkocht in mei daarom een van zijn vier Boeing 737's, met een kleine winst. Maar klanten rekenden op onder meer elk uur een vlucht tussen Dallas en Houston, en dat rooster wilde Southwest houden.\n\nMet drie toestellen kon dat alleen als een vliegtuig tien minuten na aankomst alweer vertrok; eerder rekende het bedrijf 25 minuten. Operationeel baas Bill Franklin liet de grondploegen werken als een pitstopteam in de autosport, piloten hielpen mee en vaste zitplaatsen waren er niet. Het lukte. In 1973 maakte Southwest voor het eerst winst, en daarna 47 jaar op rij, tot de coronacrisis in 2020. In 1978 rekende het bedrijf voor dat twintig minuten per keer twee extra vliegtuigen zou hebben gekost.",
-        "lesson": "Een vliegtuig, machine of medewerker die stilstaat, kost geld zonder iets op te leveren. Wie zijn middelen sneller laat draaien, heeft er minder van nodig; soms dwingt juist een tekort je tot het systeem dat je later een voorsprong geeft.",
-        "img": {
-          "commons": "File:Southwest 737-200 N29SW.jpg"
-        },
-        "wiki": "Southwest_Airlines",
-        "sources": [
-          {
-            "name": "Southwest Airlines (50 jaar)",
-            "url": "https://southwest50.com/our-stories/a-turning-point-the-birth-of-the-10-minute-turn"
-          },
-          {
-            "name": "NPR",
-            "url": "https://www.npr.org/2015/06/28/418147961/the-man-who-saved-southwest-airlines-with-a-10-minute-idea"
-          },
-          {
-            "name": "Wikipedia (History of Southwest Airlines)",
-            "url": "https://www.wikiwand.com/en/articles/History_of_Southwest_Airlines"
-          },
-          {
-            "name": "KESQ (eerste verlies in 48 jaar)",
-            "url": "https://kesq.com/money/2021/01/28/southwest-airlines-reports-first-loss-in-48-years/"
-          }
-        ]
-      },
-      "howto": {
-        "title": "Hoe warmt een magnetron je eten op?",
-        "text": "Het hart van een magnetron is een buis die zelf ook magnetron heet. Die maakt microgolven: radiogolven met een frequentie van 2,45 gigahertz en een golflengte van ruim 12 centimeter. Een gewone magnetron stuurt zo'n 600 tot 1.200 watt aan golven de ruimte in waar je bord staat. Het eerste exemplaar, de Radarange uit 1946, was bijna 1,80 meter hoog en woog ruim 340 kilo.\n\nWatermoleculen in je eten hebben aan de ene kant een kleine plus- en aan de andere kant een minlading. Het veld van de microgolven klapt 2,45 miljard keer per seconde om, en de watermoleculen draaien steeds mee. Zo botsen en schuren ze tegen hun buren, en die extra beweging is warmte. Droog eten, met weinig water, wordt daarom veel trager heet.\n\nDe golven kaatsen heen en weer tegen de metalen wanden. Zo ontstaan vaste plekken waar het veld sterk is, om de ruim 6 centimeter, met koudere plekken ertussen. Het draaiplateau beweegt je eten langs die plekken. Het gaasje in de deur heeft gaatjes die veel kleiner zijn dan de golflengte: licht kan erdoor, de microgolven niet.",
-        "short": "Een magnetron laat de watermoleculen in je eten miljarden keren per seconde ronddraaien, en dat geschuur maakt het eten warm.",
-        "img": {
-          "commons": "File:GE Turntable Microwave Oven.jpg"
-        },
-        "wiki": "Microwave_oven",
-        "sources": [
-          {
-            "name": "McGill Office for Science and Society",
-            "url": "https://www.mcgill.ca/oss/article/general/device-causes-water-molecules-flip-back-and-forth-some-245-billion-times-second-what-it"
-          },
-          {
-            "name": "Wikipedia (Microwave oven)",
-            "url": "https://extension.wikiwand.com/en/Microwave_cooking"
-          },
-          {
-            "name": "TU Delft (hot spots in de magnetron)",
-            "url": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html"
-          },
-          {
-            "name": "Quantum Universe",
-            "url": "https://www.quantumuniverse.nl/magnetron-of-microgolfoven?pdf=6566"
-          },
-          {
-            "name": "APS News",
-            "url": "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave"
-          }
-        ]
-      },
-      "brief": [],
-      "learned": {
-        "text": "Deze week kwamen er 47 duimpjes binnen: 44 keer 👍 en 3 keer 👎. De ondernemersles en Hoe werkt het? kregen alleen 👍, van jullie allebei; Op deze dag kreeg 8 keer 👍, vooral van Bart. Bij het nieuws vielen geld en rente (inflatie, de Fed, de digitale euro, de faillissementen) en klimaat (de Golfstroom, de warmste november) goed. De drie 👎 kwamen van Bart: twee berichten over energieregels per januari (thuisbatterij en groen gas) en TIME's Persoon van het Jaar. Anne stemde vooral op de lessen, dus over haar smaak in het nieuws durf ik nog weinig te zeggen.\n\nDe komende week laat ik kleine wijzigingen in energierekeningen en -regels weg, tenzij het om echt veel geld gaat, en kies ik bij AI voor wat bedrijven doen en kunnen, niet voor titels en prijzen."
-      }
     }
   ]
 }
