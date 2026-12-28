@@ -1,6 +1,155 @@
 {
-  "updated": "2026-12-27T06:35:02+01:00",
+  "updated": "2026-12-28T06:31:51+01:00",
   "days": [
+    {
+      "date": "2026-12-28",
+      "intro": "Trump tekent de chipwet die ASML kan raken niet, maar laat hem op 1 januari wel ingaan; het CBS kijkt vandaag terug op 25 jaar euro, en zorgtoeslag over 2025 moet uiterlijk donderdag zijn aangevraagd.",
+      "today": [
+        {
+          "time": "06:30",
+          "text": "Het CBS publiceert een terugblik op 25 jaar euro; op 1 januari is het precies een kwart eeuw geleden dat de euromunten en -biljetten de gulden vervingen.",
+          "source": {
+            "name": "CBS publicatiekalender",
+            "url": "https://www.cbs.nl/nl-nl/publicatiekalender"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Vóór 31 dec",
+          "text": "Laatste kans om zorgtoeslag over 2025 aan te vragen. Dat kan als je inkomen in 2025 onder 39.719 euro lag, of samen met een toeslagpartner onder 50.206 euro; bij een wisselend zzp-inkomen loont het om dat even na te rekenen.",
+          "source": {
+            "name": "De Zaak",
+            "url": "https://www.dezaak.nl/weekoverzicht/weekoverzicht-52-2026/"
+          }
+        },
+        {
+          "when": "Do 31 dec",
+          "text": "Eerste jaarwisseling met het landelijke vuurwerkverbod: alleen F1-vuurwerk, zoals sterretjes, knalerwtjes en trektouwtjes, is nog toegestaan. Ander vuurwerk kopen, in huis hebben of afsteken is strafbaar, ook als je het in België of Duitsland hebt gekocht.",
+          "source": {
+            "name": "Rijksoverheid",
+            "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+          }
+        },
+        {
+          "when": "Vr 1 jan",
+          "text": "De energie-investeringsaftrek (EIA) gaat van 40 naar 45,5 procent. Plan je een energiezuinige bedrijfsinvestering die op de Energielijst staat, dan levert die na de jaarwisseling meer aftrek op dan nu.",
+          "source": {
+            "name": "Rendement",
+            "url": "https://www.rendement.nl/investeren/nieuws/eia-aftrekpercentage-omhoog-van-40-naar-455.html"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Trump tekent chipwet niet, maar laat hem wel ingaan",
+          "text": "President Trump ondertekent de Amerikaanse wet op exportcontrole niet, maar houdt hem ook niet tegen. Dat schreef hij zondag op zijn eigen sociale medium, terwijl hij donderdag nog zei dat hij de wet wel zou tekenen. Hij noemde de wet 'belachelijk' en stelde dat China daardoor een toezegging heeft ingetrokken om Amerikaanse tarwe en sojabonen te kopen. Omdat hij binnen tien dagen geen veto uitspreekt, wordt het voorstel op 1 januari vanzelf wet. Het Congres had het zonder tegenstemmen aangenomen.\n\nDe wet verbiedt de verkoop van Nvidia's snelste AI-chips aan China en verhoogt de straffen op overtredingen. Voor ASML telt vooral het deel dat bondgenoten als Nederland moet bewegen hun exportregels voor chipmachines aan te scherpen. Binnen 90 dagen moeten de VS vastleggen om welke machines het gaat; ook DUV-machines vallen onder dat onderzoek. China is goed voor ongeveer een vijfde van de jaaromzet van ASML. Het kabinet probeerde de wet met diplomatieke druk tegen te houden, zonder succes.",
+          "why": "ASML is een van de grootste Nederlandse exporteurs; als de verkoop aan China verder krimpt, merken ook de toeleveranciers en de werkgelegenheid rond Eindhoven dat.",
+          "img": {
+            "commons": "File:ASML headquarters Veldhoven.jpg"
+          },
+          "wiki": "ASML_Holding",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2645564-trump-weigert-plots-anti-asml-wet-te-ondertekenen-maar-blokkeert-die-ook-niet"
+            },
+            {
+              "name": "AP via WDBJ7",
+              "url": "https://www.wdbj7.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/"
+            },
+            {
+              "name": "VLSI (wettekst en ingangsdatum)",
+              "url": "https://www.vlsi.kr/en/trump-unsigned-chip-bill-s6088-flash-en/"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1908,
+        "title": "Aardbeving en vloedgolf vagen Messina weg",
+        "text": "Op maandag 28 december 1908, om 5.20 uur 's ochtends, beefde de aarde onder de Straat van Messina, de smalle zeestraat tussen Sicilië en de punt van het Italiaanse vasteland. De beving had een kracht van 7,1 en duurde 37 seconden. De meeste mensen sliepen nog in huizen van natuursteen en puin, die zo'n schok niet konden hebben. Kort daarna sloeg een vloedgolf van tot 12 meter hoog in drie golven over de kusten aan beide kanten van de zeestraat. Bij Reggio trok de zee zich eerst zo'n 70 meter terug.\n\nMessina telde een week eerder zo'n 160.000 inwoners. Minstens 91 procent van de gebouwen stortte in of raakte onherstelbaar beschadigd en ongeveer de helft van de bevolking kwam om. Aan de overkant werd het historische centrum van Reggio Calabria vrijwel weggevaagd. Schattingen van het totale dodental lopen uiteen van ongeveer 75.000 tot meer dan 120.000; het geldt als de zwaarste aardbeving in de Europese geschiedenis.\n\nRussische en Britse oorlogsschepen die in de buurt lagen, stuurden matrozen om in het puin te graven. De Italiaanse regering van premier Giolitti kondigde de staat van beleg af: plunderaars mochten ter plekke worden doodgeschoten. Koning Victor Emanuel III kwam twee dagen later. Een plan om de stad te verplaatsen ging na protest niet door; vanaf 1909 werd Messina herbouwd, met verplichte aardbevingsbestendige bouw.",
+        "now": "Messina werd herbouwd volgens een nieuw stratenplan uit 1911, met brede, rechte straten en lagere gebouwen. De ramp leidde tot de eerste strenge eisen aan aardbevingsbestendig bouwen in Italië.",
+        "fact": "Sommige gezinnen woonden tot in 2021 nog in de houten noodwoningen die in 1909 voor de daklozen waren neergezet.",
+        "place": {
+          "name": "Messina, Italië",
+          "lat": 38.19,
+          "lon": 15.55,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:Underwood & Underwood © 1906 No. 10495 - Messina - The once beautiful Water-front after the earthquake.jpg"
+        },
+        "wiki": "1908_Messina_earthquake",
+        "sources": [
+          {
+            "name": "Wikipedia (1908 Messina earthquake)",
+            "url": "https://en.wikipedia.org/wiki/1908_Messina_earthquake"
+          },
+          {
+            "name": "Protezione Civile",
+            "url": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/earthquake-and-tsunami-messina-and-reggio-calabria/"
+          },
+          {
+            "name": "Scientific American",
+            "url": "https://www.scientificamerican.com/blog/history-of-geology/december-28-1908-the-tsunami-of-messina/"
+          }
+        ]
+      },
+      "business": {
+        "title": "Starbucks sloot 7.100 winkels een middag om opnieuw koffie te leren zetten",
+        "who": "Howard Schultz en Starbucks · kwaliteit bewaken tijdens het groeien",
+        "text": "Begin 2008 ging het slecht met Starbucks. De keten was hard gegroeid, maar de aandelenkoers was in een jaar met meer dan 40 procent gedaald en McDonald's en Dunkin' Donuts verkochten steeds vaker koffie voor minder geld. Oprichter Howard Schultz keerde in januari 2008 terug als topman. Volgens hem was Starbucks een inwisselbare koffieketen geworden, waar de kwaliteit was weggezakt.\n\nOp dinsdag 26 februari 2008 gingen alle 7.100 Amerikaanse vestigingen 's middags drieënhalf uur dicht. Op de deuren hing een briefje dat Starbucks de tijd nam om zijn espresso te perfectioneren. In die uren kregen 135.000 medewerkers opnieuw les in het maken van een goede espresso. Dunkin' Donuts speelde erop in met lattes voor 99 cent. De sluiting kostte volgens Schultz ongeveer 6 miljoen dollar aan gemiste omzet en loonkosten. Hij zag het als een signaal aan klanten en personeel dat kwaliteit weer voorging op snelheid en groei.",
+        "lesson": "Snelle groei maakt slordig als niemand op de kwaliteit let. Een korte, dure pauze om het vak weer goed te doen is goedkoper dan langzaam je naam kwijtraken.",
+        "img": {
+          "commons": "File:Pike Place Market - Starbucks circa 1977A.jpg"
+        },
+        "wiki": "Starbucks",
+        "sources": [
+          {
+            "name": "NPR (fragment uit Onward van Howard Schultz)",
+            "url": "https://www.npr.org/2011/03/25/134857975/excerpt-onward"
+          },
+          {
+            "name": "NPR (2008)",
+            "url": "https://www.npr.org/2008/02/27/54932288/starbucks-baristas-relearn-art-of-coffee-making"
+          },
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/WN/story?id=4350603"
+          },
+          {
+            "name": "Harvard Business School Working Knowledge",
+            "url": "https://www.library.hbs.edu/working-knowledge/starbucks-reinvented"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe ontstaat het noorderlicht?",
+        "text": "De zon blaast voortdurend elektrisch geladen deeltjes de ruimte in: de zonnewind. Die gaat met 400 tot 800 kilometer per seconde en doet over de 150 miljoen kilometer naar de aarde ruwweg twee tot vier dagen. Na een grote uitbarsting op de zon gaat het veel sneller: zo'n wolk deeltjes kan er dan al na 15 uur zijn.\n\nHet magnetisch veld van de aarde werkt als een schild en buigt de meeste deeltjes af. Een deel wordt langs de veldlijnen naar de polen geleid en schiet daar de dampkring in. Op 100 tot 200 kilometer hoogte botsen de deeltjes op zuurstof en stikstof. Die krijgen daardoor extra energie, die ze meteen weer afgeven als licht. Zuurstof geeft groen licht, en boven de 200 kilometer rood; stikstof geeft blauw tot paars.\n\nIn Nederland zie je het noorderlicht maar af en toe, bij een sterke zonnestorm. Dan komen er zoveel deeltjes binnen dat het licht veel verder naar het zuiden reikt en hoger in de lucht oplicht, tot 300 à 400 kilometer. Dan is het vanaf meer dan 1.000 kilometer afstand laag aan de noordelijke horizon te zien. Rond het maximum van de zon, dat ongeveer elke elf jaar terugkomt, gebeurt dat vaker.",
+        "short": "Deeltjes van de zon botsen hoog in de lucht op zuurstof en stikstof, die daardoor gaan gloeien.",
+        "img": {
+          "commons": "File:Polarlicht 2.jpg"
+        },
+        "wiki": "Aurora",
+        "sources": [
+          {
+            "name": "KNMI",
+            "url": "https://www.knmi.nl/kennis-en-datacentrum/uitleg/het-noorderlicht"
+          },
+          {
+            "name": "NASA",
+            "url": "https://science.nasa.gov/sun/auroras"
+          },
+          {
+            "name": "National Park Service",
+            "url": "https://home.nps.gov/articles/-articles-aps-v8-i1-c9.htm"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-27",
       "intro": "De euro verloor dit jaar bijna 9 procent tegenover de dollar, wat jullie ETF's in euro's extra opleverde; donderdag is de eerste jaarwisseling met het vuurwerkverbod, en per 1 januari gaan naast de zelfstandigenaftrek ook de starters-, meewerk- en stakingsaftrek flink omlaag.",
@@ -2442,159 +2591,6 @@
         ]
       },
       "brief": []
-    },
-    {
-      "date": "2026-12-14",
-      "intro": "OpenAI zegt met een eigen AI-model het beroemde Riemann-vermoeden en het abc-vermoeden te hebben bewezen, vanmiddag om 17:30 laat de ECB zien hoe de nieuwe eurobiljetten eruit gaan zien, en morgen stemt de Eerste Kamer over het Belastingplan 2027.",
-      "today": [
-        {
-          "time": "17:30",
-          "text": "ECB-president Christine Lagarde maakt bekend hoe de nieuwe eurobiljetten eruit gaan zien: met het thema 'Europese cultuur' of 'Rivieren en vogels'; bijna 10 miljoen Europeanen deden mee aan de peiling, de biljetten komen begin jaren 2030 in omloop en de huidige blijven geldig.",
-          "source": {
-            "name": "dpa-AFX via onvista",
-            "url": "https://www.onvista.de/news/2026/12-14-ezb-praesentiert-design-neuer-euro-banknoten-0-10-26591551"
-          }
-        }
-      ],
-      "week": [
-        {
-          "when": "Di 15 dec",
-          "text": "De Eerste Kamer stemt over het Belastingplan 2027. Gaat het erdoor, dan zakt onder meer de startersaftrek voor nieuwe ondernemers in 2027 van € 2.123 naar € 10 en de zelfstandigenaftrek naar € 900.",
-          "source": {
-            "name": "Ondernemers Dagblad",
-            "url": "https://ondernemersdagblad.nl/agenda/"
-          }
-        },
-        {
-          "when": "Do 17 dec",
-          "text": "Om 14:15 maakt de Europese Centrale Bank haar laatste rentebesluit van het jaar bekend. Alle 73 economen in een Reuters-peiling verwachten een verhoging van de depositorente van 2,5 naar 2,75 procent; hypotheek- en spaarrentes kunnen daardoor verder stijgen.",
-          "source": {
-            "name": "Reuters via Global Banking & Finance",
-            "url": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/"
-          }
-        },
-        {
-          "when": "Za 19 dec",
-          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
-          "source": {
-            "name": "OnsWestfriesland",
-            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
-          }
-        }
-      ],
-      "items": [
-        {
-          "topic": "Tech & AI",
-          "title": "OpenAI claimt bewijs van het Riemann-vermoeden, eerste computercontroles slagen",
-          "text": "OpenAI heeft zaterdag twaalf nieuwe wiskundige manuscripten online gezet, gemaakt door een intern AI-model dat nog niet openbaar is. Het opvallendste stuk, van zo'n 150 pagina's, claimt een bewijs voor de uitgebreide versie van de Riemann-hypothese. Het gewone Riemann-vermoeden, uit 1859, gaat over hoe priemgetallen verdeeld zijn en is een van de zeven Millenniumproblemen waarvoor het Clay-instituut 1 miljoen dollar uitlooft; de uitgebreide versie omvat het als bijzonder geval. Een ander stuk claimt een bewijs voor het abc-vermoeden, ook een beroemd open probleem uit de getaltheorie.\n\nDe bewijzen zijn ook geschreven in Lean, een programmeertaal waarmee een computer elke stap kan narekenen. MIT-wiskundige Andrew Sutherland liet bijna 200.000 regels Lean controleren: alles klopte, en een tweede controle aan de Universiteit van Waterloo kwam tot hetzelfde. Dat bewijst nog niet alles: de computer toetst alleen of het bewijs klopt voor de stelling zoals die in Lean is opgeschreven, niet of die stelling precies het echte vermoeden is. Het werk is ook nog niet door vakgenoten beoordeeld, en in oktober trok OpenAI drie eerdere manuscripten in na een tekenfout. Wiskundige Abhishek Saha noemt het bewijs vreemd en moeilijk te volgen; het leunt op twee andere AI-stukken van meer dan 200 en meer dan 100 pagina's. Het Clay-instituut liet bij een eerdere claim in november, van een wiskundige van Anthropic die met Claude werkte, al weten dat een computercontrole niet genoeg is: mensen moeten een bewijs ook begrijpen.",
-          "why": "Houdt het stand, dan is dat het sterkste bewijs tot nu toe dat AI zelfstandig nieuw denkwerk op het hoogste niveau kan doen.",
-          "img": {
-            "commons": "File:RiemannCriticalLine.svg"
-          },
-          "wiki": "Riemann_hypothesis",
-          "sources": [
-            {
-              "name": "Implicator",
-              "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/"
-            },
-            {
-              "name": "The Decoder",
-              "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
-            },
-            {
-              "name": "DEV Community",
-              "url": "https://dev.to/paullovelace/openai-claims-the-extended-riemann-hypothesis-two-outside-lean-checks-pass-and-what-that-does-not-2o08"
-            }
-          ]
-        }
-      ],
-      "history": {
-        "year": 1972,
-        "title": "De laatste mensen verlaten de maan",
-        "text": "Op 14 december 1972 stegen Eugene Cernan en Harrison Schmitt met de bovenste helft van hun maanlander Challenger op van de maan. Ze waren op 11 december geland in Taurus-Littrow, een dal aan de rand van de Mare Serenitatis. NASA koos die plek om gesteente te vinden dat ouder was dan de grote inslagbekkens, en om te zoeken naar jonge vulkanische sporen. Schmitt was geoloog: de eerste wetenschapper op de maan. In drie wandelingen van samen 22 uur reden ze met hun maanauto ruim 30 kilometer en verzamelden ze ruim 110 kilo gesteente. Bij de krater Shorty vonden ze oranje grond: glasbolletjes uit een vulkanische lavafontein van zo'n 3,5 miljard jaar oud. Na 75 uur op het oppervlak, een record, koppelden ze in een baan om de maan weer aan bij Ronald Evans in moederschip America. Op 19 december landden ze in de Grote Oceaan.\n\nApollo 17 was de laatste van zes maanlandingen. Het Apollo-programma kostte 25,8 miljard dollar, omgerekend zo'n 309 miljard dollar van nu. Na het winnen van de race in 1969 nam de belangstelling in Washington snel af; om te bezuinigen schrapte NASA in 1970 Apollo 18, 19 en 20.\n\nDe Sovjet-Unie had de race om de eerste mens op de maan verloren en liet het daarna vooral aan robots over. Haar Luna-sondes haalden automatisch maangrond op. NASA wees voor Apollo 17 zelfs een landingsplek af, omdat een Sovjetsonde daar ook makkelijk kon komen; de Luna 20 deed dat inderdaad.",
-        "now": "Sinds Apollo 17 is niemand meer op de maan geweest. In april 2026 vlogen vier astronauten met Artemis II wel weer om de maan heen; een landing bij de zuidpool staat gepland voor 2028.",
-        "fact": "De beroemde foto 'The Blue Marble', van de hele aarde in één beeld, werd gemaakt door de bemanning van Apollo 17 op weg naar de maan.",
-        "img": {
-          "commons": "File:Apollo 17 LM Ascent Stage.jpg"
-        },
-        "wiki": "Taurus–Littrow",
-        "sources": [
-          {
-            "name": "NASA (missiegegevens)",
-            "url": "https://nasa.gov/missions/apollo/apollo-17-mission-details"
-          },
-          {
-            "name": "NASA (terugreis)",
-            "url": "https://www.nasa.gov/feature/50-years-ago-apollo-17-heads-home-to-earth"
-          },
-          {
-            "name": "Wikipedia (Apollo 17)",
-            "url": "https://en.wikipedia.org/wiki/Apollo_17"
-          },
-          {
-            "name": "The Planetary Society (kosten)",
-            "url": "https://www.planetary.org/space-policy/cost-of-apollo"
-          },
-          {
-            "name": "NASA NSSDC (geschrapte missies)",
-            "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_18_20.html"
-          },
-          {
-            "name": "NASA (Artemis II)",
-            "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
-          }
-        ]
-      },
-      "business": {
-        "title": "LTCM: slimme modellen, te veel geleend geld",
-        "who": "Long-Term Capital Management · hefboom, risico en overmoed",
-        "text": "In februari 1994 begon oud-Salomon-handelaar John Meriwether het hedgefonds Long-Term Capital Management (LTCM), met ruim 1 miljard dollar. In het team zaten Myron Scholes en Robert Merton, die in 1997 de Nobelprijs voor economie kregen. Het fonds verdiende aan kleine prijsverschillen tussen bijna gelijke obligaties, die volgens de modellen vanzelf zouden verdwijnen. Per transactie viel weinig te halen, dus leende LTCM enorm: begin 1998 stond tegenover 4,7 miljard eigen vermogen ruim 124 miljard aan schuld, een hefboom van meer dan 25 keer. Het werkte: ruim 40 procent rendement in 1995 en in 1996. Eind 1997 gaf het fonds zelfs 2,7 miljard dollar terug aan beleggers, zonder de posities kleiner te maken.\n\nIn augustus 1998 stopte Rusland met betalen op zijn schulden. Beleggers vluchtten naar de veiligste obligaties en de prijsverschillen werden groter in plaats van kleiner. LTCM verloor die maand 44 procent en in minder dan vier maanden 4,6 miljard dollar. Op 23 september legden veertien banken, op initiatief van de New Yorkse centrale bank, 3,6 miljard dollar in om een chaotische uitverkoop te voorkomen. De oude eigenaren hielden 10 procent over; begin 2000 werd het fonds opgeheven.",
-        "lesson": "Met veel geleend geld kan één onwaarschijnlijke gebeurtenis alles wegvagen, hoe slim je model ook is. Zorg eerst dat je een slechte periode overleeft: wie niet omvalt, krijgt nog nieuwe kansen.",
-        "img": {
-          "commons": "File:2015 Federal Reserve Bank of New York from west.jpg"
-        },
-        "wiki": "Federal_Reserve_Bank_of_New_York_Building",
-        "sources": [
-          {
-            "name": "Federal Reserve History",
-            "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
-          },
-          {
-            "name": "Wikipedia (Long-Term Capital Management)",
-            "url": "https://en.wikipedia.org/wiki/Long-Term_Capital_Management"
-          }
-        ]
-      },
-      "howto": {
-        "title": "Hoe is een eurobiljet beveiligd tegen namaak?",
-        "text": "Een eurobiljet is niet gemaakt van papier uit hout, maar van puur katoenvezel. Daardoor voelt het stevig en knisperig en gaat het langer mee. Al bij het maken van dat 'papier' komen er twee beveiligingen in: een watermerk, een afbeelding die je tegen het licht ziet doordat het papier daar dikker en dunner is gemaakt, en een veiligheidsdraad, die tegen het licht een donkere lijn met piepkleine letters is.\n\nDaarna wordt er gedrukt, in elf zwaar beveiligde drukkerijen in Europa. Bij diepdruk komt de inkt zo dik op het biljet dat je ribbels voelt aan de randen en bij het grote getal. Het zilveren hologram wordt er met hitte op geperst en toont bij kantelen een portret en het bedrag. Het 'smaragdgroene getal' linksonder verkleurt bij kantelen van groen naar diepblauw. Onder uv-licht lichten delen op, en minuscule letters zijn alleen met een loep te lezen. Een printer of kopieerapparaat kan dat allemaal niet tegelijk namaken.\n\nDat werkt: in 2025 haalden centrale banken zo'n 444.000 valse biljetten uit omloop, ongeveer 14 per miljoen echte. Meer dan de helft was een biljet van 50 euro.",
-        "short": "Katoen met een watermerk en draad erin, voelbare inkt en onderdelen die bij kantelen veranderen: samen te moeilijk om na te maken, en controleren doe je met 'voelen, kijken, kantelen'.",
-        "img": {
-          "commons": "File:EUR 10 2S Hologram.jpg"
-        },
-        "wiki": "Euro_banknotes",
-        "sources": [
-          {
-            "name": "ECB (productie)",
-            "url": "https://www.ecb.europa.eu/euro/intro/production/html/index.en.html"
-          },
-          {
-            "name": "ECB (vals geld 2025)",
-            "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.pr260227~66abdc6895.en.html"
-          },
-          {
-            "name": "DNB",
-            "url": "https://www.dnb.nl/betalen/contant-geld-eurobiljetten-en-euromunten/"
-          },
-          {
-            "name": "Wikipedia (Euro banknotes)",
-            "url": "https://en.wikipedia.org/wiki/Euro_banknotes"
-          }
-        ]
-      },
-      "brief": [
-        "Bij een aardbeving met een kracht van 5,4 tot 5,8 in de Chinese provincie Gansu zijn maandagochtend vroeg (lokale tijd) tientallen mensen om het leven gekomen."
-      ]
     }
   ]
 }
