@@ -1024,6 +1024,30 @@
       "titel": "Waarom gebruikt ledverlichting zo weinig stroom?",
       "lezer": "Anne",
       "stem": 1
+    },
+    {
+      "dag": "2026-12-26",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Ford verdubbelde het loon en verdiende er meer door",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-28",
+      "soort": "hist",
+      "rubriek": "Op deze dag",
+      "titel": "Aardbeving en vloedgolf vagen Messina weg",
+      "lezer": "Bart",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-28",
+      "soort": "nieuws",
+      "rubriek": "Economie & geld",
+      "titel": "Trump tekent chipwet niet, maar laat hem wel ingaan",
+      "lezer": "Bart",
+      "stem": 1
     }
   ]
 }
