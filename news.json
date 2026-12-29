@@ -1,6 +1,146 @@
 {
-  "updated": "2026-12-28T06:31:51+01:00",
+  "updated": "2026-12-29T06:52:27+01:00",
   "days": [
+    {
+      "date": "2026-12-29",
+      "intro": "De VS hebben militaire doelen in de haven van Havana gebombardeerd en Cuba heeft de diplomatieke banden verbroken, terwijl de beurs nauwelijks reageerde; per 1 januari worden variabele energiecontracten flink duurder en daalt de overdrachtsbelasting op een tweede woning naar 7 procent.",
+      "today": [],
+      "week": [
+        {
+          "when": "Do 31 dec",
+          "text": "Eerste jaarwisseling met het landelijke vuurwerkverbod: alleen F1-vuurwerk, zoals sterretjes, knalerwtjes en trektouwtjes, mag nog. Ander vuurwerk kopen, in huis hebben of afsteken is strafbaar, ook als je het in België of Duitsland koopt.",
+          "source": {
+            "name": "Rijksoverheid",
+            "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+          }
+        },
+        {
+          "when": "Vr 1 jan",
+          "text": "Variabele energietarieven gaan flink omhoog: bij Essent en Energiedirect wordt stroom ruim 7 cent per kWh en gas bijna 40 cent per m³ duurder, voor een gemiddeld huishouden zo'n 500 euro per jaar. Ook met een vast contract stijgen de netbeheerkosten met gemiddeld 141 euro per jaar.",
+          "source": {
+            "name": "MijnEnergieRapport",
+            "url": "https://mijnenergierapport.nl/energietarieven-1-januari-2027-per-leverancier/"
+          }
+        },
+        {
+          "when": "Vr 1 jan",
+          "text": "De overdrachtsbelasting op een woning die je niet zelf bewoont, zoals een beleggingspand of vakantiehuis, daalt van 8 naar 7 procent. Voor je eigen woning blijft het 2 procent.",
+          "source": {
+            "name": "NOS",
+            "url": "https://nos.nl/artikel/2645452-dit-verandert-in-2027-kraanwater-duurder-jeugdloon-omhoog-einde-saldering-en-meer"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Wereld",
+          "title": "VS bombarderen haven van Havana, Cuba verbreekt de banden",
+          "text": "De Verenigde Staten hebben maandagochtend met F-35-straaljagers militaire doelen in de haven van Havana aangevallen, waaronder een marinewerf en opslagplaatsen. President Trump zegt dat daarmee een Cubaans programma voor aanvalsdrones en raketten is vernietigd; Cuba ontkent dat en noemt de aanval een schending van het internationaal recht.\n\nCuba verbrak dezelfde dag de diplomatieke betrekkingen met de VS. Trump zei dat Washington 'nog niet klaar' is met Cuba en dreigde met een veel zwaardere aanval als het land terugslaat, maar zei ook open te staan voor gesprekken. De VN-Veiligheidsraad komt vandaag in spoedzitting bijeen. De beurzen bleven rustig: de S&P 500 sloot maandag 0,16 procent lager, vooral door de nieuwe Amerikaanse chipwet.",
+          "why": "Voor jullie ETF's maakte de aanval tot nu toe weinig uit; dat verandert pas als het conflict breder wordt.",
+          "img": {
+            "commons": "File:Harbor and Muelle Luz, Havana.jpg"
+          },
+          "wiki": "Havana_Harbor",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2645580-trump-vs-valt-cuba-aan-militaire-doelen-in-haven-van-havana-geraakt"
+            },
+            {
+              "name": "HUM News (AFP)",
+              "url": "https://www.humenglish.com/news/1001516/havana-breaks-off-diplomatic-ties-with-us-as-trump-says-washington-is-not-finished-with-cuba"
+            },
+            {
+              "name": "The National",
+              "url": "https://thenational.co.za/news/2026-12-29-trump-warns-cuba-he-may-go-all-the-way/"
+            },
+            {
+              "name": "Motley Fool (beurs 28 dec)",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1170,
+        "title": "Vier ridders vermoorden aartsbisschop Becket in zijn kathedraal",
+        "text": "Op 29 december 1170 werd Thomas Becket, aartsbisschop van Canterbury, in zijn eigen kathedraal gedood door vier ridders van koning Hendrik II van Engeland. Becket was jarenlang de rechterhand van de koning geweest: van 1155 tot 1162 was hij kanselier. Hendrik maakte hem in 1162 aartsbisschop, in de verwachting dat hij zo ook de kerk in de hand zou krijgen. Becket koos echter de kant van de kerk.\n\nDe kern van de ruzie was wie geestelijken mocht berechten. Kerkelijke rechtbanken legden ook bij zware misdaden lichte straffen op, en Hendrik wilde dat geestelijken die zich misdroegen voortaan ook door de koninklijke rechter werden gestraft. Dat legde hij in januari 1164 vast in de Constituties van Clarendon. Becket weigerde te tekenen, werd veroordeeld en vluchtte naar Frankrijk, waar hij zes jaar bleef. Eind 1170 mocht hij terugkeren, maar vlak daarvoor had hij drie bisschoppen in de ban gedaan, omdat zij in juni Hendriks zoon tot koning hadden gekroond, een voorrecht van Canterbury. Hendrik ontstak in woede. Zijn beroemde uitroep 'Wil niemand mij van deze lastige priester verlossen?' is pas in 1740 zo opgeschreven.\n\nReginald FitzUrse, Hugh de Morville, William de Tracy en Richard le Breton staken daarop het Kanaal over. Ze troffen Becket tijdens de vespers en sloegen met hun zwaarden de bovenkant van zijn schedel af. De moord schokte Europa. Paus Alexander III verklaarde Becket in 1173 heilig, en in juli 1174 deed Hendrik openlijk boete bij zijn graf.",
+        "now": "Canterbury werd de belangrijkste bedevaartplaats van Engeland; de pelgrims in Chaucers Canterbury Tales zijn op weg naar Beckets graf. In de kathedraal is de plek van de moord nog altijd gemarkeerd.",
+        "fact": "Hendrik VIII liet het rijk versierde graf van Becket in 1538 vernietigen, toen hij zelf met de paus had gebroken.",
+        "place": {
+          "name": "Canterbury, Engeland",
+          "lat": 51.2798,
+          "lon": 1.0828,
+          "span": 0.5
+        },
+        "img": {
+          "commons": "File:Murder of Thomas Becket.jpg"
+        },
+        "wiki": "Canterbury_Cathedral",
+        "sources": [
+          {
+            "name": "Wikipedia (Thomas Becket, via Wikiwand)",
+            "url": "https://wikiwand.com/en/articles/Thomas_Becket"
+          },
+          {
+            "name": "London Museum",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/murder-thomas-becket/"
+          },
+          {
+            "name": "History.com",
+            "url": "https://www.history.com/this-day-in-history/december-29/the-making-of-an-english-martyr"
+          }
+        ]
+      },
+      "business": {
+        "title": "Bacardi verloor in 1960 al zijn Cubaanse fabrieken, maar niet zijn merk",
+        "who": "Bacardi · risico spreiden en je belangrijkste bezit beschermen",
+        "text": "Bacardi begon in 1862 in Santiago de Cuba, toen Facundo Bacardí en zijn broer voor 3.500 dollar een kleine stokerij kochten. Het groeide uit tot het bekendste rummerk van Cuba en breidde al vroeg uit naar het buitenland. In 1931 kwam er een vestiging in Mexico, in 1936 een stokerij in Puerto Rico om de Amerikaanse invoerheffing van bijna een dollar per fles te ontwijken. Al vóór de revolutie werd het eigendom van de merknaam, de bezittingen en de geheime recepten ondergebracht op de Bahama's.\n\nDat bleek de redding. Op 14 oktober 1960 nam de regering van Fidel Castro alle Cubaanse bezittingen van Bacardi zonder vergoeding in beslag, ter waarde van zo'n 76 miljoen dollar. Omdat het merk en de recepten buiten Cuba lagen en er al fabrieken elders draaiden, ging de productie gewoon door. Bacardi verkocht in 1964 ruim een miljoen dozen, in 1970 2,6 miljoen en in 1985 meer dan 18 miljoen. Het hoofdkantoor zit sinds 1965 op Bermuda.",
+        "lesson": "Zorg dat één klap, van een overheid, een klant of een leverancier, niet je hele bedrijf kan wegvagen. Het waardevolste wat je hebt, zoals je merk en je kennis, moet je extra goed beschermen.",
+        "img": {
+          "commons": "File:Bacardi (18565818335).jpg"
+        },
+        "wiki": "Bacardi_Building_(Havana)",
+        "sources": [
+          {
+            "name": "Encyclopedia.com (Bacardi Limited)",
+            "url": "https://encyclopedia.com/books/politics-and-business-magazines/bacardi-limited"
+          },
+          {
+            "name": "Wikipedia (Bacardi, via Reference.org)",
+            "url": "https://reference.org/facts/Bacardi/QSoShJsS"
+          },
+          {
+            "name": "The Nation",
+            "url": "https://www.thenation.com/article/archive/secret-history-rum/"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe houdt een thermosfles je koffie warm?",
+        "text": "Warmte ontsnapt op drie manieren. Via geleiding: warmte gaat over via alles wat elkaar raakt, zoals de wand van een beker. Via stroming: warme lucht stijgt op en neemt warmte mee. En via straling: alles wat warm is, geeft onzichtbaar infraroodlicht af. Een open kop koffie is daardoor binnen een uur koud.\n\nEen thermosfles pakt alle drie aan. Hij bestaat uit twee flessen in elkaar, die alleen bij de hals aan elkaar vastzitten. Tussen de wanden is de lucht weggezogen. In dat vacuüm is niets dat warmte kan geleiden of meenemen. De wanden zijn aan de binnenkant verzilverd of glanzend, zodat de straling terugkaatst als in een spiegel. De dop houdt de warme lucht binnen. Het meeste warmteverlies gaat daardoor via de hals en de dop, waar geen vacuüm zit.\n\nDe Schotse wetenschapper James Dewar bedacht het in 1892 om stoffen in zijn lab koud te houden. Twee Duitse glasblazers maakten er in 1904 een product van: de Thermos. Een goede fles houdt drinken 8 tot 12 uur warm en 12 tot 24 uur koud.",
+        "short": "Een luchtledige laag tussen twee wanden laat geen warmte door en een spiegelende binnenkant kaatst de rest terug.",
+        "img": {
+          "commons": "File:Thermos ouvert.JPG"
+        },
+        "wiki": "Vacuum_flask",
+        "sources": [
+          {
+            "name": "Explain that Stuff",
+            "url": "https://www.explainthatstuff.com/vacuumflasks.html"
+          },
+          {
+            "name": "Wikipedia (Vacuum flask)",
+            "url": "https://en.wikipedia.org/wiki/Vacuum_flask"
+          },
+          {
+            "name": "Toppy",
+            "url": "https://www.toppy.nl/advies/514/hoe-werkt-een-thermosfles.html"
+          }
+        ]
+      },
+      "brief": []
+    },
     {
       "date": "2026-12-28",
       "intro": "Trump tekent de chipwet die ASML kan raken niet, maar laat hem op 1 januari wel ingaan; het CBS kijkt vandaag terug op 25 jaar euro, en zorgtoeslag over 2025 moet uiterlijk donderdag zijn aangevraagd.",
@@ -2446,147 +2586,6 @@
           {
             "name": "Wikipedia (Induction cooking)",
             "url": "https://en.wikipedia.org/wiki/Induction_cooking"
-          }
-        ]
-      },
-      "brief": []
-    },
-    {
-      "date": "2026-12-15",
-      "intro": "De nieuwe eurobiljetten krijgen vogels en rivieren, vanmiddag stemt de Eerste Kamer over het Belastingplan 2027 met een veel kleinere startersaftrek en zelfstandigenaftrek, en donderdag verhoogt de ECB naar verwachting de rente.",
-      "today": [
-        {
-          "time": "Middag",
-          "text": "De Eerste Kamer stemt over het Belastingplan 2027; een meerderheid lijkt zeker, en dan zakt in 2027 de startersaftrek van € 2.123 naar € 10 en de zelfstandigenaftrek van € 1.200 naar € 900.",
-          "source": {
-            "name": "Ondernemers Dagblad",
-            "url": "https://ondernemersdagblad.nl/agenda/"
-          }
-        }
-      ],
-      "week": [
-        {
-          "when": "Do 17 dec",
-          "text": "Om 14:15 maakt de Europese Centrale Bank haar laatste rentebesluit van het jaar bekend. Alle 73 economen in een Reuters-peiling verwachten een verhoging van de depositorente van 2,5 naar 2,75 procent; hypotheek- en spaarrentes kunnen daardoor verder stijgen.",
-          "source": {
-            "name": "Reuters via Global Banking & Finance",
-            "url": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/"
-          }
-        },
-        {
-          "when": "Za 19 dec",
-          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
-          "source": {
-            "name": "OnsWestfriesland",
-            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
-          }
-        },
-        {
-          "when": "Vóór 31 dec",
-          "text": "Nog iets zakelijks kopen? Investeer je in 2026 in totaal tussen € 2.901 en € 71.683, dan mag je 28 procent daarvan extra van je winst aftrekken (kleinschaligheidsinvesteringsaftrek). Wat na 31 december wordt aangeschaft, telt pas voor 2027.",
-          "source": {
-            "name": "De Zaak",
-            "url": "https://www.dezaak.nl/weekoverzicht/weekoverzicht-50-2026/"
-          }
-        }
-      ],
-      "items": [
-        {
-          "topic": "Economie & geld",
-          "title": "Nieuwe eurobiljetten krijgen vogels en rivieren, eerste briefjes rond 2030",
-          "text": "De Europese Centrale Bank heeft maandagavond bekendgemaakt hoe de nieuwe eurobiljetten eruit gaan zien. Het thema 'vogels en rivieren' won het van 'bekende Europeanen'. Op de voorkant van elk biljet komt een vogel: de rotskruiper op het briefje van 5 euro, de ijsvogel op dat van 10, de bijeneter op 20, de ooievaar op 50, de kluut op 100 en de jan-van-gent op 200 euro. Op de achterkant staan Europese instellingen, zoals het Europees Parlement en de Europese Commissie. Het winnende ontwerp is van de Duitse illustrator Gisela Goppel en ontwerper Florian Toperngpong. Een Nederlands ontwerp van Studio Joost Grootens deed mee in het andere thema, maar won niet.\n\nBijna 10 miljoen Europeanen stemden deze zomer mee, onder wie 630.000 Nederlanders. De ECB koos op basis van die stemming, het oordeel van een jury en een technisch onderzoek. Een nieuw biljet van 500 euro komt er niet; dat wordt sinds 2019 al niet meer uitgegeven. De nieuwe biljetten krijgen betere echtheidskenmerken en komen naar verwachting in 2030 of 2031 in omloop. Op 1 januari is het precies 25 jaar geleden dat de eerste eurobiljetten in de portemonnee kwamen.",
-          "why": "Voorlopig verandert er niets: pas over een jaar of vier, vijf duiken de nieuwe briefjes op.",
-          "img": {
-            "commons": "File:All Euro banknotes.png"
-          },
-          "wiki": "Euro_banknotes",
-          "sources": [
-            {
-              "name": "NOS",
-              "url": "https://nos.nl/artikel/2643847-nieuwe-eurobiljetten-bekend-vanaf-2030-briefjes-met-vogels-en-rivieren"
-            }
-          ]
-        }
-      ],
-      "history": {
-        "year": 1917,
-        "title": "Rusland stapt uit de Eerste Wereldoorlog",
-        "text": "Op 15 december 1917 tekenden afgevaardigden van Sovjet-Rusland en van de Centrale Mogendheden (Duitsland, Oostenrijk-Hongarije, Bulgarije en het Ottomaanse Rijk) in Brest-Litovsk een wapenstilstand. Het stadje, nu Brest in Wit-Rusland, was het Duitse hoofdkwartier aan het oostfront. Het bestand ging op 17 december in en gold voor het hele front: eerst 30 dagen, daarna automatisch verlengd tot een van beide partijen zeven dagen vooraf opzegde. De bolsjewieken waren in november aan de macht gekomen met de belofte van 'brood en vrede'. Hun leger viel uit elkaar en Lenin zag de oorlog als het grootste obstakel voor zijn revolutie. Een oproep aan Groot-Brittannië en Frankrijk om mee te onderhandelen bleef onbeantwoord, dus ging Rusland alleen.\n\nVoor Duitsland betekende het bestand het einde van de oorlog op twee fronten. Generaal Ludendorff wilde in het westen toeslaan voordat de Amerikanen met grote aantallen kwamen; Duitsland verplaatste zo'n 44 divisies naar het westen en begon in maart 1918 zijn voorjaarsoffensief.\n\nDe vredesonderhandelingen liepen vast: Trotski rekte tijd met 'geen oorlog, geen vrede', in de hoop op een revolutie in Duitsland. Op 18 februari 1918 vielen de Duitsers weer aan en rukten vrijwel ongehinderd op. Op 3 maart moest Rusland tekenen: het verloor zo'n 750.000 vierkante kilometer met ongeveer een derde van zijn bevolking, waaronder Finland, de Baltische gebieden, Oost-Polen, Wit-Rusland en Oekraïne. Na de Duitse nederlaag in november 1918 verklaarden de geallieerden het verdrag ongeldig.",
-        "now": "Finland, Estland, Letland en Litouwen werden onafhankelijk in het gat dat Rusland in 1917-1918 achterliet. De meeste grenzen uit die tijd bleven na de oorlog overeind, behalve die van Oekraïne.",
-        "fact": "Met de vrede van Brest-Litovsk raakte Rusland ook 40 procent van zijn steenkool, 64 procent van zijn ruwijzerproductie en 32 procent van zijn landbouwgrond kwijt.",
-        "place": {
-          "name": "Brest, Wit-Rusland",
-          "lat": 52.09,
-          "lon": 23.69,
-          "span": 15
-        },
-        "img": {
-          "commons": "File:Bundesarchiv Bild 183-R92623, Brest-Litowsk, Waffenstillstandsabkommen.jpg"
-        },
-        "wiki": "Treaty_of_Brest-Litovsk",
-        "sources": [
-          {
-            "name": "Wikipedia (Armistice between Russia and the Central Powers)",
-            "url": "https://en.wikipedia.org/wiki/Armistice_between_Russia_and_the_Central_Powers"
-          },
-          {
-            "name": "History.com",
-            "url": "https://www.history.com/this-day-in-history/December-15/russia-reaches-armistice-with-the-central-powers"
-          },
-          {
-            "name": "World History Encyclopedia (verdrag)",
-            "url": "https://www.worldhistory.org/Treaty_of_Brest-Litovsk/"
-          },
-          {
-            "name": "World History Encyclopedia (voorjaarsoffensief)",
-            "url": "https://www.worldhistory.org/article/2898/"
-          }
-        ]
-      },
-      "business": {
-        "title": "Hotelgasten volgen andere gasten, niet het milieu",
-        "who": "Robert Cialdini en het handdoekenexperiment · marketing en sociale bewijskracht (Influence)",
-        "text": "Robert Cialdini, de psycholoog achter het boek Influence, onderzocht met Noah Goldstein en Vladas Griskevicius hoe je hotelgasten zover krijgt dat ze hun handdoek een tweede keer gebruiken. In een Amerikaans hotel hingen ze 80 dagen lang verschillende kaartjes in de badkamers. Het gebruikelijke kaartje vroeg gasten het milieu te helpen: 35,1 procent hergebruikte zijn handdoek. Een kaartje dat meldde dat zo'n driekwart van de gasten meedeed, haalde 44,1 procent. In een tweede proef werkte het nog beter als er stond dat de meeste gasten in díe kamer hun handdoek hergebruikten: 49,3 procent, tegen 37,2 procent met het standaardkaartje. Het onderzoek verscheen in 2008 en werd een klassieker.\n\nIn 2014 herhaalden Duitse onderzoekers de proef in twee hotels. Daar maakte een kaartje wel veel uit: zonder boodschap hergebruikte 64 procent zijn handdoek, met het milieukaartje 93 procent. Maar de boodschap 'andere gasten doen het ook' deed het niet beter dan de gewone milieuoproep. Duitse gasten hergebruikten hun handdoek sowieso veel vaker dan de Amerikanen.",
-        "lesson": "Laten zien wat anderen kiezen ('de meeste klanten nemen dit pakket') is een goedkope en vaak sterke verkooptruc. Maar wat in het ene land of bij de ene doelgroep werkt, werkt niet overal: test het bij je eigen klanten.",
-        "img": {
-          "commons": "File:Towels-2822910 960 720.jpg"
-        },
-        "wiki": "Towel",
-        "sources": [
-          {
-            "name": "ScienceDaily (2008)",
-            "url": "https://www.sciencedaily.com/releases/2008/08/080822160338.htm"
-          },
-          {
-            "name": "PLoS ONE (herhaling 2014)",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4118982"
-          }
-        ]
-      },
-      "howto": {
-        "title": "Hoe ontstaan eb en vloed?",
-        "text": "De maan trekt aan alles op aarde, ook aan het zeewater. Aan de kant van de aarde die naar de maan is gericht, trekt ze het hardst: daar bolt het water op. Aan de andere kant ontstaat ook zo'n bult, omdat de maan daar juist het zwakst trekt en het water als het ware achterblijft. Zo zijn er steeds twee 'vloedbergen', met daartussen eb.\n\nDe aarde draait onder die twee bergen door, dus krijg je twee keer per dag hoogwater. Omdat de maan intussen een stukje verder schuift in haar baan, duurt een volledige ronde 24 uur en 50 minuten: tussen twee keer hoogwater zit 12 uur en 25 minuten. Daarom is het elke dag zo'n 50 minuten later hoogwater. De zon trekt ook aan het water, maar staat zo ver weg dat haar invloed kleiner is. Staan zon en maan op één lijn (bij volle en nieuwe maan), dan versterken ze elkaar: springtij, zo'n twee dagen later. Bij halve maan werken ze elkaar tegen: doodtij.\n\nHoe groot het verschil is, hangt af van de kust. In Nederland is het het grootst in Zeeland en het kleinst bij Den Helder. In de Middellandse Zee merk je bijna niets, omdat het water door de smalle Straat van Gibraltar moet; in de Fundy-baai in Canada loopt het op tot zo'n 15 meter.",
-        "short": "De maan (en een beetje de zon) trekt het zeewater aan twee kanten van de aarde omhoog, en doordat de aarde daaronder doordraait, krijg je twee keer per dag vloed.",
-        "img": {
-          "commons": "File:Bay of Fundy low tide.jpg"
-        },
-        "wiki": "Tide",
-        "sources": [
-          {
-            "name": "Rijkswaterstaat",
-            "url": "https://www.rijkswaterstaat.nl/water/waterdata/getij"
-          },
-          {
-            "name": "NOAA (zwaartekracht en getij)",
-            "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides03_gravity.html"
-          },
-          {
-            "name": "NOAA NESDIS",
-            "url": "https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/what-causes-tides"
-          },
-          {
-            "name": "Weeronline",
-            "url": "https://www.weeronline.nl/nieuws/hoe-werkt-eb-en-vloed"
           }
         ]
       },
