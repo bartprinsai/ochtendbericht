@@ -1,6 +1,184 @@
 {
-  "updated": "2026-12-29T06:52:27+01:00",
+  "updated": "2026-12-30T06:38:39+01:00",
   "days": [
+    {
+      "date": "2026-12-30",
+      "intro": "Een hacker heeft de code van twee nieuwe AI-modellen van Google gestolen, vanaf vandaag gelden de Europese regels tegen ontbossing voor grote en middelgrote bedrijven, en morgen is de eerste jaarwisseling met het vuurwerkverbod, met veel wind.",
+      "today": [],
+      "week": [
+        {
+          "when": "Do 31 dec",
+          "text": "Oudejaarsdag, de eerste jaarwisseling met het landelijke vuurwerkverbod: alleen F1-vuurwerk zoals sterretjes mag nog. Het waait stevig uit het zuidwesten met af en toe een winterse bui; rond middernacht wordt het 1 tot 3 graden in het binnenland en 5 tot 7 aan de kust, met plaatselijk kans op gladheid.",
+          "source": {
+            "name": "NL Times",
+            "url": "https://nltimes.nl/2026/12/29/gray-windy-week-near-freezing-new-years-eve-ahead-chance-wet-snow"
+          }
+        },
+        {
+          "when": "Vóór 31 dec",
+          "text": "Laatste dagen voor de investeringsaftrek over 2026: bedrijfsmiddelen van minstens 450 euro per stuk die je uiterlijk donderdag koopt, tellen nog mee. Kom je dit jaar in totaal boven 2.900 euro, dan mag je 28 procent extra van je winst aftrekken.",
+          "source": {
+            "name": "Rendement",
+            "url": "https://www.rendement.nl/investeren/nieuws/bedragen-en-percentages-investeringsaftrek-2026.html"
+          }
+        },
+        {
+          "when": "Vóór 31 dec",
+          "text": "Wil je van zorgverzekering wisselen, zeg je huidige polis dan uiterlijk donderdag op. Je hebt daarna tot 31 januari om een nieuwe af te sluiten, die dan terugwerkt tot 1 januari.",
+          "source": {
+            "name": "Overstappen.nl",
+            "url": "https://www.overstappen.nl/nieuws/zorgpremies-2027-bekend-alle-polissen-duurder-premiekloof-stijgt-naar-649-euro-per-jaar/"
+          }
+        },
+        {
+          "when": "Vr 1 jan",
+          "text": "Nieuwjaarsdag. De wettelijke rente, die je mag rekenen als een particuliere klant te laat betaalt, gaat van 4 naar 5 procent. Daardoor stijgt ook de maximale rente op rood staan, creditcards en persoonlijke leningen van 12 naar 13 procent.",
+          "source": {
+            "name": "Taxlive",
+            "url": "https://www.taxlive.nl/nl/documenten/vn-vandaag/wettelijke-rente-stijgt-naar-5/"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Vanaf vandaag: Europese regels tegen ontbossing gaan in",
+          "text": "Vanaf vandaag mogen grote en middelgrote bedrijven koffie, cacao, soja, palmolie, rubber, hout en rundvee, en producten daarvan zoals chocolade, meubels, papier, leer en autobanden, alleen nog in de EU verkopen of exporteren als ze kunnen aantonen dat daarvoor na eind 2020 geen bos is gekapt en dat alles legaal is geproduceerd. De Europese verordening was al twee keer uitgesteld. Kleine bedrijven en eenmanszaken krijgen tot 30 juni 2027.\n\nHet meeste werk ligt bij het bedrijf dat een product als eerste in de EU op de markt brengt: dat moet de herkomst tot op het perceel uitzoeken en een zorgvuldigheidsverklaring indienen. Bedrijven verderop in de keten hoeven dat niet over te doen, maar moeten wel vijf jaar lang bijhouden van wie ze kochten en aan wie ze verkochten, met het nummer van die verklaring. De NVWA en de Douane houden toezicht. In de winkel merk je er weinig van: voorraad die al in de EU was, valt er niet onder.",
+          "why": "Koop je als ondernemer hout, koffie of cacao in bij een leverancier binnen de EU, dan ligt de bewijsplicht vooral bij die leverancier; importeer je zelf van buiten de EU, dan moet je als klein bedrijf vanaf juli de herkomst kunnen aantonen.",
+          "img": {
+            "commons": "File:Coffee sacks.jpg"
+          },
+          "wiki": "Deforestation",
+          "sources": [
+            {
+              "name": "Rijksoverheid",
+              "url": "https://www.rijksoverheid.nl/onderwerpen/natuur-en-biodiversiteit/ontbossingsvrije-producten"
+            },
+            {
+              "name": "Ondernemersplein (KVK)",
+              "url": "https://ondernemersplein.overheid.nl/wetswijzigingen/door-eudr-alleen-nog-import-van-ontbossingsvrije-producten/"
+            },
+            {
+              "name": "Welingelichte Kringen",
+              "url": "https://www.welingelichtekringen.nl/economie/ontbossingswet-eudr-30-december-2026-koffie-chocola-winkel"
+            },
+            {
+              "name": "Stibbe",
+              "url": "https://www.stibbe.com/nl/publications-and-insights/de-gewijzigde-eudr-wat-is-er-veranderd-en-wat-is-gebleven"
+            }
+          ]
+        },
+        {
+          "topic": "Tech & AI",
+          "title": "Hacker steelt code van twee AI-modellen van Google",
+          "text": "Google heeft bij de Amerikaanse beurstoezichthouder SEC gemeld dat een hacker rond kerst de code van twee van zijn nieuwste AI-modellen heeft gestolen: Gemini 4 Hydrogen en Gemini 4 Carbon, die dit najaar uitkwamen. Carbon is volgens Google een van zijn krachtigste modellen en gespecialiseerd in het vinden en misbruiken van zwakke plekken in computersystemen. De inbreker kwam op 24 en 25 december via een lek rond de inloggegevens van een medewerker binnen in een aparte testomgeving en kopieerde daar de code.\n\nGoogle zegt dat er geen klant-, gebruikers- of trainingsgegevens zijn buitgemaakt, dat de modellen niet zijn aangepast en dat de toegang is afgesloten; met de politie wordt naar de dader gezocht. Onduidelijk is of ook de 'gewichten' zijn meegenomen, het dure eindresultaat van de training dat bepaalt hoe een model werkt. Volgens experts tegenover Reuters is dat het verschil tussen vervelend en ernstig. Het is de eerste keer dat zo'n diefstal bij een groot Amerikaans AI-bedrijf openbaar wordt. Twee dagen eerder meldde het Franse Mistral een beveiligingsincident in zijn testomgevingen; of dat samenhangt, is niet bekend. Het aandeel Alphabet zakte eerst bijna 2 procent en herstelde daarna deels.",
+          "why": "Zijn de gewichten buitgemaakt, dan kan een AI die goed is in het kraken van systemen in verkeerde handen komen; dat maakt sterke wachtwoorden en tweestapsverificatie op je eigen accounts nog belangrijker.",
+          "img": {
+            "commons": "File:Googleplex HQ (cropped).jpg"
+          },
+          "wiki": "Googleplex",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2645805-hacker-breekt-in-bij-google-en-steelt-softwarecode-van-twee-ai-modellen"
+            },
+            {
+              "name": "CyberScoop",
+              "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1936,
+        "title": "Arbeiders bezetten de fabrieken van General Motors in Flint",
+        "text": "Op 30 december 1936 legden zo'n 2.000 arbeiders in Fisher Body Plant nr. 1 in Flint, Michigan, het werk neer, maar ze gingen niet naar huis: ze bleven zitten. Zolang zij binnen waren, kon General Motors geen vervangers aannemen of machines weghalen. GM was het winstgevendste autobedrijf van de VS, met ruim 40 procent van de markt. Een arbeider verdiende er 1.200 à 1.300 dollar per jaar; de overheid achtte 1.435 dollar nodig voor een gezin van vier. Van de 45.000 autowerkers in Flint waren er maar 122 lid van de vakbond UAW.\n\nGM zag de bezetting als onrechtmatige inbraak en weigerde met de UAW om tafel. Het had tussen 1933 en 1936 al zo'n 1 miljoen dollar besteed aan het bespioneren van personeel, en een rechter die zelf ruim 3.000 GM-aandelen bezat, beval de ontruiming. Op 11 januari draaide GM de verwarming van Fisher nr. 2 dicht en probeerde de politie binnen te komen; de stakers sloegen hen terug met scharnieren en bouten, veertien van hen raakten gewond door kogels. Gouverneur Frank Murphy stuurde 1.200 militairen, maar liet hen niet ontruimen, en president Roosevelt drong aan op overleg. Op 1 februari bezetten de stakers ook de fabriek die de motoren voor alle Chevrolets maakte.\n\nIn totaal kwamen 136.000 GM-arbeiders stil te staan en bleven 280.000 auto's ongebouwd. Op 11 februari 1937, na 44 dagen, erkende GM de UAW in een akkoord van één bladzijde, met loonsverhoging en zonder straf voor de stakers. Binnen een jaar groeide de UAW van 30.000 naar 500.000 leden.",
+        "now": "De UAW is nog altijd de vakbond van de Amerikaanse autofabrieken, met zo'n 400.000 actieve leden. In 2023 legde ze tegelijk fabrieken van GM, Ford en Stellantis stil.",
+        "fact": "In de eerste tien dagen van februari 1937 rolden er in de hele VS maar 151 auto's van GM van de band.",
+        "place": {
+          "name": "Flint, Verenigde Staten",
+          "lat": 43.0125,
+          "lon": -83.6875,
+          "span": 0.5
+        },
+        "img": {
+          "commons": "File:Sitdown strikers in the Fisher body plant factory number three. Flint, Michigan.jpg"
+        },
+        "wiki": "Flint_sit-down_strike",
+        "sources": [
+          {
+            "name": "History.com",
+            "url": "https://www.history.com/articles/flint-sit-down-strike-general-motors-uaw"
+          },
+          {
+            "name": "Wikipedia (via Wikiwand)",
+            "url": "https://www.wikiwand.com/en/Flint_Sit-Down_Strike"
+          },
+          {
+            "name": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/history/organized-labor-took-huge-step-forward-when-GM-workers-sat-down-unison-1937-180988089/"
+          }
+        ]
+      },
+      "business": {
+        "title": "VanMoof verkocht steeds meer fietsen, maar verloor op elke fiets",
+        "who": "VanMoof · groeien zonder winst per verkocht product",
+        "text": "De Amsterdamse broers Taco en Ties Carlier begonnen VanMoof in 2009 en bouwden er een van de bekendste e-bikemerken ter wereld van. De fietsen zaten vol eigen, zelf ontworpen onderdelen: accu en bedrading in het frame, een ingebouwd alarm en gps. Een S3 kostte 2.198 euro. In 2021 haalde het bedrijf 128 miljoen dollar op, waarmee het totaal op 182 miljoen kwam. Het doel: binnen vijf jaar 10 miljoen mensen op een VanMoof, terwijl het er toen zo'n 150.000 had.\n\nDie groei kostte meer dan hij opbracht. In 2021 verloor VanMoof 77 miljoen euro op een omzet van 82 miljoen. Het bedrijf legde geld toe op elke verkochte fiets, ongeveer één op de tien fietsen kwam terug, en reparaties kostten dat jaar bijna 9 miljoen dollar. Omdat alleen VanMoof zijn eigen onderdelen kon leveren en repareren, kon het die kosten nergens anders neerleggen. Toen nieuw geld uitbleef, werd het bedrijf op 17 juli 2023 failliet verklaard, met 143,8 miljoen euro schuld. De Britse scooterbouwer Lavoie kocht daarna het merk.",
+        "lesson": "Meer verkopen maakt je pas sterker als je op elk product geld verdient, inclusief service en garantie. Verlies je per stuk, dan maakt groei het gat alleen maar groter.",
+        "img": {
+          "commons": "File:VanMoof S3 dark.png"
+        },
+        "wiki": "VanMoof",
+        "sources": [
+          {
+            "name": "NOS",
+            "url": "https://nos.nl/artikel/2482545-uitstel-van-betaling-voor-elektrischefietsenmaker-vanmoof"
+          },
+          {
+            "name": "TechCrunch (2021)",
+            "url": "https://techcrunch.com/2021/08/31/vanmoof-raises-128-million-to-become-the-worlds-leading-e-bike-brand"
+          },
+          {
+            "name": "TechCrunch (2023)",
+            "url": "https://techcrunch.com/2023/08/31/vanmoof-makes-a-move-lavoie-acquires-the-e-bike-startup-out-of-bankruptcy-and-plans-to-relaunch-it"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/VanMoof"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Waarom bruist champagne?",
+        "text": "Champagne en cava krijgen hun bubbels in de fles zelf. De wijnmaker doet een basiswijn met wat suiker en gist in een stevige fles en sluit die af. De gist zet de suiker om in alcohol en koolzuurgas (CO2). Dat gas kan nergens heen en lost op in de wijn. Daardoor staat er in een fles champagne een druk van 5 à 6 bar, twee tot drie keer zoveel als in een autoband.\n\nTrek je de kurk eruit, dan valt die druk weg en wil het gas uit de wijn. Maar een bubbel heeft een startpunt nodig. Dat zijn vooral piepkleine holle vezeltjes, uit de lucht of van de theedoek, die aan de binnenkant van het glas blijven hangen. In zo'n vezel zit een luchtbelletje waar het gas in stroomt; is het groot genoeg, dan laat het los. Zo'n plekje maakt tot 30 bubbels per seconde, die als een kettinkje omhoog gaan en boven zo'n millimeter groot zijn.\n\nIn een flûte met 10 centiliter champagne ontstaan ongeveer een miljoen bubbels. Warme champagne bruist harder en verliest zijn prik sneller, omdat een warme vloeistof minder gas vasthoudt. Schuin inschenken spaart bubbels.",
+        "short": "Gist maakt in de dichte fles koolzuurgas dat onder hoge druk in de wijn oplost; gaat de kurk eraf, dan ontsnapt dat gas via piepkleine vezeltjes in je glas als bubbels.",
+        "img": {
+          "commons": "File:Glass of champagne - bubbles.jpg"
+        },
+        "wiki": "Sparkling_wine",
+        "sources": [
+          {
+            "name": "Scientific American",
+            "url": "https://www.scientificamerican.com/article/the-physics-of-champagne/"
+          },
+          {
+            "name": "ScienceDaily (Liger-Belair, 2014)",
+            "url": "https://www.sciencedaily.com/releases/2014/04/140402110004.htm"
+          },
+          {
+            "name": "The Physics Factbook",
+            "url": "https://hypertextbook.com/facts/2003/PeterHui.shtml"
+          },
+          {
+            "name": "NOS (cava en champagne)",
+            "url": "https://nos.nl/artikel/2645756-cava-wint-bubbeltjesstrijd-van-champagne-prijs-is-doorslaggevend"
+          }
+        ]
+      },
+      "brief": [
+        "Spaarders van Ayvens Bank en NIBC kunnen na 'verhoogde cyberactiviteit' weer inloggen, maar bij BNG Bank, de bank van gemeenten, liggen de systemen ook woensdag nog stil, waardoor sommige gemeenten uitkeringen later uitbetalen."
+      ]
+    },
     {
       "date": "2026-12-29",
       "intro": "De VS hebben militaire doelen in de haven van Havana gebombardeerd en Cuba heeft de diplomatieke banden verbroken, terwijl de beurs nauwelijks reageerde; per 1 januari worden variabele energiecontracten flink duurder en daalt de overdrachtsbelasting op een tweede woning naar 7 procent.",
@@ -2426,166 +2604,6 @@
           {
             "name": "Live Science",
             "url": "https://livescience.com/4077-shocking-truth-static-electricity.html"
-          }
-        ]
-      },
-      "brief": []
-    },
-    {
-      "date": "2026-12-16",
-      "intro": "Na jaren getouwtrek ligt de nieuwe box 3 vast: vanaf 2029 betaal je belasting over echte winst op je beleggingen, de Eerste Kamer stemde ook in met het Belastingplan 2027 met een kleinere zelfstandigenaftrek, en morgen maakt de ECB haar rentebesluit bekend.",
-      "today": [],
-      "week": [
-        {
-          "when": "Do 17 dec",
-          "text": "Om 14:15 maakt de Europese Centrale Bank haar laatste rentebesluit van het jaar bekend. Economen rekenen vrijwel unaniem op een verhoging van de depositorente van 2,5 naar 2,75 procent; hypotheek- en spaarrentes kunnen daardoor verder stijgen.",
-          "source": {
-            "name": "De Aandeelhouder",
-            "url": "https://www.deaandeelhouder.nl/nieuws/2026/12/15/beursblik-ecb-zal-rente-hoogstwaarschijnlijk-verhogen/"
-          }
-        },
-        {
-          "when": "Za 19 dec",
-          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
-          "source": {
-            "name": "OnsWestfriesland",
-            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
-          }
-        },
-        {
-          "when": "Ma 21 dec",
-          "text": "De kortste dag van het jaar: de zon staat in Nederland maar zo'n 7 tot 8 uur boven de horizon. Daarna worden de dagen weer langer.",
-          "source": {
-            "name": "Rodi Media",
-            "url": "https://www.rodi.nl/zaanstad/nieuws/362192/wanneer-is-de-kortste-dag-"
-          }
-        }
-      ],
-      "items": [
-        {
-          "topic": "Economie & geld",
-          "title": "Nieuwe box 3 is een feit: vanaf 2029 belasting over echte winst",
-          "text": "De Eerste Kamer heeft dinsdag ingestemd met een nieuw stelsel voor de belasting op sparen en beleggen. Vanaf 2029 betaal je in box 3 niet langer over een rendement dat de Belastingdienst veronderstelt, maar over wat je echt verdient. Rente en dividend worden elk jaar belast. Voor aandelen, fondsen en obligaties geldt een vermogenswinstbelasting: je betaalt pas als je verkoopt, over de winst die je dan maakt. Dat geldt ook voor vastgoed. Goud en crypto blijven voorlopig een uitzondering: daar wordt eerst nog elk jaar de waardestijging belast; vanaf 2030 moeten ook die onder de nieuwe regels vallen.\n\nVolgens de plannen van het kabinet gaan de tarieven naar 35,5 procent over de eerste 60.000 euro box 3-inkomen per jaar en 38,5 procent daarboven, met een vrijstelling van 1.800 euro per persoon. In 2027 en 2028 blijft het huidige systeem gelden, waarbij je met tegenbewijs kunt aantonen dat je minder verdiende. Hoe de overstap precies gaat, bijvoorbeeld welke aankoopwaarde voor bestaande beleggingen telt, werkt staatssecretaris Eerenberg nog uit; in het voorjaar volgt een brief. De oppositie vindt het plan te duur en te onzeker: zij stemde tegen.",
-          "why": "Voor jullie ETF's (VUSA en VWRL) betekent het dat er vanaf 2029 pas belasting over koerswinst komt als je verkoopt; dividend blijft elk jaar belast.",
-          "img": {
-            "commons": "File:Binnenhof, Den Haag 2019.jpg"
-          },
-          "wiki": "Senate_(Netherlands)",
-          "sources": [
-            {
-              "name": "Eerste Kamer",
-              "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"
-            },
-            {
-              "name": "NOS",
-              "url": "https://nos.nl/artikel/2644035-ook-eerste-kamer-steunt-box-3-met-belasting-op-winst-in-plaats-van-rendement"
-            },
-            {
-              "name": "De Zaak (dossier box 3)",
-              "url": "https://www.dezaak.nl/dossier/box-3/"
-            }
-          ]
-        },
-        {
-          "topic": "Economie & geld",
-          "title": "Belastingplan 2027 aangenomen: zzp'ers houden minder aftrek over",
-          "text": "Ook het Belastingplan 2027 is dinsdag door de Eerste Kamer gekomen. Daarmee staat vast dat de zelfstandigenaftrek volgend jaar daalt van 1.200 naar 900 euro. De startersaftrek, die nu nog 2.123 euro is, zakt naar 10 euro en verdwijnt daarna. De stakingsaftrek, voor wie zijn bedrijf stopt, gaat van 3.630 naar 908 euro. Een starter met 60.000 euro winst ziet zijn totale aftrek volgens De Zaak dalen van 3.323 naar 910 euro.\n\nIn hetzelfde pakket zit een wet die het voor start-ups en scale-ups fiscaal aantrekkelijker maakt om personeel te belonen met aandelenopties. De senaat nam verder unaniem een motie aan die het kabinet vraagt een betaalbare manier te zoeken om de belastingvrije personeelskorting op producten van de eigen werkgever terug te brengen.",
-          "why": "Reken voor 2027 op een iets hogere belastingaanslag over je winst uit onderneming.",
-          "img": {
-            "commons": "File:Kamer van Koophandel Gouda.JPG"
-          },
-          "wiki": "Tax_and_Customs_Administration",
-          "sources": [
-            {
-              "name": "Eerste Kamer",
-              "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_stemt_voor_pakket"
-            },
-            {
-              "name": "Salaris Vanmorgen",
-              "url": "https://www.salarisvanmorgen.nl/2026/12/15/eerste-kamer-stemt-in-met-pakket-belastingplan-2027-motie-behoud-personeelskorting-aangenomen/"
-            },
-            {
-              "name": "De Zaak",
-              "url": "https://www.dezaak.nl/financien/belastingen/prinsjesdag-wat-verandert-er-voor-ondernemers/"
-            }
-          ]
-        }
-      ],
-      "history": {
-        "year": 1773,
-        "title": "Boston gooit de thee in zee",
-        "text": "Op de avond van 16 december 1773 klommen in Boston tientallen mannen, deels verkleed als Mohawk-indianen, aan boord van de schepen Dartmouth, Eleanor en Beaver. Ze kieperden 342 kisten thee in de haven: zo'n 42.000 kilo, destijds 9.659 pond waard, omgerekend ongeveer 1,7 miljoen dollar nu. Eerder die dag waren 5.000 à 7.000 mensen samengekomen in het Old South Meeting House, op een stad van zo'n 16.000 inwoners. Gouverneur Thomas Hutchinson had geweigerd de schepen zonder te lossen te laten vertrekken.\n\nDe aanleiding was de Tea Act van mei 1773. De Britse Oost-Indische Compagnie zat in de problemen: haar pakhuizen lagen vol onverkochte thee en de hongersnood in Bengalen had haar inkomsten gedrukt. Londen liet de Compagnie daarom rechtstreeks aan Amerika verkopen, zonder tussenhandel. Legale thee werd daardoor goedkoper (2 shilling per pond, net onder de 2 shilling en 1 penny van gesmokkelde, vaak Nederlandse thee), maar de omstreden invoerheffing van 3 pence per pond bleef. Premier Lord North wilde zo de Compagnie redden én het recht van het parlement om de koloniën te belasten overeind houden. Voor de kolonisten, en voor de smokkelaars, was dat precies het probleem: geen belasting zonder vertegenwoordiging.\n\nLonden sloeg hard terug. In 1774 sloot de Boston Port Act de haven tot de thee was betaald, en andere wetten beperkten het zelfbestuur van Massachusetts. Dat dreef de koloniën naar elkaar toe: in september 1774 kwam het Eerste Continentale Congres bijeen, en op 19 april 1775 begon bij Lexington en Concord de oorlog die tot de Amerikaanse onafhankelijkheid leidde.",
-        "now": "'Tea Party' werd een begrip voor belastingprotest: in 2009 noemde een Amerikaanse protestbeweging tegen overheidsuitgaven zich ernaar. In Boston liggen nagebouwde schepen met een museum.",
-        "fact": "Benjamin Franklin, toch een voorvechter van de koloniën, vond dat Boston de Oost-Indische Compagnie de vernietigde thee moest vergoeden.",
-        "place": {
-          "name": "Boston, Verenigde Staten",
-          "lat": 42.353,
-          "lon": -71.052,
-          "span": 0.5
-        },
-        "img": {
-          "commons": "File:Destruction of tea at Boston Harbor LCCN91795889.jpg"
-        },
-        "wiki": "Boston_Tea_Party",
-        "sources": [
-          {
-            "name": "Wikipedia (Boston Tea Party)",
-            "url": "https://www.wikiwand.com/en/Boston_Tea_Party"
-          },
-          {
-            "name": "History.com",
-            "url": "https://www.history.com/this-day-in-history/december-16/the-boston-tea-party"
-          },
-          {
-            "name": "World History Encyclopedia",
-            "url": "https://www.worldhistory.org/Boston_Tea_Party/"
-          }
-        ]
-      },
-      "business": {
-        "title": "Lego bijna failliet door te veel nieuwe ideeën",
-        "who": "Lego en Jørgen Vig Knudstorp · groeien, focus en complexiteit",
-        "text": "Rond 2000 probeerde Lego te groeien met van alles tegelijk: pretparken, nieuwe productlijnen en steeds meer speciale steentjes. Het aantal verschillende onderdelen liep op tot zo'n 12.900. Het pakte slecht uit. In 2003 daalde de omzet met 26 procent en leed Lego 935 miljoen Deense kronen verlies; in 2004 werd dat 1,9 miljard kronen (zo'n 255 miljoen euro), en de schulden liepen op tot meer dan 800 miljoen dollar.\n\nDe 35-jarige Jørgen Vig Knudstorp werd in 2004 de eerste topman van buiten de familie. Hij snoeide hard: het aantal onderdelen ging ruwweg door de helft, ruim duizend banen verdwenen en de vier Legoland-parken gingen in 2005 voor 375 miljoen euro voor 70 procent naar investeerder Blackstone en Merlin Entertainments. Lego richtte zich weer op de kern: bouwstenen. Al in 2005 maakte het weer winst, al kwam bijna de helft daarvan uit verkochte bezittingen. In 2025 zette Lego 83,5 miljard kronen om, met 16,7 miljard kronen nettowinst.",
-        "lesson": "Groei door steeds meer producten en zijsporen voelt als vooruitgang, maar vreet geld en aandacht. Kijk regelmatig welk aanbod echt winst oplevert en durf de rest te schrappen.",
-        "img": {
-          "commons": "File:Pile of light gray LEGO bricks at a LEGO store.jpg"
-        },
-        "wiki": "Lego",
-        "sources": [
-          {
-            "name": "RTÉ (2005)",
-            "url": "https://www.rte.ie/news/business/2005/0713/65393-lego-business/"
-          },
-          {
-            "name": "History for Operators",
-            "url": "https://historyforoperators.substack.com/p/the-lego-turnaround"
-          },
-          {
-            "name": "Exponenta (op basis van jaarverslagen)",
-            "url": "https://exponenta.marketing/en/blog/lego-2004-loss-and-comeback/"
-          }
-        ]
-      },
-      "howto": {
-        "title": "Hoe kookt een inductieplaat zonder zelf heet te worden?",
-        "text": "Onder de glazen plaat van een inductiekookplaat ligt een spoel: een opgerold koperdraad. Daar loopt een wisselstroom doorheen die zo'n 25.000 tot 50.000 keer per seconde van richting verandert. Daardoor ontstaat een snel wisselend magnetisch veld vlak boven de plaat.\n\nZet je er een pan met een ijzerhoudende bodem op, dan wekt dat veld in de bodem zelf kleine elektrische stroompjes op. Het metaal biedt weerstand tegen die stroompjes en wordt daardoor heet: de pan is dus zelf het verwarmingselement. Het glas wordt alleen warm doordat de hete pan erop staat. Een aluminium of koperen pan zonder speciale bodem werkt niet. Handige test: blijft een magneet aan de bodem plakken, dan is de pan geschikt.\n\nOmdat de warmte direct in de pan ontstaat, gaat er weinig verloren. Bij inductie komt zo'n 75 tot 85 procent van de energie in het eten terecht, bij een gewone elektrische kookplaat iets minder en bij gas maar 30 tot 45 procent; de rest verdwijnt in de lucht rond de pan.",
-        "short": "Een snel wisselend magnetisch veld laat stroompjes in de bodem van de pan lopen, zodat de pan zichzelf opwarmt in plaats van de plaat.",
-        "img": {
-          "commons": "File:Induction Cooktop Rolling Boil.jpg"
-        },
-        "wiki": "Induction_cooking",
-        "sources": [
-          {
-            "name": "PBS NOVA",
-            "url": "https://www.pbs.org/wgbh/nova/article/how-induction-stoves-work/"
-          },
-          {
-            "name": "Energy Star",
-            "url": "https://www.energystar.gov/about/2021_residential_induction_cooking_tops"
-          },
-          {
-            "name": "Wikipedia (Induction cooking)",
-            "url": "https://en.wikipedia.org/wiki/Induction_cooking"
           }
         ]
       },
