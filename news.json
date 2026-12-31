@@ -1,6 +1,205 @@
 {
-  "updated": "2026-12-30T06:38:39+01:00",
+  "updated": "2026-12-31T06:59:09+01:00",
   "days": [
+    {
+      "date": "2026-12-31",
+      "intro": "De Amerikaanse centrale bank wil de rente in 2027 verder verhogen terwijl de AEX het jaar op een record afsluit, het Dijklander Ziekenhuis heeft nog geen contract met Zilveren Kruis maar de zorg wordt gewoon vergoed, en vandaag is de laatste dag om je zorgverzekering op te zeggen.",
+      "today": [
+        {
+          "time": "Hele dag",
+          "text": "Laatste dag om je zorgverzekering op te zeggen als je wilt overstappen; een nieuwe polis kun je daarna nog tot 31 januari afsluiten, met terugwerkende kracht tot 1 januari.",
+          "source": {
+            "name": "NOS",
+            "url": "https://nos.nl/artikel/2645937-wekdienst-31-12-oudjaarsavond-met-vuurwerkverbod-nieuwjaarsbestand-oekraine-ingegaan"
+          }
+        },
+        {
+          "time": "Hele dag",
+          "text": "Laatste dag voor de kleinschaligheidsinvesteringsaftrek over 2026: bedrijfsmiddelen van minstens 450 euro per stuk die je vandaag nog koopt, tellen mee.",
+          "source": {
+            "name": "Rendement",
+            "url": "https://www.rendement.nl/investeren/nieuws/bedragen-en-percentages-investeringsaftrek-2026.html"
+          }
+        },
+        {
+          "time": "Avond",
+          "text": "Eerste jaarwisseling met het landelijke vuurwerkverbod: alleen F1-vuurwerk zoals sterretjes mag nog. Na een dag met buien, kans op hagel en onweer, windstoten en zo'n 7 graden is het rond middernacht tijdelijk droger.",
+          "source": {
+            "name": "NOS",
+            "url": "https://nos.nl/artikel/2645937-wekdienst-31-12-oudjaarsavond-met-vuurwerkverbod-nieuwjaarsbestand-oekraine-ingegaan"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Vr 1 jan",
+          "text": "Nieuwjaarsdag. De wettelijke handelsrente, die je een zakelijke klant mag rekenen als die te laat betaalt, gaat van 10,4 naar 10,9 procent. 's Avonds kan regen overgaan in natte sneeuw.",
+          "source": {
+            "name": "De Zaak",
+            "url": "https://dezaak.nl/weekoverzicht/weekoverzicht-53-2026"
+          }
+        },
+        {
+          "when": "Wo 6 jan",
+          "text": "Kerstbomen inleveren in Stede Broec: bij de gemeentewerf in Bovenkarspel krijg je 50 cent per boom en een lootje.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/vijftig-cent-als-je-ons-een-kerstboom-brengt/"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Economie & geld",
+          "title": "Amerikaanse centrale bank wil rente verder verhogen, AEX sluit jaar af op record",
+          "text": "Uit de notulen van het rentebesluit van begin december blijkt dat bijna alle beleidsmakers van de Amerikaanse centrale bank (Fed) verdere renteverhogingen in 2027 waarschijnlijk nodig vinden. De Fed verhoogde de rente toen unaniem met een kwart procentpunt, naar 4,00 tot 4,25 procent. De kerninflatie, zonder voedsel en energie, stond in november op 3,4 procent, ver boven het doel van 2 procent, en volgens de meeste leden is de daling daarvan tot stilstand gekomen. Een paar leden willen zelfs stappen van een half procentpunt als de inflatie niet snel zakt. Beleggers schatten de kans op een nieuwe verhoging op 27 januari nu op 85 procent. Op Wall Street gingen de koersen woensdag 0,8 tot 1 procent omlaag; de Dow Jones zakte weer onder de 50.000 punten.\n\nIn Amsterdam sloot de AEX woensdag, op de laatste volledige handelsdag van het jaar, op een recordstand van 1.146,94 punten. De index staat dit jaar ruim 20 procent hoger, vooral dankzij Shell, dat zo'n 60 procent steeg. Vandaag is de beurs nog een halve dag open; vrijdag zijn de beurzen wereldwijd dicht.",
+          "why": "Voor VUSA en VWRL: de S&P 500 staat dit jaar in dollars zo'n 7 procent hoger, maar wel 7 procent onder de top van oktober; doordat de dollar dit jaar zijn grootste winst in ruim tien jaar boekte, pakte dat in euro's gunstiger uit.",
+          "img": {
+            "commons": "File:Marriner S. Eccles Federal Reserve Board Building.jpg"
+          },
+          "wiki": "Eccles_Building",
+          "sources": [
+            {
+              "name": "Reuters (via KELO)",
+              "url": "https://kelo.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
+            },
+            {
+              "name": "CashCow (ABM Financial News)",
+              "url": "https://cashcow.nl/wall-street-sluit-in-het-rood-na-rentesignaal-fed/"
+            },
+            {
+              "name": "Nieuws.nl (ANP)",
+              "url": "https://nieuws.nl/economie/nieuw-slotrecord-aex-op-laatste-volle-handelsdag-van-het-jaar"
+            },
+            {
+              "name": "Crypto Insiders (ANP)",
+              "url": "https://www.crypto-insiders.nl/nieuws/aandelen/aex-sluit-op-hoogste-stand-ooit-na-winst-voor-olieaandelen/"
+            },
+            {
+              "name": "TokenPost",
+              "url": "https://www.tokenpost.com/news/investing/84381"
+            }
+          ]
+        },
+        {
+          "topic": "Regio West-Friesland",
+          "title": "Dijklander nog zonder contract met Zilveren Kruis, maar zorg wordt gewoon vergoed",
+          "text": "Het Dijklander Ziekenhuis, met vestigingen in Hoorn, Enkhuizen, Purmerend en Volendam, heeft op de laatste dag van het jaar nog geen contract met Zilveren Kruis voor 2027. De onderhandelingen gaan in januari verder. Volgens Zilveren Kruis wordt alle zorg uit het basispakket gewoon vergoed en hoeven patiënten niets zelf te betalen: de rekeningen komen pas later bij de verzekeraar binnen. De verzekeraar verwacht dat het contract alsnog rondkomt, en het ziekenhuis noemt de gesprekken constructief. Volgens vergelijkingssite Zorgkiezer gaan zulke onderhandelingen meestal over bepaalde behandelingen en voorwaarden, niet over de gewone zorg.",
+          "why": "Ben je bij Zilveren Kruis verzekerd, dan kun je volgend jaar gewoon in het Dijklander terecht; wil je toch overstappen, dan moet je je huidige polis vandaag opzeggen.",
+          "img": {
+            "commons": "File:Hoofdingang Westfries Gasthuis.jpg"
+          },
+          "wiki": "Hoorn",
+          "sources": [
+            {
+              "name": "Streekomroep West-Friesland",
+              "url": "https://www.streekomroepwestfriesland.nl/nog-geen-deal-tussen-dijklander-ziekenhuis-en-zilveren-kruis-onwenselijk/"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1942,
+        "title": "Een mislukte aanval in de poolnacht kost Hitlers grote schepen hun toekomst",
+        "text": "Op 31 december 1942 viel een Duitse vlootgroep in de Barentszzee, ten noorden van Noorwegen, het geallieerde konvooi JW 51B aan. Dat bracht vanuit Schotland vrachtschepen vol oorlogsmateriaal naar Moermansk, voor de Sovjet-Unie. Vice-admiraal Oskar Kummetz had de zware kruiser Admiral Hipper, het pantserschip Lützow en zes torpedobootjagers. Het plan, Operatie Regenbogen, was dat de Hipper vanuit het noorden de begeleiding zou weglokken, zodat het konvooi naar het zuiden zou uitwijken, recht voor de kanonnen van de Lützow. Het konvooi werd beschermd door zes Britse torpedobootjagers onder kapitein Robert Sherbrooke, twee korvetten, een mijnenveger en twee trawlers; verder weg voeren twee lichte kruisers.\n\nHet gevecht speelde zich af in de poolnacht. De Britse jagers wierpen zich tussen de veel zwaardere Duitse schepen en het konvooi; Sherbrooke raakte zwaar gewond en kreeg later het Victoria Cross. Toen tegen het middaguur de kruisers Sheffield en Jamaica opdoken, raakten ze de Hipper en brachten ze de Duitse jager Friedrich Eckoldt tot zinken. Kummetz brak het gevecht af: Hitler had bevolen dat de grote schepen geen groot risico mochten lopen. De Britten verloren een torpedobootjager en een mijnenveger, met zo'n 250 doden; aan Duitse kant vielen ongeveer 330 doden. Geen enkel vrachtschip ging verloren.\n\nHitler hoorde het nieuws eerst via de BBC, omdat Kummetz radiostilte hield. Hij las grootadmiraal Erich Raeder anderhalf uur de les, noemde de grote schepen nutteloos en beval ze uit de vaart te nemen en te slopen. Raeder rekende voor dat dat staal opleverde voor maar een twintigste van één maand Duitse behoefte, en trad op 30 januari 1943 af. Zijn opvolger Karl Dönitz, chef van de onderzeeboten, redde de Tirpitz en de Scharnhorst, maar de Duitse marine draaide voortaan om U-boten.",
+        "now": "De Britse Arctic Star, een onderscheiding voor veteranen van de poolkonvooien, werd pas in 2013 ingesteld, zeventig jaar na de slag. Ze kwam er na jarenlang aandringen van de laatste overlevenden.",
+        "fact": "De Lützow vuurde 87 granaten van 28 centimeter en 75 van 15 centimeter af, zonder één voltreffer.",
+        "place": {
+          "name": "Barentszzee, ten noorden van Noorwegen",
+          "lat": 73.3,
+          "lon": 30.0,
+          "span": 15
+        },
+        "img": {
+          "commons": "File:HMS Sheffield.jpg"
+        },
+        "wiki": "Battle_of_the_Barents_Sea",
+        "sources": [
+          {
+            "name": "Naval History (USNI)",
+            "url": "https://www.usni.org/magazines/naval-history/2022/december/battle-scuttled-hitlers-surface-fleet"
+          },
+          {
+            "name": "German Navy (Kriegsmarine)",
+            "url": "https://german-navy.de/kriegsmarine/articles/feature5.html"
+          },
+          {
+            "name": "Wikipedia (via Wikiwand)",
+            "url": "https://wikiwand.com/en/Battle_of_the_Barents_Sea"
+          },
+          {
+            "name": "Wikipedia: Convoy JW 51B (via Wikiwand)",
+            "url": "https://www.wikiwand.com/en/articles/Convoy_JW_51B"
+          },
+          {
+            "name": "GOV.UK (Arctic Star)",
+            "url": "https://www.gov.uk/government/news/first-arctic-star-medals-already-in-production"
+          }
+        ]
+      },
+      "business": {
+        "title": "Planet Fitness bouwde een sportschoolketen voor mensen die niet van sportscholen houden",
+        "who": "Planet Fitness · marketing en kiezen voor wie je aanbod is",
+        "text": "In 1992 kochten de broers Michael en Marc Grondahl een noodlijdende Gold's Gym in Dover, in de Amerikaanse staat New Hampshire. Eerst probeerden ze iedereen te trekken, met aerobics, kinderopvang, nieuwe apparaten en jaarabonnementen, maar die opzet liep vast. In een latere vestiging in Portsmouth deden ze het omgekeerde: de zware halters, groepslessen, sapbar en kinderopvang gingen eruit. Wat overbleef was een grote zaal met apparaten, dag en nacht open, voor 10 dollar per maand. Dat bedrag bleef 26 jaar gelijk; pas in 2024 ging het voor nieuwe leden naar 15 dollar.\n\nDe keten mikt bewust op beginners en af-en-toe-sporters, onder de leus 'Judgement Free Zone'. Zo'n 80 procent van de Amerikanen heeft geen sportabonnement, en 40 procent van de leden had nog nooit eerder een sportschool van binnen gezien. Wie te hard staat te kreunen, hoort een 'lunk alarm', en eens per maand is er gratis pizza. Een vestiging draait met zo'n 15 mensen personeel en had al in 2013 gemiddeld ruim 6.000 leden. Eind 2025 telde Planet Fitness 20,8 miljoen leden in 2.896 vestigingen, met 1,3 miljard dollar omzet.",
+        "lesson": "Je hoeft niet iedereen te bedienen. Kies een grote groep die de concurrenten laten liggen en laat alles weg waar die groep niet om vraagt: dan kun je tegelijk goedkoper en aantrekkelijker zijn.",
+        "img": {
+          "commons": "File:Planet Fitness Cincinnati.jpg"
+        },
+        "wiki": "Planet_Fitness",
+        "sources": [
+          {
+            "name": "Fortune (2013)",
+            "url": "https://fortune.com/2013/11/21/the-southwest-airlines-of-the-gym-business/"
+          },
+          {
+            "name": "Entrepreneur (2020)",
+            "url": "https://www.entrepreneur.com/franchise/7-on-the-franchise-500-planet-fitness-knows-you-dont/344514"
+          },
+          {
+            "name": "Business Insider",
+            "url": "https://www.businessinsider.in/The-fastest-growing-gym-in-America-has-10-memberships-and-gives-out-free-pizza-bagels-and-candy/articleshow/50157250.cms"
+          },
+          {
+            "name": "Daily Investor",
+            "url": "https://dailyinvestor.com/business/22891/planet-fitness-fascinating-success-story/"
+          },
+          {
+            "name": "ABC7 (prijsverhoging 2024)",
+            "url": "https://abc7.com/post/planet-fitness-raising-prices-increase-membership-gym/14795537/"
+          },
+          {
+            "name": "Planet Fitness jaarcijfers 2025 (SEC)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1637207/000163720726000009/plntq42025pressreleaseex991.htm"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Waarom heb je na een feestje een kater?",
+        "text": "Je lever ruimt alcohol op in twee stappen. Een enzym maakt er eerst acetaldehyde van, een giftige stof, en een tweede enzym zet die om in azijnzuur, dat uiteindelijk als koolzuurgas en water je lichaam verlaat. Dat gaat in een vast tempo van ongeveer één glas per anderhalf uur, wat je ook doet. Heb je om middernacht nog vijf glazen in je bloed, dan is je lever daar zo'n zeven à acht uur mee bezig.\n\nDe kater komt op als het alcoholgehalte in je bloed terugzakt naar nul, en er spelen verschillende dingen tegelijk. Alcohol remt het hormoon dat je nieren vertelt vocht vast te houden: in een proef leverden vier glazen alcohol met een kwart liter water 0,6 tot 1 liter plas op. Daar komen dorst en hoofdpijn van. Daarnaast slaap je onrustiger, raakt je maag geprikkeld en reageert je afweer met een lichte ontsteking.\n\nDonkere dranken zoals whisky, cognac en rode wijn bevatten meer bijstoffen, waaronder methanol, dan wodka of gin, en geven vaker een zware kater. Echt helpen doet alleen tijd: koffie, een douche of een glas de volgende ochtend versnellen niets.",
+        "short": "Een kater is je lichaam dat bijkomt van alcohol: vochtverlies, onrustige slaap, een geprikkelde maag en een lichte ontsteking, en alleen tijd helpt.",
+        "img": {
+          "commons": "File:The Headache (caricature) RMG PW3879.jpg"
+        },
+        "wiki": "Hangover",
+        "sources": [
+          {
+            "name": "NIAAA (Amerikaans instituut voor alcoholonderzoek)",
+            "url": "https://pubs.niaaa.nih.gov/publications/hangoversfactsheet/hangover_fact_sheet.pdf"
+          },
+          {
+            "name": "Test Aankoop",
+            "url": "https://www.test-aankoop.be/gezond/gezondheidszorg/preventie/dossier/alcohol-en-gezondheid/wat-gebeurt-er-in-ons-lichaam"
+          },
+          {
+            "name": "Swift & Davidson, Alcohol Health & Research World (1998)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6761819"
+          }
+        ]
+      },
+      "brief": [
+        "Het Nationaal Cyber Security Centrum ziet een duidelijke toename van verdachte, deels met AI uitgevoerde cyberaanvallen op de financiële sector; NIBC sloot woensdag het inloggen opnieuw af, Ayvens Bank is via de website weer bereikbaar."
+      ]
+    },
     {
       "date": "2026-12-30",
       "intro": "Een hacker heeft de code van twee nieuwe AI-modellen van Google gestolen, vanaf vandaag gelden de Europese regels tegen ontbossing voor grote en middelgrote bedrijven, en morgen is de eerste jaarwisseling met het vuurwerkverbod, met veel wind.",
@@ -2375,235 +2574,6 @@
           {
             "name": "Meinberg",
             "url": "https://www.meinbergglobal.com/english/info/dcf77.htm"
-          }
-        ]
-      },
-      "brief": []
-    },
-    {
-      "date": "2026-12-17",
-      "intro": "Boodschappen werden in Nederland flink harder duurder dan in de buurlanden, ING verwacht dat huizenprijzen in 2027 nauwelijks nog stijgen, en vanmiddag om 14:15 maakt de ECB haar rentebesluit bekend.",
-      "today": [
-        {
-          "time": "14:15",
-          "text": "De Europese Centrale Bank maakt haar laatste rentebesluit van het jaar bekend; alle 73 economen in een Reuters-peiling rekenen op een verhoging van de depositorente van 2,50 naar 2,75 procent.",
-          "source": {
-            "name": "Raisin",
-            "url": "https://www.raisin.com/nl-nl/nieuws/ecb-renteverwachting-17-december-2026/"
-          }
-        },
-        {
-          "time": "Hele dag",
-          "text": "Fortnite: vandaag begint Winterfest 2026 (met de update v44.10), dat duurt tot 8 januari.",
-          "source": {
-            "name": "Beebom",
-            "url": "https://beebom.com/fortnite-winterfest-2026-start-date/"
-          }
-        }
-      ],
-      "week": [
-        {
-          "when": "Vr 18 dec",
-          "text": "Verlichte tractoroptocht door Stede Broec, Enkhuizen en Drechterland.",
-          "source": {
-            "name": "OnsWestfriesland",
-            "url": "https://onswestfriesland.nl/2026/nieuws_enkhuizen/verlichte-tractoroptocht-op-18-december-door-stede-broec-enkhuizen-en-drechterland/"
-          }
-        },
-        {
-          "when": "Za 19 dec",
-          "text": "Wintermarkt aan de Middend in Bovenkarspel; de gemeente Stede Broec heeft de vergunning ervoor verleend.",
-          "source": {
-            "name": "OnsWestfriesland",
-            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/evenementenvergunning-verleend-voor-wintermarkt-aan-de-middend-in-bovenkarspel-op-19-december-2026/"
-          }
-        },
-        {
-          "when": "Ma 21 dec",
-          "text": "De kortste dag van het jaar: de zon staat in Nederland maar zo'n 7 tot 8 uur boven de horizon. Daarna worden de dagen weer langer.",
-          "source": {
-            "name": "Rodi Media",
-            "url": "https://www.rodi.nl/zaanstad/nieuws/362192/wanneer-is-de-kortste-dag-"
-          }
-        }
-      ],
-      "items": [
-        {
-          "topic": "Wereld",
-          "title": "EU en India tekenen groot handelsakkoord",
-          "text": "De Europese Unie en India hebben woensdag in Brussel een vrijhandelsakkoord ondertekend. De onderhandelingen begonnen al in 2007. Samen tellen de EU en India bijna 2 miljard inwoners en zijn ze goed voor ongeveer een kwart van de wereldeconomie; onderling handelen ze nu al voor ruim 180 miljard euro per jaar.\n\nVolgens de Europese Commissie verdwijnen of dalen 90 procent van de invoerheffingen, wat Europese exporteurs zo'n 4 miljard euro per jaar scheelt. India verlaagt bijvoorbeeld de heffing op Europese auto's van tot 110 procent naar 10 procent (voor maximaal 250.000 auto's per jaar) en op wijn van 150 naar 20 à 30 procent. De EU schrapt de heffing op ongeveer 93 procent van wat India hierheen verkoopt; gevoelige landbouwproducten zoals rundvlees, suiker en rijst blijven beschermd. Het Europees Parlement moet nog instemmen en India moet het akkoord zelf goedkeuren. De afspraken kunnen in 2027 ingaan.",
-          "why": "Voor bedrijven die naar India exporteren of daar inkopen, worden zaken doen met dat land straks goedkoper en makkelijker.",
-          "img": {
-            "commons": "File:Jawaharlal Nehru Trust Port.jpg"
-          },
-          "wiki": "Jawaharlal_Nehru_Port",
-          "sources": [
-            {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
-            },
-            {
-              "name": "Europese Commissie",
-              "url": "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en"
-            }
-          ]
-        },
-        {
-          "topic": "Economie & geld",
-          "title": "Boodschappen hier veel harder duurder geworden dan in buurlanden",
-          "text": "Boodschappen werden in Nederland tussen 2021 en 2025 bijna 34 procent duurder. Dat is flink meer dan in Duitsland (24,6 procent), België (bijna 24 procent) en Frankrijk (ruim 19 procent). Dat blijkt uit onderzoek van toezichthouder ACM naar de prijzen van zo'n 200.000 producten, inclusief btw en kortingen. Frisdrank steeg met 46 procent het hardst, gevolgd door snoep, snacks en ijs (38 procent) en zuivel en eieren (38 procent). Gemiddeld zijn boodschappen hier nu 10 procent duurder dan in Duitsland en 2 procent duurder dan in Frankrijk, maar 8 procent goedkoper dan in België.\n\nVolgens de ACM komt de stijging vooral door hogere belastingen en hogere loon- en energiekosten, niet door grotere winsten van supermarkten. Bij A-merken werkt de concurrentie wel slechter: daar stegen de marges van supermarkten, terwijl die op huismerken daalden. Ook lijken fabrikanten supermarkten te belemmeren om goedkoper in het buitenland in te kopen. De ACM wil dat supermarkten bij aanbiedingen duidelijker de prijs per stuk na korting tonen, en begint twee vervolgonderzoeken.",
-          "why": "Wie wil besparen, kan het beste naar huismerken kijken: een A-merk in de aanbieding is volgens de ACM soms nog duurder dan een huismerk zonder korting.",
-          "img": {
-            "commons": "File:Price comparisons of supermarkets, Hillegersberg, Rotterdam (2023).jpg"
-          },
-          "wiki": "Supermarket",
-          "sources": [
-            {
-              "name": "ACM",
-              "url": "https://www.acm.nl/nl/node/28855"
-            },
-            {
-              "name": "Nieuws.nl (ANP)",
-              "url": "https://nieuws.nl/economie/supermarktprijzen-in-nederland-sterker-gestegen-dan-in-buurlanden"
-            },
-            {
-              "name": "Nieuwe Oogst",
-              "url": "https://www.nieuweoogst.nl/nieuws/2026/12/16/supermarktprijzen-stijgen-hier-harder-dan-in-buurlanden"
-            }
-          ]
-        },
-        {
-          "topic": "Economie & geld",
-          "title": "ING: huizenprijzen stijgen in 2027 nauwelijks nog",
-          "text": "De woningmarkt wordt volgend jaar iets minder krap. ING verwacht dat een koophuis eind 2027 gemiddeld maar zo'n 1 procent meer kost dan eind 2026, en dat er 4 procent minder bestaande woningen worden verkocht: ongeveer 233.000. Een belangrijke reden is de vergrijzing. In 2025 kwamen al zo'n 60.000 koopwoningen vrij doordat 65-plussers naar een huurhuis verhuisden of overleden, en het aantal vrijgekomen huizen van 75-plussers steeg tussen 2019 en 2025 met 40 procent. Daarnaast worden er meer nieuwbouwwoningen opgeleverd, waarna kopers hun oude huis te koop zetten. Beleggers verkopen dit jaar naar schatting zo'n 35.000 voormalige huurhuizen; volgend jaar worden dat er minder.\n\nTegelijk kunnen huishoudens in 2027 bij een gelijk inkomen ongeveer 2 procent meer lenen, door loonstijgingen en ruimere leennormen van het Nibud. Dat houdt de prijzen overeind. Hoge prijzen, de gestegen hypotheekrente en onrust in de wereld maken kopers wel voorzichtiger.",
-          "why": "Wie in 2027 een huis wil kopen, krijgt waarschijnlijk wat meer keuze, maar moet niet op een prijsdaling rekenen; voor jullie eigen woning betekent het een vrijwel gelijkblijvende waarde.",
-          "img": {
-            "commons": "File:Tuinstraat 45-53, Alkmaar.JPG"
-          },
-          "wiki": "Terraced_house",
-          "sources": [
-            {
-              "name": "InFinance",
-              "url": "https://infinance.nl/artikel/huizenprijzen-vrijwel-stabiel-in-2027-woningverkopen-dalen/"
-            },
-            {
-              "name": "Vastgoedjournaal",
-              "url": "https://vastgoedjournaal.nl/news/75392/ing-huizenprijzen-in-2027-vrijwel-stabiel-woningmarkt-minder-krap"
-            },
-            {
-              "name": "NL Times",
-              "url": "https://nltimes.nl/2026/12/16/dutch-housing-market-cool-next-year-housing-stock-increases-ing"
-            }
-          ]
-        },
-        {
-          "topic": "Tech & AI",
-          "title": "OpenAI zegt ook het vermoeden van Beal te hebben bewezen",
-          "text": "Een nog niet uitgebracht AI-model van OpenAI heeft volgens het bedrijf het vermoeden van Beal bewezen: een getallenprobleem dat de Amerikaanse bankier en amateurwiskundige Andrew Beal in 1993 opstelde. Het gaat over sommen van machten van hele getallen, zoals A³ + B⁴ = C⁵. Volgens het vermoeden hebben A, B en C bij zo'n oplossing altijd een gemeenschappelijke deler. Klopt het bewijs, dan volgt daaruit ook de beroemde laatste stelling van Fermat. Op een bewijs staat een prijs van 1 miljoen dollar van de American Mathematical Society, maar die gaat pas naar een bewijs dat door vakgenoten is beoordeeld en gepubliceerd.\n\nMIT-wiskundige Andrew Sutherland liet de computerversie van het bewijs nakijken door het programma Lean, dat elke redeneerstap controleert: die doorstond alle tests. Die versie gebruikt volgens OpenAI wel een andere redenering dan het artikel, en of ze precies bewijst wat het artikel beweert, is daarmee nog niet zeker. Het is de zoveelste grote wiskundeclaim van AI-bedrijven in korte tijd, na onder meer het abc-vermoeden en de Riemann-hypothese.",
-          "why": "AI wordt in hoog tempo beter in echt nieuw denkwerk, niet alleen in teksten en code.",
-          "img": {
-            "commons": "File:Pioneer Building, San Francisco (2019) -1.jpg"
-          },
-          "wiki": "OpenAI",
-          "sources": [
-            {
-              "name": "CP24 (AFP)",
-              "url": "https://www.cp24.com/news/world/2026/12/16/openai-says-it-has-solved-another-million-dollar-math-problem/"
-            },
-            {
-              "name": "The AI Rankings",
-              "url": "https://theairankings.com/daily/2026-12-16/"
-            },
-            {
-              "name": "Notebookcheck",
-              "url": "https://notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html"
-            }
-          ]
-        }
-      ],
-      "history": {
-        "year": 1903,
-        "title": "De gebroeders Wright vliegen 12 seconden",
-        "text": "Op 17 december 1903 om 10:35 uur vloog bij Kill Devil Hills, vlak bij Kitty Hawk in North Carolina, voor het eerst een bestuurbaar vliegtuig met motor en piloot op eigen kracht. Orville Wright stuurde, zijn broer Wilbur rende ernaast. De vlucht duurde 12 seconden en ging 37 meter ver, op hooguit 3 meter hoogte. Er stond een harde tegenwind van zo'n 43 kilometer per uur: door de lucht ging het toestel 55 km/u, over de grond maar 11 km/u. Vijf omstanders zagen het gebeuren.\n\nDe broers, fietsenmakers uit Dayton (Ohio), vlogen die ochtend om de beurt. De vierde vlucht, met Wilbur aan het roer, duurde 59 seconden en haalde 260 meter. Daarna greep een windvlaag het toestel, dat over de kop sloeg en zo beschadigd raakte dat het nooit meer vloog. De Flyer had een spanwijdte van ruim 12 meter. De motor van 12 pk en 82 kilo was in zes weken gebouwd door hun monteur Charlie Taylor, naar schetsen in plaats van bouwtekeningen.\n\nHun bekendste concurrent, Samuel Langley van het Smithsonian, had ruim 50.000 dollar overheidsgeld gekregen. Zijn Aerodrome werd in oktober en op 8 december 1903 vanaf een woonboot gelanceerd en stortte beide keren in de rivier de Potomac. Negen dagen na die tweede mislukking vlogen de Wrights, met een veel kleiner budget.",
-        "now": "Orville restaureerde het wrak; het hing tot 1948 in het Science Museum in Londen en staat sindsdien in het Smithsonian in Washington. Elk vliegtuig wordt nog altijd bestuurd langs dezelfde drie assen die de Wrights uitwerkten: omhoog en omlaag, kantelen en draaien.",
-        "fact": "Om de mannen van het nabije reddingsstation te waarschuwen dat ze gingen vliegen, lieten de broers een laken wapperen; een van die mannen, John Daniels, maakte de beroemde foto.",
-        "place": {
-          "name": "Kill Devil Hills, Verenigde Staten",
-          "lat": 36.014,
-          "lon": -75.668,
-          "span": 0.5
-        },
-        "img": {
-          "commons": "File:First flight2.jpg"
-        },
-        "wiki": "Wright_Flyer",
-        "sources": [
-          {
-            "name": "National Park Service",
-            "url": "https://www.nps.gov/articles/firstflight.htm"
-          },
-          {
-            "name": "NASA",
-            "url": "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/"
-          },
-          {
-            "name": "Wright Brothers Aeroplane Company (motor)",
-            "url": "https://wright-brothers.org/Information_Desk/Just_the_Facts/Engines_&_Props/1903_Engine.htm"
-          },
-          {
-            "name": "National Museum of the US Air Force (Langley)",
-            "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197544/the-aerodrome-samuel-pierpont-langley/"
-          }
-        ]
-      },
-      "business": {
-        "title": "Albert Heijn begon een prijzenoorlog die alleen hij kon volhouden",
-        "who": "Albert Heijn en de supermarktoorlog van 2003 · prijzen en concurreren op prijs",
-        "text": "Op 20 oktober 2003 verlaagde Albert Heijn de prijs van 1.000 producten blijvend met zo'n 10 procent. De marktleider had een duur imago: maar 9 procent van de klanten zag AH als goedkoop. C1000, Super de Boer, Dirk en Plus moesten wel volgen. In negen rondes werden bijna 6.000 AH-producten goedkoper, de prijzen van levensmiddelen daalden zo'n 5 procent en supermarkten liepen samen naar schatting 1,7 miljard euro per jaar mis.\n\nAlbert Heijn was het grootst en bleef volgens het jaarverslag van moederbedrijf Ahold winstgevend. Het marktaandeel steeg van 26,7 naar 28,1 procent en het aandeel klanten dat AH goedkoop vond van 9 naar 29 procent. Kleinere ketens kwamen klem te zitten: Laurus verkocht in 2006 Edah en Konmar, en in 2009 nam Jumbo het overgebleven Super de Boer over voor 552 miljoen euro. Deze week concludeerde de ACM dat Albert Heijn nog altijd marktleider is, met een groeiend aandeel.",
-        "lesson": "Een prijzenoorlog win je alleen als je hem langer kunt volhouden dan je concurrent. Ben je kleiner, ga dan niet mee omlaag, maar concurreer op iets anders dan de laagste prijs.",
-        "img": {
-          "commons": "File:Albert Heijn België Lier 01.JPG"
-        },
-        "wiki": "Albert_Heijn",
-        "sources": [
-          {
-            "name": "ESB (Erasmus Food Management Institute, 2005)",
-            "url": "https://esb.nu/prijsoorlog-en-prijsbeleving/"
-          },
-          {
-            "name": "Allesupermarkten",
-            "url": "https://www.allesupermarkten.com/informatie/de-supermarktoorlog/"
-          },
-          {
-            "name": "Wikipedia (Super de Boer)",
-            "url": "https://en.wikipedia.org/wiki/Super_de_Boer"
-          },
-          {
-            "name": "Nieuwe Oogst (ACM-onderzoek)",
-            "url": "https://www.nieuweoogst.nl/nieuws/2026/12/16/supermarktprijzen-stijgen-hier-harder-dan-in-buurlanden"
-          }
-        ]
-      },
-      "howto": {
-        "title": "Waarom krijg je in de winter vaker een schok van een deurklink?",
-        "text": "Als twee materialen langs elkaar wrijven, bijvoorbeeld je schoenzolen over vloerbedekking of een trui over je haar, springen er piepkleine elektrische deeltjes (elektronen) van het ene materiaal naar het andere. Je lichaam raakt zo elektrisch geladen. Normaal lekt die lading ongemerkt weg via een dun laagje vocht dat in vochtige lucht op alles ligt. In de winter lukt dat veel slechter: koude buitenlucht bevat weinig water, en als je die binnen opwarmt, kan de luchtvochtigheid zakken tot onder de 10 procent.\n\nDan bouwt de lading zich op tot duizenden volt. Op een vinylvloer is bij 20 procent luchtvochtigheid zo'n 12.000 volt gemeten, bij 80 procent maar 250 volt. Op vloerbedekking kan het oplopen tot 20.000 volt of meer. Raak je iets van metaal aan, dan springt de lading in één keer over als vonkje. Pas boven ongeveer 3.000 volt voel je dat.\n\nGevaarlijk is het niet. De spanning is hoog, maar de stroom duurt minder dan een miljoenste seconde en de hoeveelheid energie is heel klein. Het prikt alleen in de zenuwen van je huid.",
-        "short": "Droge winterlucht laat de lading die je door wrijving opbouwt niet weglekken, dus springt die met een vonkje over zodra je metaal aanraakt.",
-        "img": {
-          "commons": "File:Balloons (static electricity).png"
-        },
-        "wiki": "Static_electricity",
-        "sources": [
-          {
-            "name": "McGill Office for Science and Society",
-            "url": "https://www.mcgill.ca/oss/article/environment-general-science/how-can-i-stop-getting-static-shocks"
-          },
-          {
-            "name": "Biology Insights",
-            "url": "https://biologyinsights.com/how-many-volts-is-a-static-shock/"
-          },
-          {
-            "name": "Live Science",
-            "url": "https://livescience.com/4077-shocking-truth-static-electricity.html"
           }
         ]
       },
