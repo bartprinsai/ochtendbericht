@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8">
-<title>Fitnessquiz</title>
+<title>Quizduel</title>
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
@@ -38,11 +38,12 @@ header{padding-bottom:0}.top{display:flex;justify-content:space-between;align-it
 .opts .good{background:var(--blue);color:#fff!important;border-color:var(--blue)}.opts .off{border-style:dashed}
 .opts span+span{flex:none;text-align:right}
 .why{background:var(--paper);padding:14px;border-radius:10px}.big{font-size:54px}.huge{font-size:120px;text-align:center}
+.ok{background:var(--blue);color:#fff;font-weight:600;font-size:20px}.why{overflow-wrap:anywhere}#list p{overflow-wrap:anywhere}
 .stop{background:var(--ink);color:#fff;padding:12px 14px;border-radius:10px}
 #list{display:grid;gap:10px;margin:0;padding:0;list-style:none}#list li{background:var(--paper);border-radius:10px;padding:14px}#list b{display:block}
 .link{border:0;background:none;text-decoration:underline;text-align:center}
 </style>
-<header><div class="top"><h1>Fitnessquiz</h1><span class="num" id="kg">20 kg</span></div>
+<header><div class="top"><h1>Quizduel</h1><span class="num" id="kg">20 kg</span></div>
 <div class="rig" aria-hidden="true"><div class="bar"></div><div class="collar"></div><div id="plates"></div></div></header>
 <main><p id="who" hidden></p><p class="stop" id="pause" role="status" hidden></p>
 <div id="clock" hidden><div id="track"><div id="fill"></div></div><span class="num" id="sec"></span></div>
@@ -52,42 +53,46 @@ header{padding-bottom:0}.top{display:flex;justify-content:space-between;align-it
 <script>{
 // Bart's telefoon leidt het spel (vraag, timer, stand). Anne's telefoon volgt en stuurt haar antwoord.
 // Beide sturen elke seconde hun hele stand, dus een gemist bericht herstelt zichzelf.
-// Via de openbare berichtenservers gaan alleen de letters B en A, vraagnummers en antwoorden.
-const SERVERS=["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt"],TOPIC="bp-fitquiz-7k2vq9x4mz/v2";
-const QT=20000,ST=10000,N=15,GONE=4500;
+// Via de openbare berichtenservers gaan alleen de letters B en A, vraagnummers, ingetypte antwoorden en tijden.
+const SERVERS=["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt"],TOPIC="bp-fitquiz-7k2vq9x4mz/v3";
+const QT=30000,ST=10000,N=15,GONE=4500;
+// [vraag, [juiste antwoorden, het eerste wordt getoond], uitleg]
 const Q=[
-
-["Welke drie oefeningen vormen een powerliftingwedstrijd?",["Squat, bench press en deadlift","Squat, overhead press en deadlift","Snatch, clean en jerk","Bench press, pull-up en squat"],0,"De snatch en de clean & jerk horen bij olympisch gewichtheffen."],
-["Wat gebeurt er meestal met je rusthartslag als je conditie beter wordt?",["Die stijgt","Die blijft altijd gelijk","Die daalt","Die wordt onregelmatig"],2,"Je hart pompt per slag meer bloed rond en hoeft in rust dus minder vaak te slaan."],
-["Hoe zwaar is een standaard olympische herenstang?",["15 kg","20 kg","25 kg","10 kg"],1,"De damesstang weegt 15 kg en is ook iets dunner."],
-["Hoeveel kilocalorieën levert 1 gram eiwit ongeveer?",["2","7","9","4"],3,"Koolhydraten leveren ook ongeveer 4 kcal per gram, alcohol 7 en vet 9."],
-["Wat is progressive overload?",["Elke training tot falen gaan","De belasting stap voor stap verhogen","Steeds korter rusten tot je niet meer kunt","Elke week nieuwe oefeningen kiezen"],1,"Dat kan met meer gewicht, maar ook met meer herhalingen of sets."],
-["Wat is de grootste spier van je bovenarm?",["Biceps","Brachialis","Triceps","Deltoideus"],2,"De triceps maakt grofweg twee derde van de spiermassa van je bovenarm uit. De deltoideus is je schouderspier."],
-["Waardoor ontstaat spierpijn een dag of twee na het trainen vooral?",["Melkzuur dat in de spier blijft zitten","Te weinig water drinken","Te kort rekken vooraf","Kleine spierschade en de reactie daarop"],3,"Melkzuur is meestal binnen ongeveer een uur na je training alweer opgeruimd."],
-["Hoeveel matig intensief bewegen per week raadt de WHO volwassenen minimaal aan?",["150 minuten","60 minuten","300 minuten","420 minuten"],0,"De richtlijn is 150 tot 300 minuten, plus minstens twee dagen spierversterkende oefeningen."],
-["Wat gebeurt er in de excentrische fase van een oefening?",["De spier ontspant volledig","De spier wordt korter onder spanning","De spier wordt langer onder spanning","De spier houdt dezelfde lengte"],2,"Denk aan het laten zakken van de stang bij een bench press."],
-["Hoe helpt creatine bij krachttraining?",["Het verhoogt je hartslag","Het helpt spieren sneller ATP aan te maken","Het verbrandt direct vet","Het blokkeert vermoeidheid in je hersenen"],1,"Creatine vergroot je voorraad fosfocreatine, waarmee je bij korte, zware inspanning snel ATP herstelt."],
-["Je doet een set op RPE 8. Hoeveel herhalingen had je nog ongeveer gekund?",["0","1","4","2"],3,"RPE 10 is alles gegeven. Elk punt lager is ongeveer één herhaling over."],
-["Wat meet je VO₂max?",["Hoeveel zuurstof je maximaal kunt opnemen","Hoeveel lucht er in je longen past","Je hoogste hartslag","Hoe snel je herstelt na een sprint"],0,"Je longinhoud is iets anders. Bij VO₂max tellen ook je hart, bloed en spieren mee."],
-["Je tilt 100 kg voor 10 herhalingen. Wat is je geschatte 1RM volgens de Epley-formule?",["Ongeveer 115 kg","Ongeveer 125 kg","Ongeveer 133 kg","Ongeveer 150 kg"],2,"Epley: gewicht × (1 + herhalingen ÷ 30). Dus 100 × 1,33. Bij veel herhalingen is de schatting minder nauwkeurig."],
-["Welke spier hoort niet bij de rotator cuff?",["Supraspinatus","Teres major","Infraspinatus","Subscapularis"],1,"De vierde is de teres minor. De teres major ligt er vlak onder, maar hoort er niet bij."],
-["Waarom kun je in je eerste weken krachttraining snel sterker worden zonder veel spiergroei?",["Je botten worden zwaarder","Je pezen worden korter","Je krijgt er veel spiervezels bij","Je zenuwstelsel stuurt je spieren beter aan"],3,"Je leert de beweging en activeert meer spiervezels tegelijk. Zichtbare spiergroei komt later."],
-["Wat is de grootste spier van je lichaam?",["Quadriceps","Latissimus dorsi","Gluteus maximus","Borstspier"],2,"Je grote bilspier strekt je heup, bijvoorbeeld bij squats, deadlifts en traplopen."],
-["Wat is een superset?",["Twee oefeningen direct achter elkaar","Een set met je maximale gewicht","Een set van meer dan 20 herhalingen","De laatste set van je training"],0,"Je rust pas na de tweede oefening. Dat scheelt vooral tijd."],
-["Wat is je 1RM?",["Je gewicht na één maand trainen","Het gewicht dat je precies één keer kunt tillen","Je rusttijd in minuten","Je eerste opwarmset"],1,"RM staat voor repetition maximum, oftewel herhalingsmaximum."],
-["Hoeveel kilocalorieën levert 1 gram vet ongeveer?",["4","7","12","9"],3,"Dat is ruim twee keer zoveel als eiwit of koolhydraten, die ongeveer 4 kcal per gram leveren."],
-["Welke oefening traint vooral je hamstrings?",["Leg extension","Romanian deadlift","Calf raise","Lateral raise"],1,"Je hamstrings worden onder spanning lang gemaakt terwijl je heup naar achteren gaat."],
-["Waar staat AMRAP voor?",["As many reps as possible","A maximum rest and pause","All muscles rest after press","Add more resistance after pause"],0,"Zoveel mogelijk herhalingen dus. In crossfit staat de R vaak voor rounds."],
-["Wat is een deload?",["De stang snel laten zakken","Schijven van de stang halen in een set","Een bewust lichtere trainingsperiode","Een training zonder opwarming"],2,"Je verlaagt tijdelijk gewicht of volume om te herstellen. Gewicht afhalen binnen een set heet een dropset."],
-["Welke oefening is isometrisch?",["Push-up","Kettlebell swing","Lunge","Plank"],3,"Bij een isometrische oefening levert de spier kracht zonder van lengte te veranderen."],
-["Hoeveel koppen heeft de quadriceps volgens de klassieke indeling?",["2","4","3","5"],1,"De naam zegt het al: quadriceps betekent vierkoppig."],
-["Waar zit je soleus?",["In je kuit","In je onderrug","In je schouder","In je onderarm"],0,"De soleus ligt onder de gastrocnemius en werkt extra hard bij kuitoefeningen met gebogen knie."],
-["Wat is je belangrijkste brandstof bij intensieve inspanning?",["Vetten","Eiwitten","Koolhydraten","Vitamines"],2,"Koolhydraten leveren sneller energie dan vet. In rust gebruik je verhoudingsgewijs meer vet."],
-["Hoe houdt cafeïne je alert?",["Het levert direct energie","Het verhoogt je bloedsuiker sterk","Het vult je glycogeen aan","Het blokkeert de werking van adenosine"],3,"Adenosine maakt je slaperig. Cafeïne bezet de plekken waar die stof aankoppelt."],
-["Welke spiervezels gebruik je vooral extra bij explosieve of zware inspanning?",["Type I","Type II","Type III","Gladde spiervezels"],1,"Type II-vezels leveren veel kracht, maar raken sneller vermoeid dan type I-vezels."],
-["Hoe lang is een standaard olympische herenstang?",["1,80 meter","2,01 meter","2,20 meter","2,50 meter"],2,"De damesstang is 2,01 meter."],
-["Wat doet je latissimus dorsi vooral?",["Je bovenarm naar je lichaam trekken","Je elleboog strekken","Je schouders optrekken","Je arm boven je hoofd heffen"],0,"Daarom voel je hem bij pull-ups en roeioefeningen."]];
-const OLD=15; // de eerste 15 vragen zaten in de eerste versie en komen pas aan bod als de nieuwe op zijn
+["Wat is de hoofdstad van Australië?",["Canberra"],"Niet Sydney of Melbourne: Canberra is speciaal als hoofdstad gebouwd."],
+["Hoeveel planeten telt ons zonnestelsel?",["8","acht"],"Pluto geldt sinds 2006 als dwergplaneet."],
+["Wie schilderde De Nachtwacht?",["Rembrandt van Rijn","Rembrandt","van Rijn"],"Het schilderij uit 1642 hangt in het Rijksmuseum."],
+["Welk metaal heeft het symbool Au?",["Goud","gold"],"Au komt van het Latijnse aurum."],
+["In welk jaar viel de Berlijnse Muur?",["1989"],"Dat was op 9 november. De muur stond er sinds 1961."],
+["Wat is de grootste oceaan ter wereld?",["Stille Oceaan","Grote Oceaan","Stille Zuidzee","Pacific","Pacifische Oceaan"],"Ook wel de Grote Oceaan. Hij beslaat ongeveer een derde van het aardoppervlak."],
+["Hoeveel provincies heeft Nederland?",["12","twaalf"],"Flevoland is de jongste, sinds 1986."],
+["Wat is de hoogste berg ter wereld, gemeten vanaf zeeniveau?",["Mount Everest","Everest"],"De top ligt op ruim 8.848 meter."],
+["Wie zette als eerste mens voet op de maan?",["Neil Armstrong","Armstrong"],"Dat was in juli 1969. Buzz Aldrin volgde kort daarna."],
+["Welk orgaan maakt insuline aan?",["Alvleesklier","pancreas"],"Insuline helpt glucose uit je bloed in je cellen te krijgen."],
+["Wat is de hoofdstad van Canada?",["Ottawa"],"Niet Toronto, dat is wel de grootste stad."],
+["Welke planeet staat het dichtst bij de zon?",["Mercurius","Mercury"],"Toch is Venus heter, door haar dichte atmosfeer."],
+["In welk land ligt Machu Picchu?",["Peru"],"De Incastad ligt op ongeveer 2.400 meter hoogte in de Andes."],
+["Hoeveel snaren heeft een gewone viool?",["4","vier"],"Ze zijn gestemd op G, D, A en E."],
+["Welk gas nemen planten op voor fotosynthese?",["CO2","koolstofdioxide","kooldioxide","koolzuurgas","carbon dioxide"],"Oftewel koolstofdioxide. Ze geven er zuurstof voor terug."],
+["Wie schreef Romeo en Julia?",["William Shakespeare","Shakespeare"],"Hij schreef het stuk rond 1595."],
+["Wat is het grootste dier op aarde?",["Blauwe vinvis","blauwe walvis","blue whale"],"Hij kan rond de 30 meter lang worden."],
+["Wat is de langste rivier van Europa?",["Wolga","Volga"],"De Wolga is ongeveer 3.500 kilometer lang. De Donau is tweede."],
+["In welk jaar zonk de Titanic?",["1912"],"Het schip zonk in april, op zijn eerste reis."],
+["Hoeveel tanden en kiezen heeft een volledig volwassen gebit, inclusief verstandskiezen?",["32","tweeendertig"],"Een melkgebit telt er 20."],
+["Wat is de munteenheid van Japan?",["Yen","Japanse yen"],"Het woord betekent rond."],
+["In welke stad staat de Sagrada Família?",["Barcelona"],"De kerk is ontworpen door Gaudí. De bouw begon in 1882."],
+["Wat is de hoofdstad van Turkije?",["Ankara"],"Niet Istanbul, dat is wel de grootste stad."],
+["Wat is het grootste Nederlandse Waddeneiland?",["Texel"],"Texel hoort bij Noord-Holland."],
+["Wie bedacht de relativiteitstheorie?",["Albert Einstein","Einstein"],"De Nobelprijs kreeg hij voor iets anders: het foto-elektrisch effect."],
+["Hoeveel minuten duurt een voetbalwedstrijd voor volwassenen, zonder extra tijd?",["90","negentig"],"Twee helften van 45 minuten."],
+["Van welk land is Reykjavik de hoofdstad?",["IJsland","Iceland"],"Het is de noordelijkste hoofdstad van een onafhankelijk land."],
+["Wat is het hardste mineraal dat in de natuur voorkomt?",["Diamant","diamond"],"Diamant heeft een 10 op de hardheidsschaal van Mohs."],
+["Hoeveel graden zijn de drie hoeken van een driehoek samen?",["180","honderdtachtig"],"Dat geldt voor elke driehoek op een plat vlak."],
+["Welke taal spreken de meeste mensen in Brazilië?",["Portugees","Portuguese"],"Brazilië was een Portugese kolonie."]];
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/₂/g,"2").replace(/[^a-z0-9]+/g," ").replace(/\b(de|het|een|the)\b/g," ").trim().replace(/ +/g," ");
+function lev(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=c}return p[b.length]}
+function check(q,s){const a=norm(s);if(!a)return false;const w=a.split(" ");
+ return Q[q][1].some(x=>{const b=norm(x),f=a.replace(/ /g,""),g=b.replace(/ /g,"");if(f===g||w.length<5&&` ${a} `.includes(` ${b} `))return true;
+  const d=/\d/.test(g)||g.length<5?0:g.length<9?1:2;return d>0&&!/\d/.test(f)&&(lev(f,g)<=d||w.length<5&&w.some(y=>lev(y,g)<=d))})}
 const NAME={B:"Bart",A:"Anne"},$=i=>document.getElementById(i),now=()=>performance.now();
 const C=[["#d3202f",138],["#123fc4",138],["#fffdf5",112],["#14130f",92],["#8b8d92",74]];
 const mem=(s,k,v)=>{try{if(v===undefined)return JSON.parse(s().getItem(k));v===null?s().removeItem(k):s().setItem(k,JSON.stringify(v))}catch(e){return null}};
@@ -98,14 +103,15 @@ let me=null,id=mem(ses,"fq-id")||rnd(),born=0,S=null,got=0,seen=-1e9,lastN={},re
 mem(ses,"fq-id",id);
 const other=()=>me==="B"?"A":"B",key=()=>S?S.g+S.ph:"",here=()=>now()-seen<GONE;
 const left=()=>!S?0:me==="B"?S.left:here()?S.left-(now()-got):S.left;
-const right=(r,i)=>S.ans[r][i]?.[0]===Q[S.qs[i]][2];
+const right=(r,i)=>!!S.ans[r][i]&&check(S.qs[i],S.ans[r][i][0]);
 const shown=()=>S.ph==="end"?N:S.ph==="show"?S.i+1:S.ph==="q"?S.i:0;
 const pts=r=>{let n=0;for(let i=0;i<shown();i++)n+=right(r,i);return n};
 const time=r=>{let n=0;for(let i=0;i<N;i++)if(right(r,i))n+=S.ans[r][i][1];return n};
 const int=(x,a,b)=>Number.isInteger(x)&&x>=a&&x<=b;
+const okText=x=>typeof x==="string"&&x.length<=60;
 function okState(s){if(!s||typeof s.g!=="string"||!["lobby","count","q","show","end"].includes(s.ph)||!int(s.i,0,N-1)||typeof s.left!=="number"||!Array.isArray(s.qs))return false;
  if(s.ph!=="lobby"&&s.qs.length!==N||!s.qs.every(x=>int(x,0,Q.length-1)))return false;
- for(const r of"BA"){if(!s.ans?.[r])return false;for(const a of Object.values(s.ans[r]))if(!Array.isArray(a)||!int(a[0],0,3)||!int(a[1],0,QT))return false}return true}
+ for(const r of"BA"){if(!s.ans?.[r])return false;for(const a of Object.values(s.ans[r]))if(!Array.isArray(a)||!okText(a[0])||!int(a[1],0,QT))return false}return true}
 function send(){lastSend=now();const m={r:me,id,n:Date.now(),up:Math.round(now()-born),rd:ready};
  if(me==="B")m.S={...S,left:Math.round(S.left)};else if(S)m.a={g:S.g,i:S.i,v:S.ans.A[S.i]||null};
  const t=JSON.stringify(m);for(const l of links)if(l.connected)l.publish(TOPIC,t)}
@@ -114,13 +120,13 @@ function hear(raw){let m;try{m=JSON.parse(raw)}catch(e){return}
  if(m.r===me){if(m.up>now()-born)out(NAME[me]+" is al ingelogd op een andere telefoon.");return}
  if(m.n<=(lastN[m.id]||0))return;lastN[m.id]=m.n;
  if(me==="A"){if(!okState(m.S))return;const mine=S&&S.g===m.S.g?S.ans.A:{};S=m.S;S.ans.A={...S.ans.A,...mine};got=now()}
- else if(m.a&&m.a.g===S.g&&m.a.i===S.i&&S.ph==="q"&&Array.isArray(m.a.v)&&int(m.a.v[0],0,3)&&int(m.a.v[1],0,QT))S.ans.A[S.i]??=m.a.v;
+ else if(m.a&&m.a.g===S.g&&m.a.i===S.i&&S.ph==="q"&&Array.isArray(m.a.v)&&okText(m.a.v[0])&&int(m.a.v[1],0,QT))S.ans.A[S.i]??=m.a.v;
  seen=now();otherReady=typeof m.rd==="string"?m.rd:"";if(me==="B")step(0);draw()}
 function to(ph,l){S.ph=ph;S.left=l;send()}
-function pick(){const used=mem(loc,"fq-used")||[...Array(OLD).keys()],all=[...Q.keys()],mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+function pick(){const used=mem(loc,"fq-used3")||[],all=[...Q.keys()],mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
  let free=all.filter(x=>!used.includes(x)),out=mix(free).slice(0,N),u=[...used,...out];
  if(out.length<N){out=out.concat(mix(all.filter(x=>!out.includes(x))).slice(0,N-out.length));u=out}
- if(u.length>=Q.length)u=out;mem(loc,"fq-used",u);return out}
+ if(u.length>=Q.length)u=out;mem(loc,"fq-used3",u);return out}
 function step(dt){if(me!=="B"||!here())return;
  if(S.ph==="lobby"||S.ph==="end"){if(ready===key()&&otherReady===key()){S=fresh();S.qs=pick();to("count",3000)}return}
  S.left-=dt;
@@ -135,14 +141,19 @@ function bar(){const n=S&&me?pts(me):0,p=$("plates");$("kg").textContent=20+n*10
 function clock(){const run=me&&S&&(S.ph==="q"||S.ph==="show");$("clock").hidden=!run;if(!run)return;
  const l=Math.max(0,left()),m=S.ph==="q"?QT:ST;$("fill").style.transform=`scaleX(${Math.min(1,l/m)})`;$("sec").textContent=Math.ceil(l/1000)}
 function awake(){try{navigator.wakeLock?.request("screen").catch(()=>{})}catch(e){}}
+const inp=el("input");inp.id="answer";inp.maxLength=60;inp.autocomplete="off";inp.spellcheck=false;inp.enterKeyHint="send";inp.placeholder="Typ je antwoord";inp.setAttribute("aria-label","Jouw antwoord");let forQ="";
+inp.setAttribute("autocorrect","off");
+function give(auto){const x=inp.value.trim(),l=left();if(!S||S.ph!=="q"||S.ans[me][S.i]||forQ!==S.g+S.i||!x||!here()||!auto&&l<=0)return;S.ans[me][S.i]=[x,Math.min(QT,Math.max(0,Math.round(QT-l)))];send();step(0);draw()}
+inp.onkeydown=e=>{if(e.key==="Enter"&&!e.isComposing)give()};
 function readyBtn(txt){const on=ready===key();const b=btn(on?`Wachten op ${NAME[other()]}`:txt,()=>{ready=key();awake();send();step(0);draw()},"go");b.disabled=on||!here();return b}
-function draw(){clock();const on=links.some(l=>l.connected),h=here(),o=me&&NAME[other()];
+function draw(){clock();if(S?.ph==="q"&&me&&left()<=0&&left()>-800&&forQ===S.g+S.i&&inp.value.trim()&&!S.ans[me][S.i]&&here()){give(true);return}
+ document.querySelector(".rig").hidden=S?.ph==="q";const on=links.some(l=>l.connected),h=here(),o=me&&NAME[other()];
  const playing=S&&["count","q","show"].includes(S.ph),cnt=S?.ph==="count"?Math.max(1,Math.ceil(left()/1000)):0;
  $("pause").hidden=!(me&&playing&&(!h||!on));$("pause").textContent=on?`${o} is even weg. De quiz staat stil en gaat vanzelf verder.`:"Geen verbinding. Ik probeer het opnieuw.";
- const late=S?.ph==="q"&&left()<=0,k=JSON.stringify([me,on,h,S&&[S.g,S.ph,S.i,S.ans],ready,otherReady,cnt,late,note]);if(k===sig)return;sig=k;
+ const late=S?.ph==="q"&&left()<=0,k=JSON.stringify([me,on,h,S&&[S.g,S.ph,S.i,S.ph==="q"?S.ans[me]:S.ans],ready,otherReady,cnt,late,note]);if(k===sig)return;sig=k;
  bar();const v=[];$("quit").hidden=!me;$("who").hidden=!(me&&S&&S.ph!=="lobby"&&S.ph!=="count"&&S.ph!=="end");
  if(!$("who").hidden)$("who").textContent=`Vraag ${S.i+1} van ${N}. Bart ${pts("B")} goed, Anne ${pts("A")} goed`;
- if(!me){if(note)v.push(el("p",note,"stop"));v.push(el("h2","Wie laadt de zwaarste stang?"),el("p","Log allebei in op je eigen telefoon. Jullie krijgen tegelijk 15 vragen, met 20 seconden per vraag. Elk goed antwoord legt 10 kg op je stang."));
+ if(!me){if(note)v.push(el("p",note,"stop"));v.push(el("h2","Wie laadt de zwaarste stang?"),el("p","Log allebei in op je eigen telefoon. Jullie krijgen tegelijk 15 algemene vragen, met 30 seconden per vraag. Je typt je antwoord zelf in; kleine typefouten zijn niet erg. Elk goed antwoord legt 10 kg op je stang."));
   const d=el("div",null,"two");for(const r of"BA")d.append(btn(NAME[r],()=>{awake();login(r)}));v.push(d)}
  else if(!S||S.ph==="lobby"){v.push(el("h2",h?"Jullie zijn er allebei":`Wachten op ${o}`));const d=el("div",null,"two");
   for(const r of"BA"){const p=el("div",null,"pl"),x=r===me?on:h,rd=(r===me?ready:otherReady)===key()&&key()&&x;p.append(el("b",NAME[r]),el("span",rd?"✓ klaar":x?"✓ ingelogd":r===me?"verbinden…":"nog niet ingelogd"));d.append(p)}
@@ -152,13 +163,13 @@ function draw(){clock();const on=links.some(l=>l.connected),h=here(),o=me&&NAME[
   v.push(el("h2",w===null?"Gelijkspel":w?"Jij wint!":`${o} wint`,"big"),el("p",`${NAME[me]}: ${a} goed, stang van ${20+a*10} kg. ${o}: ${b} goed, stang van ${20+b*10} kg.`));
   if(a===b&&w!==null)v.push(el("p",`Evenveel goed, dus de snelste wint: ${NAME[me]} ${(ta/1000).toFixed(1).replace(".",",")} s, ${o} ${(tb/1000).toFixed(1).replace(".",",")} s over de goede antwoorden.`));
   v.push(readyBtn("Nog een ronde"));const u=el("ul");u.id="list";
-  S.qs.forEach((q,i)=>{const li=el("li");li.append(el("b",Q[q][0]));for(const r of"BA"){const x=S.ans[r][i];li.append(el("p",`${right(r,i)?"✓":"✗"} ${NAME[r]}: ${x?Q[q][1][x[0]]:"geen antwoord"}`))}
-   if(!right("B",i)&&!right("A",i))li.append(el("p","Juist: "+Q[q][1][Q[q][2]]));u.append(li)});v.push(u)}
- else{const[q,opt,c,why]=Q[S.qs[S.i]],show=S.ph==="show",mine=S.ans[me][S.i],d=el("div",null,"opts"),i=S.i;v.push(el("h2",q));
-  opt.forEach((t,x)=>{const b=btn(null,()=>{const l=left();if(S.ph!=="q"||S.i!==i||S.ans[me][i]||l<=0||!here())return;S.ans[me][i]=[x,Math.min(QT,Math.max(0,Math.round(QT-l)))];send();step(0);draw()});b.append(el("span",t));
-   b.disabled=show||!!mine||late||!h;if(!show&&mine?.[0]===x){b.className="pick";b.append(el("span","jouw keuze"))}
-   if(show){const w=[..."BA"].filter(r=>S.ans[r][i]?.[0]===x).map(r=>NAME[r]).join(" en ");b.className=x===c?"good":w?"off":"";b.append(el("span",(x===c?"✓ ":w?"✗ ":"")+w))}d.append(b)});
-  v.push(d);if(show)v.push(el("p",(right(me,i)?"Goed! ":mine?"Helaas. ":"Tijd is om. ")+why,"why"));else if(mine)v.push(el("p",`Je antwoord staat vast. Wachten op ${o} of de timer.`))}
+  S.qs.forEach((q,i)=>{const li=el("li");li.append(el("b",Q[q][0]));for(const r of"BA"){const x=S.ans[r][i];li.append(el("p",`${right(r,i)?"✓":"✗"} ${NAME[r]}: ${x?x[0]:"geen antwoord"}`))}
+   if(!right("B",i)&&!right("A",i))li.append(el("p","Juist: "+Q[q][1][0]));u.append(li)});v.push(u)}
+ else{const[q,good,why]=Q[S.qs[S.i]],mine=S.ans[me][S.i],k2=S.g+S.i;v.push(el("h2",q));
+  if(S.ph==="q"){if(mine)v.push(el("p","Jouw antwoord: "+mine[0],"why"),el("p",`Je antwoord staat vast. Wachten op ${o} of de timer.`));
+   else if(late)v.push(el("p","Tijd is om."));
+   else{if(forQ!==k2){forQ=k2;inp.value=""}v.push(inp,btn("Antwoord geven",()=>give(),"go"));setTimeout(()=>inp.isConnected&&inp.focus({preventScroll:true}))}}
+  else{v.push(el("p","Juist: "+good[0],"why ok"));for(const r of[me,other()]){const x=S.ans[r][S.i];v.push(el("p",`${right(r,S.i)?"✓":"✗"} ${NAME[r]}: ${x?x[0]:"geen antwoord"}`,"why"))}v.push(el("p",why))}}
  $("view").replaceChildren(...v)}
 function login(r){note="";me=r;born=now();seen=-1e9;ready=otherReady="";mem(ses,"fq-me",r);
  S=r==="B"?(s=>okState(s)?s:fresh())(mem(ses,"fq-S")):null;
