@@ -48,13 +48,13 @@ header{padding-bottom:0}.top{display:flex;justify-content:space-between;align-it
 <main><p id="who" hidden></p><p class="stop" id="pause" role="status" hidden></p>
 <div id="clock" hidden><div id="track"><div id="fill"></div></div><span class="num" id="sec"></span></div>
 <div id="view" style="display:grid;gap:14px"></div>
-<button class="link" id="quit" hidden>Uitloggen</button><p style="text-align:center;font-size:14px">Versie 4</p></main>
+<button class="link" id="quit" hidden>Uitloggen</button><p style="text-align:center;font-size:14px">Versie 5</p></main>
 <script src="https://cdn.jsdelivr.net/npm/mqtt@5.10.1/dist/mqtt.min.js"></script>
 <script>{
 // Bart's telefoon leidt het spel (vraag, timer, stand). Anne's telefoon volgt en stuurt haar antwoord.
 // Beide sturen elke seconde hun hele stand, dus een gemist bericht herstelt zichzelf.
 // Via de openbare berichtenservers gaan alleen de letters B en A, vraagnummers, ingetypte antwoorden en tijden.
-const SERVERS=["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt"],TOPIC="bp-fitquiz-7k2vq9x4mz/v4";
+const SERVERS=["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt"],TOPIC="bp-fitquiz-7k2vq9x4mz/v5";
 const QT=30000,ST=10000,N=15,GONE=4500;
 // [vraag, [juiste antwoorden, het eerste wordt getoond], uitleg]
 const Q=[
@@ -162,8 +162,23 @@ const Q=[
 ["Wie ontdekte penicilline?", ["Alexander Fleming", "Fleming"], "In 1928, doordat er schimmel in een kweekschaaltje groeide."],
 ["Op welk eiland werd Napoleon geboren?", ["Corsica", "Korsika"], "In Ajaccio, in 1769. Hij stierf op Sint-Helena."],
 ["Wie was de eerste keizer van Rome?", ["Augustus", "Octavianus", "Octavius"], "Niet Julius Caesar, die was nooit keizer."],
-["Wat is de grootste maan van Saturnus?", ["Titan"], "Titan is groter dan de planeet Mercurius."]];
-const HARD=90; // vraag 90 t/m 104: moeilijke ronde, komt eerst en in vaste volgorde
+["Wat is de grootste maan van Saturnus?", ["Titan"], "Titan is groter dan de planeet Mercurius."],
+["Wat is de hoofdstad van Bhutan?", ["Thimphu", "Thimpu", "Timphu"], "Het is een van de weinige hoofdsteden zonder verkeerslichten."],
+["In welk jaar was de Slag bij Hastings?", ["1066"], "Willem de Veroveraar versloeg er koning Harold van Engeland."],
+["Welk element heeft het symbool Sn?", ["Tin"], "Sn komt van het Latijnse stannum."],
+["Hoe heet de diepste trog in de oceaan?", ["Marianentrog", "Marianatrog", "Marianen", "Mariana trench", "Challengerdiep"], "Het diepste punt ligt op bijna 11 kilometer."],
+["Wie schilderde De schreeuw?", ["Edvard Munch", "Munch"], "De Noor maakte er meerdere versies van, de eerste in 1893."],
+["In welk jaar was de Slag bij Waterloo?", ["1815"], "Op 18 juni verloor Napoleon er definitief."],
+["Wat is de hoofdstad van Nieuw-Zeeland?", ["Wellington"], "Niet Auckland, dat is wel de grootste stad."],
+["Welk land heeft de meeste eilanden ter wereld?", ["Zweden", "Sweden"], "Ruim 200.000, waarvan de meeste onbewoond zijn."],
+["Wie schreef De goddelijke komedie?", ["Dante Alighieri", "Dante", "Alighieri"], "Hij schreef het begin veertiende eeuw."],
+["In welk orgaan zit het glasachtig lichaam?", ["Oog", "ogen", "eye"], "Het is de heldere gel die je oogbol vult."],
+["Hoeveel is 2 tot de macht 10?", ["1024"], "Daarom telt een kilobyte vaak 1.024 bytes."],
+["Wie ontwikkelde het eerste vaccin tegen pokken?", ["Edward Jenner", "Jenner"], "In 1796, met behulp van koepokken."],
+["Op welk eiland ligt de vulkaan Etna?", ["Sicilië", "Sicily", "Sicilia"], "Het is een van de actiefste vulkanen van Europa."],
+["Wie was de laatste tsaar van Rusland?", ["Nicolaas II", "Nicolaas de Tweede", "Nicolaas", "Nikolaas", "Nicholas", "Nikolaj"], "Hij trad af in 1917."],
+["Wat is de grootste maan van ons zonnestelsel?", ["Ganymedes", "Ganymede"], "Hij draait om Jupiter en is groter dan Mercurius."]];
+const HARD=[105,90]; // moeilijke rondes van 15: de nieuwste eerst, in vaste volgorde
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/₂/g,"2").replace(/[^a-z0-9]+/g," ").replace(/\b(de|het|een|the)\b/g," ").trim().replace(/ +/g," ");
 function lev(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=c}return p[b.length]}
 function check(q,s){const a=norm(s);if(!a)return false;const w=a.split(" ");
@@ -204,8 +219,8 @@ function to(ph,l){S.ph=ph;S.left=l;send()}
 // Gespeelde vragen, oudste eerst. Beide telefoons houden dit bij; de eerste 30 vragen zijn op 1 januari al gespeeld.
 let seenQ=(()=>{const x=mem(loc,"fq-seen");return Array.isArray(x)&&x.every(y=>int(y,0,Q.length-1))?x:[...Array(30).keys()]})(),seenO=[];
 function note15(qs){seenQ=[...seenQ.filter(x=>!qs.includes(x)),...qs];mem(loc,"fq-seen",seenQ)}
-function pick(){const mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),hard=[...Array(N).keys()].map(x=>HARD+x),hist=[...seenO.filter(x=>!seenQ.includes(x)),...seenQ];
- if(!hard.some(x=>hist.includes(x)))return hard;
+function pick(){const mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),hards=HARD.map(h=>[...Array(N).keys()].map(x=>h+x)),hist=[...seenO.filter(x=>!seenQ.includes(x)),...seenQ];
+ const hard=hards.find(h=>!h.some(x=>hist.includes(x)));if(hard)return hard;
  const out=[...mix([...Q.keys()].filter(x=>!hist.includes(x))),...hist].slice(0,N);return mix(out)}
 function step(dt){if(me!=="B"||!here())return;
  if(S.ph==="lobby"||S.ph==="end"){if(ready===key()&&otherReady===key()){S=fresh();S.qs=pick();note15(S.qs);to("count",3000)}return}
@@ -261,6 +276,6 @@ $("quit").onclick=()=>out();
 setInterval(()=>{const t=now(),dt=Math.min(1200,t-lastTick);lastTick=t;if(me){step(dt);if(t-lastSend>1000){send();if(me==="B")mem(ses,"fq-S",S)}}draw()},150);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&me)awake()});
 // Oude versie uit de cache? Dan zelf de nieuwste ophalen.
-const VERSIE="4";fetch("versie.txt?"+Date.now(),{cache:"no-store"}).then(x=>x.ok?x.text():"").then(x=>{x=x.trim();if(/^\d+$/.test(x)&&+x>+VERSIE&&!location.search.includes("v="+x))location.replace("?v="+x)}).catch(()=>{});
+const VERSIE="5";fetch("versie.txt?"+Date.now(),{cache:"no-store"}).then(x=>x.ok?x.text():"").then(x=>{x=x.trim();if(/^\d+$/.test(x)&&+x>+VERSIE&&!location.search.includes("v="+x))location.replace("?v="+x)}).catch(()=>{});
 const was=mem(ses,"fq-me");if(NAME[was])login(was);else draw();
 }</script></body></html>
