@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8">
 <title>Fitnessquiz</title>
-<meta name="claude:search" content="Dutch fitness quiz for two people, each on their own phone. Fifteen multiple-choice questions with an explanation after each answer; every correct answer loads a plate on a barbell. At the end a copyable result code lets both players compare answers. Yellow and blue, bold condensed type. Also: trivia, gym quiz, duel.">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
@@ -28,38 +27,36 @@ header{padding-bottom:0}.top{display:flex;justify-content:space-between;align-it
 #plates{position:absolute;left:calc(12% + 16px);right:10px;top:0;height:150px;display:flex;align-items:center;gap:1px}
 #plates i{flex:0 0 calc(6.4% - 1px);border-radius:5px;box-shadow:inset -4px 0 #0003,inset 2px 0 #fff5;animation:on .3s ease-out}
 @keyframes on{from{transform:translateX(60px);opacity:0}}
+
+#who{font-weight:600}main{display:grid;gap:14px}h2{font-size:30px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.two button{text-align:center;font-size:20px}
+.pl{background:var(--paper);border-radius:10px;padding:14px}.pl b{display:block;font-size:20px}
+#clock{display:flex;align-items:center;gap:12px}#track{flex:1;height:16px;border:2px solid var(--ink);border-radius:9px;background:var(--paper);overflow:hidden}
+#fill{height:100%;width:100%;background:var(--ink);transform-origin:left}#sec{min-width:2ch;text-align:right;font-size:36px}
+.opts{display:grid;gap:10px}.opts button{display:flex;justify-content:space-between;gap:12px;width:100%}
+.opts button:disabled{cursor:default;color:var(--ink);opacity:1}.opts .pick{outline:4px solid var(--blue)}
+.opts .good{background:var(--blue);color:#fff!important;border-color:var(--blue)}.opts .off{border-style:dashed}
+.opts span+span{flex:none;text-align:right}
+.why{background:var(--paper);padding:14px;border-radius:10px}.big{font-size:54px}.huge{font-size:120px;text-align:center}
+.stop{background:var(--ink);color:#fff;padding:12px 14px;border-radius:10px}
+#list{display:grid;gap:10px;margin:0;padding:0;list-style:none}#list li{background:var(--paper);border-radius:10px;padding:14px}#list b{display:block}
+.link{border:0;background:none;text-decoration:underline;text-align:center}
 </style>
 <header><div class="top"><h1>Fitnessquiz</h1><span class="num" id="kg">20 kg</span></div>
 <div class="rig" aria-hidden="true"><div class="bar"></div><div class="collar"></div><div id="plates"></div></div></header>
-<style>
-main{display:grid;gap:16px}section{display:grid;gap:14px}h2{font-size:32px}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.two button{text-align:center;font-size:20px}
-#opts{display:grid;gap:10px}#opts button{display:flex;justify-content:space-between;gap:12px;width:100%}
-#opts button:disabled{cursor:default;color:var(--ink);opacity:1}
-#opts .good{background:var(--blue);color:#fff!important;border-color:var(--blue)}
-#opts .bad{border-style:dashed;text-decoration:line-through}
-#opts span+span{flex:none;text-decoration:none}
-.why{background:var(--paper);padding:16px;border-radius:10px}.big{font-size:64px}
-#list{display:grid;gap:10px;margin:0;padding:0;list-style:none}#list li{background:var(--paper);border-radius:10px;padding:14px}
-#list b{display:block;margin-bottom:4px}#list p{overflow-wrap:anywhere}
-.link{border:0;background:none;text-decoration:underline;text-align:center}
-</style>
-<main>
-<section id="start"><h2>Wie laadt de zwaarste stang?</h2>
-<p>15 vragen, van opwarmset tot topset. Elk goed antwoord legt 10 kg op je stang. Speel allebei op je eigen telefoon en vergelijk aan het eind.</p>
-<div class="two" id="names"><button>Bart</button><button>Anne</button></div></section>
-<section id="quiz" hidden><p id="pos"></p><h2 id="q" tabindex="-1"></h2><div id="opts"></div>
-<div id="after" hidden aria-live="polite"><p class="why" id="why"></p></div><button class="go" id="next" hidden>Volgende</button></section>
-<section id="end" hidden><h2 class="big" id="score"></h2><p id="verdict"></p>
-<button class="go" id="copy">Kopieer mijn uitslag</button>
-<textarea id="mine" rows="3" readonly aria-label="Jouw uitslag"></textarea>
-<label for="other"><b>Uitslag van de ander</b><br>Stuur je uitslag via WhatsApp en plak hier het bericht dat je terugkrijgt.</label>
-<textarea id="other" rows="3" placeholder="Plak het bericht hier"></textarea>
-<p id="err" role="status"></p><h2 id="duel"></h2><ul id="list"></ul>
-<button class="link" id="again">Opnieuw spelen</button></section>
-</main>
+<main><p id="who" hidden></p><p class="stop" id="pause" role="status" hidden></p>
+<div id="clock" hidden><div id="track"><div id="fill"></div></div><span class="num" id="sec"></span></div>
+<div id="view" style="display:grid;gap:14px"></div>
+<button class="link" id="quit" hidden>Uitloggen</button></main>
+<script src="https://cdn.jsdelivr.net/npm/mqtt@5.10.1/dist/mqtt.min.js"></script>
 <script>{
+// Bart's telefoon leidt het spel (vraag, timer, stand). Anne's telefoon volgt en stuurt haar antwoord.
+// Beide sturen elke seconde hun hele stand, dus een gemist bericht herstelt zichzelf.
+// Via de openbare berichtenservers gaan alleen de letters B en A, vraagnummers en antwoorden.
+const SERVERS=["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt"],TOPIC="bp-fitquiz-7k2vq9x4mz/v2";
+const QT=20000,ST=10000,N=15,GONE=4500;
 const Q=[
+
 ["Welke drie oefeningen vormen een powerliftingwedstrijd?",["Squat, bench press en deadlift","Squat, overhead press en deadlift","Snatch, clean en jerk","Bench press, pull-up en squat"],0,"De snatch en de clean & jerk horen bij olympisch gewichtheffen."],
 ["Wat gebeurt er meestal met je rusthartslag als je conditie beter wordt?",["Die stijgt","Die blijft altijd gelijk","Die daalt","Die wordt onregelmatig"],2,"Je hart pompt per slag meer bloed rond en hoeft in rust dus minder vaak te slaan."],
 ["Hoe zwaar is een standaard olympische herenstang?",["15 kg","20 kg","25 kg","10 kg"],1,"De damesstang weegt 15 kg en is ook iets dunner."],
@@ -74,45 +71,103 @@ const Q=[
 ["Wat meet je VO₂max?",["Hoeveel zuurstof je maximaal kunt opnemen","Hoeveel lucht er in je longen past","Je hoogste hartslag","Hoe snel je herstelt na een sprint"],0,"Je longinhoud is iets anders. Bij VO₂max tellen ook je hart, bloed en spieren mee."],
 ["Je tilt 100 kg voor 10 herhalingen. Wat is je geschatte 1RM volgens de Epley-formule?",["Ongeveer 115 kg","Ongeveer 125 kg","Ongeveer 133 kg","Ongeveer 150 kg"],2,"Epley: gewicht × (1 + herhalingen ÷ 30). Dus 100 × 1,33. Bij veel herhalingen is de schatting minder nauwkeurig."],
 ["Welke spier hoort niet bij de rotator cuff?",["Supraspinatus","Teres major","Infraspinatus","Subscapularis"],1,"De vierde is de teres minor. De teres major ligt er vlak onder, maar hoort er niet bij."],
-["Waarom kun je in je eerste weken krachttraining snel sterker worden zonder veel spiergroei?",["Je botten worden zwaarder","Je pezen worden korter","Je krijgt er veel spiervezels bij","Je zenuwstelsel stuurt je spieren beter aan"],3,"Je leert de beweging en activeert meer spiervezels tegelijk. Zichtbare spiergroei komt later."]];
-const $=i=>document.getElementById(i),N=Q.length,KEY="fitnessquiz1";
+["Waarom kun je in je eerste weken krachttraining snel sterker worden zonder veel spiergroei?",["Je botten worden zwaarder","Je pezen worden korter","Je krijgt er veel spiervezels bij","Je zenuwstelsel stuurt je spieren beter aan"],3,"Je leert de beweging en activeert meer spiervezels tegelijk. Zichtbare spiergroei komt later."],
+["Wat is de grootste spier van je lichaam?",["Quadriceps","Latissimus dorsi","Gluteus maximus","Borstspier"],2,"Je grote bilspier strekt je heup, bijvoorbeeld bij squats, deadlifts en traplopen."],
+["Wat is een superset?",["Twee oefeningen direct achter elkaar","Een set met je maximale gewicht","Een set van meer dan 20 herhalingen","De laatste set van je training"],0,"Je rust pas na de tweede oefening. Dat scheelt vooral tijd."],
+["Wat is je 1RM?",["Je gewicht na één maand trainen","Het gewicht dat je precies één keer kunt tillen","Je rusttijd in minuten","Je eerste opwarmset"],1,"RM staat voor repetition maximum, oftewel herhalingsmaximum."],
+["Hoeveel kilocalorieën levert 1 gram vet ongeveer?",["4","7","12","9"],3,"Dat is ruim twee keer zoveel als eiwit of koolhydraten, die ongeveer 4 kcal per gram leveren."],
+["Welke oefening traint vooral je hamstrings?",["Leg extension","Romanian deadlift","Calf raise","Lateral raise"],1,"Je hamstrings worden onder spanning lang gemaakt terwijl je heup naar achteren gaat."],
+["Waar staat AMRAP voor?",["As many reps as possible","A maximum rest and pause","All muscles rest after press","Add more resistance after pause"],0,"Zoveel mogelijk herhalingen dus. In crossfit staat de R vaak voor rounds."],
+["Wat is een deload?",["De stang snel laten zakken","Schijven van de stang halen in een set","Een bewust lichtere trainingsperiode","Een training zonder opwarming"],2,"Je verlaagt tijdelijk gewicht of volume om te herstellen. Gewicht afhalen binnen een set heet een dropset."],
+["Welke oefening is isometrisch?",["Push-up","Kettlebell swing","Lunge","Plank"],3,"Bij een isometrische oefening levert de spier kracht zonder van lengte te veranderen."],
+["Hoeveel koppen heeft de quadriceps volgens de klassieke indeling?",["2","4","3","5"],1,"De naam zegt het al: quadriceps betekent vierkoppig."],
+["Waar zit je soleus?",["In je kuit","In je onderrug","In je schouder","In je onderarm"],0,"De soleus ligt onder de gastrocnemius en werkt extra hard bij kuitoefeningen met gebogen knie."],
+["Wat is je belangrijkste brandstof bij intensieve inspanning?",["Vetten","Eiwitten","Koolhydraten","Vitamines"],2,"Koolhydraten leveren sneller energie dan vet. In rust gebruik je verhoudingsgewijs meer vet."],
+["Hoe houdt cafeïne je alert?",["Het levert direct energie","Het verhoogt je bloedsuiker sterk","Het vult je glycogeen aan","Het blokkeert de werking van adenosine"],3,"Adenosine maakt je slaperig. Cafeïne bezet de plekken waar die stof aankoppelt."],
+["Welke spiervezels gebruik je vooral extra bij explosieve of zware inspanning?",["Type I","Type II","Type III","Gladde spiervezels"],1,"Type II-vezels leveren veel kracht, maar raken sneller vermoeid dan type I-vezels."],
+["Hoe lang is een standaard olympische herenstang?",["1,80 meter","2,01 meter","2,20 meter","2,50 meter"],2,"De damesstang is 2,01 meter."],
+["Wat doet je latissimus dorsi vooral?",["Je bovenarm naar je lichaam trekken","Je elleboog strekken","Je schouders optrekken","Je arm boven je hoofd heffen"],0,"Daarom voel je hem bij pull-ups en roeioefeningen."]];
+const OLD=15; // de eerste 15 vragen zaten in de eerste versie en komen pas aan bod als de nieuwe op zijn
+const NAME={B:"Bart",A:"Anne"},$=i=>document.getElementById(i),now=()=>performance.now();
 const C=[["#d3202f",138],["#123fc4",138],["#fffdf5",112],["#14130f",92],["#8b8d92",74]];
-let s={name:"",a:[],seen:true,other:""};
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
-const pts=a=>a.reduce((n,x,i)=>n+(x===Q[i][2]),0);
-const el=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e};
-function bar(){const n=pts(s.a),p=$("plates");$("kg").textContent=20+n*10+" kg";
+const mem=(s,k,v)=>{try{if(v===undefined)return JSON.parse(s().getItem(k));v===null?s().removeItem(k):s().setItem(k,JSON.stringify(v))}catch(e){return null}};
+const ses=()=>sessionStorage,loc=()=>localStorage;
+const rnd=()=>Math.random().toString(36).slice(2,10);
+const fresh=()=>({g:rnd(),ph:"lobby",i:0,left:0,qs:[],ans:{B:{},A:{}}});
+let me=null,id=mem(ses,"fq-id")||rnd(),born=0,S=null,got=0,seen=-1e9,lastN={},ready="",otherReady="",links=[],sig="",note="",lastTick=now(),lastSend=0;
+mem(ses,"fq-id",id);
+const other=()=>me==="B"?"A":"B",key=()=>S?S.g+S.ph:"",here=()=>now()-seen<GONE;
+const left=()=>!S?0:me==="B"?S.left:here()?S.left-(now()-got):S.left;
+const right=(r,i)=>S.ans[r][i]?.[0]===Q[S.qs[i]][2];
+const shown=()=>S.ph==="end"?N:S.ph==="show"?S.i+1:S.ph==="q"?S.i:0;
+const pts=r=>{let n=0;for(let i=0;i<shown();i++)n+=right(r,i);return n};
+const time=r=>{let n=0;for(let i=0;i<N;i++)if(right(r,i))n+=S.ans[r][i][1];return n};
+const int=(x,a,b)=>Number.isInteger(x)&&x>=a&&x<=b;
+function okState(s){if(!s||typeof s.g!=="string"||!["lobby","count","q","show","end"].includes(s.ph)||!int(s.i,0,N-1)||typeof s.left!=="number"||!Array.isArray(s.qs))return false;
+ if(s.ph!=="lobby"&&s.qs.length!==N||!s.qs.every(x=>int(x,0,Q.length-1)))return false;
+ for(const r of"BA"){if(!s.ans?.[r])return false;for(const a of Object.values(s.ans[r]))if(!Array.isArray(a)||!int(a[0],0,3)||!int(a[1],0,QT))return false}return true}
+function send(){lastSend=now();const m={r:me,id,n:Date.now(),up:Math.round(now()-born),rd:ready};
+ if(me==="B")m.S={...S,left:Math.round(S.left)};else if(S)m.a={g:S.g,i:S.i,v:S.ans.A[S.i]||null};
+ const t=JSON.stringify(m);for(const l of links)if(l.connected)l.publish(TOPIC,t)}
+function hear(raw){let m;try{m=JSON.parse(raw)}catch(e){return}
+ if(!m||!me||!NAME[m.r]||typeof m.id!=="string"||m.id===id||!Number.isFinite(m.n))return;
+ if(m.r===me){if(m.up>now()-born)out(NAME[me]+" is al ingelogd op een andere telefoon.");return}
+ if(m.n<=(lastN[m.id]||0))return;lastN[m.id]=m.n;
+ if(me==="A"){if(!okState(m.S))return;const mine=S&&S.g===m.S.g?S.ans.A:{};S=m.S;S.ans.A={...S.ans.A,...mine};got=now()}
+ else if(m.a&&m.a.g===S.g&&m.a.i===S.i&&S.ph==="q"&&Array.isArray(m.a.v)&&int(m.a.v[0],0,3)&&int(m.a.v[1],0,QT))S.ans.A[S.i]??=m.a.v;
+ seen=now();otherReady=typeof m.rd==="string"?m.rd:"";if(me==="B")step(0);draw()}
+function to(ph,l){S.ph=ph;S.left=l;send()}
+function pick(){const used=mem(loc,"fq-used")||[...Array(OLD).keys()],all=[...Q.keys()],mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ let free=all.filter(x=>!used.includes(x)),out=mix(free).slice(0,N),u=[...used,...out];
+ if(out.length<N){out=out.concat(mix(all.filter(x=>!out.includes(x))).slice(0,N-out.length));u=out}
+ if(u.length>=Q.length)u=out;mem(loc,"fq-used",u);return out}
+function step(dt){if(me!=="B"||!here())return;
+ if(S.ph==="lobby"||S.ph==="end"){if(ready===key()&&otherReady===key()){S=fresh();S.qs=pick();to("count",3000)}return}
+ S.left-=dt;
+ if(S.ph==="count"){if(S.left<=0)to("q",QT)}
+ else if(S.ph==="q"){if(S.ans.B[S.i]&&S.ans.A[S.i]||S.left<-900)to("show",ST)}
+ else if(S.left<=0){if(S.i===N-1)to("end",0);else{S.i++;to("q",QT)}}}
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const btn=(x,f,c)=>{const b=el("button",x,c);b.onclick=f;return b};
+function bar(){const n=S&&me?pts(me):0,p=$("plates");$("kg").textContent=20+n*10+" kg";
  while(p.children.length>n)p.lastChild.remove();
- while(p.children.length<n){const c=C[Math.floor(p.children.length/3)],i=document.createElement("i");i.style.background=c[0];i.style.height=c[1]+"px";p.append(i)}}
-function draw(){const playing=s.name&&!(s.a.length===N&&s.seen);
- $("start").hidden=!!s.name;$("quiz").hidden=!playing;$("end").hidden=!s.name||playing;bar();
- if(playing)ask();else if(s.name)finish()}
-function ask(){const i=s.seen?s.a.length:s.a.length-1,[q,o,c,w]=Q[i],done=!s.seen;
- $("pos").textContent=`${s.name}, vraag ${i+1} van ${N}`;$("q").textContent=q;
- $("opts").replaceChildren(...o.map((t,k)=>{const b=document.createElement("button");b.append(el("span",t));b.disabled=done;
-  if(done&&k===c){b.className="good";b.append(el("span","✓ goed"))}else if(done&&k===s.a[i]){b.className="bad";b.append(el("span","✗ jouw keuze"))}
-  b.onclick=()=>{if(!s.seen)return;s.a.push(k);s.seen=false;save();draw();$("next").focus({preventScroll:true});$("next").scrollIntoView({block:"nearest"})};return b}));
- $("after").hidden=$("next").hidden=!done;$("why").textContent=done?(s.a[i]===c?"Goed! ":"Helaas. ")+w:"";
- $("next").textContent=i===N-1?"Bekijk je uitslag":"Volgende"}
-function finish(){const n=pts(s.a);$("score").textContent=`${n} van ${N} goed`;
- $("verdict").textContent=`${s.name}, jouw stang weegt ${20+n*10} kg. `+(n>12?"Dat is een PR.":n>8?"Nette werkset.":n>4?"De opwarming zit erop.":"Volgende keer een plaatje erbij.");
- $("mine").value=`Fitnessquiz: ${s.name} had ${n} van ${N} goed.\nCode: ${s.name}-${s.a.join("")}`;
- if($("other").value!==s.other)$("other").value=s.other;compare()}
-function compare(){const m=s.other.match(/(Bart|Anne)-([0-3]{15})(?!\d)/i);$("duel").textContent="";$("list").replaceChildren();
- $("err").textContent=s.other.trim()&&!m?"Ik vind geen code in dit bericht. Plak het hele bericht, met de regel die begint met Code.":"";
- if(!m)return;
- const nm=m[1][0].toUpperCase()+m[1].slice(1).toLowerCase();
- if(nm===s.name){$("err").textContent=`Dit is een uitslag van ${nm} zelf. Plak die van de ander.`;return}
- const b=[...m[2]].map(Number),x=pts(s.a),y=pts(b);
- $("duel").textContent=x===y?`Gelijkspel: allebei ${x} goed`:x>y?`${s.name} wint met ${x} tegen ${y}`:`${nm} wint met ${y} tegen ${x}`;
- $("list").replaceChildren(...Q.map(([q,o,c],i)=>{const li=document.createElement("li");li.append(el("b",q));
-  for(const[w,k]of[[s.name,s.a[i]],[nm,b[i]]])li.append(el("p",`${k===c?"✓":"✗"} ${w}: ${o[k]}`));
-  if(s.a[i]!==c&&b[i]!==c)li.append(el("p","Juist: "+o[c]));return li}))}
-for(const b of $("names").children)b.onclick=()=>{s={name:b.textContent,a:[],seen:true,other:""};save();draw()};
-$("next").onclick=()=>{s.seen=true;save();draw();scrollTo(0,0);if(!$("quiz").hidden)$("q").focus({preventScroll:true})};
-$("other").oninput=e=>{s.other=e.target.value;save();compare()};
-$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("mine").value);$("copy").textContent="Gekopieerd"}catch(e){$("mine").focus();$("mine").select();$("copy").textContent="Kopieer de tekst hieronder"}setTimeout(()=>$("copy").textContent="Kopieer mijn uitslag",2500)};
-$("again").onclick=()=>{s={name:"",a:[],seen:true,other:""};save();draw();scrollTo(0,0)};
-const boot=d=>{try{d=d&&d.a?d:JSON.parse(localStorage.getItem(KEY))}catch(e){d=null}if(d&&Array.isArray(d.a))s={...s,...d};draw()};
-const h=window.claude?.hot;h?.snapshot?.(()=>s);h?.ready?h.ready(boot):boot(h?.data);
+ while(p.children.length<n){const c=C[Math.floor(p.children.length/3)],i=el("i");i.style.background=c[0];i.style.height=c[1]+"px";p.append(i)}}
+function clock(){const run=me&&S&&(S.ph==="q"||S.ph==="show");$("clock").hidden=!run;if(!run)return;
+ const l=Math.max(0,left()),m=S.ph==="q"?QT:ST;$("fill").style.transform=`scaleX(${Math.min(1,l/m)})`;$("sec").textContent=Math.ceil(l/1000)}
+function awake(){try{navigator.wakeLock?.request("screen").catch(()=>{})}catch(e){}}
+function readyBtn(txt){const on=ready===key();const b=btn(on?`Wachten op ${NAME[other()]}`:txt,()=>{ready=key();awake();send();step(0);draw()},"go");b.disabled=on||!here();return b}
+function draw(){clock();const on=links.some(l=>l.connected),h=here(),o=me&&NAME[other()];
+ const playing=S&&["count","q","show"].includes(S.ph),cnt=S?.ph==="count"?Math.max(1,Math.ceil(left()/1000)):0;
+ $("pause").hidden=!(me&&playing&&(!h||!on));$("pause").textContent=on?`${o} is even weg. De quiz staat stil en gaat vanzelf verder.`:"Geen verbinding. Ik probeer het opnieuw.";
+ const late=S?.ph==="q"&&left()<=0,k=JSON.stringify([me,on,h,S&&[S.g,S.ph,S.i,S.ans],ready,otherReady,cnt,late,note]);if(k===sig)return;sig=k;
+ bar();const v=[];$("quit").hidden=!me;$("who").hidden=!(me&&S&&S.ph!=="lobby"&&S.ph!=="count"&&S.ph!=="end");
+ if(!$("who").hidden)$("who").textContent=`Vraag ${S.i+1} van ${N}. Bart ${pts("B")} goed, Anne ${pts("A")} goed`;
+ if(!me){if(note)v.push(el("p",note,"stop"));v.push(el("h2","Wie laadt de zwaarste stang?"),el("p","Log allebei in op je eigen telefoon. Jullie krijgen tegelijk 15 vragen, met 20 seconden per vraag. Elk goed antwoord legt 10 kg op je stang."));
+  const d=el("div",null,"two");for(const r of"BA")d.append(btn(NAME[r],()=>{awake();login(r)}));v.push(d)}
+ else if(!S||S.ph==="lobby"){v.push(el("h2",h?"Jullie zijn er allebei":`Wachten op ${o}`));const d=el("div",null,"two");
+  for(const r of"BA"){const p=el("div",null,"pl"),x=r===me?on:h,rd=(r===me?ready:otherReady)===key()&&key()&&x;p.append(el("b",NAME[r]),el("span",rd?"✓ klaar":x?"✓ ingelogd":r===me?"verbinden…":"nog niet ingelogd"));d.append(p)}
+  v.push(d,el("p",h?"De quiz begint zodra jullie allebei op start tikken.":`Laat ${o} deze pagina openen en op ${o} tikken.`),readyBtn("Start"))}
+ else if(S.ph==="count")v.push(el("h2","Maak je klaar"),el("p",cnt,"num huge"));
+ else if(S.ph==="end"){const a=pts(me),b=pts(other()),ta=time(me),tb=time(other()),w=a!==b?a>b:ta!==tb?ta<tb:null;
+  v.push(el("h2",w===null?"Gelijkspel":w?"Jij wint!":`${o} wint`,"big"),el("p",`${NAME[me]}: ${a} goed, stang van ${20+a*10} kg. ${o}: ${b} goed, stang van ${20+b*10} kg.`));
+  if(a===b&&w!==null)v.push(el("p",`Evenveel goed, dus de snelste wint: ${NAME[me]} ${(ta/1000).toFixed(1).replace(".",",")} s, ${o} ${(tb/1000).toFixed(1).replace(".",",")} s over de goede antwoorden.`));
+  v.push(readyBtn("Nog een ronde"));const u=el("ul");u.id="list";
+  S.qs.forEach((q,i)=>{const li=el("li");li.append(el("b",Q[q][0]));for(const r of"BA"){const x=S.ans[r][i];li.append(el("p",`${right(r,i)?"✓":"✗"} ${NAME[r]}: ${x?Q[q][1][x[0]]:"geen antwoord"}`))}
+   if(!right("B",i)&&!right("A",i))li.append(el("p","Juist: "+Q[q][1][Q[q][2]]));u.append(li)});v.push(u)}
+ else{const[q,opt,c,why]=Q[S.qs[S.i]],show=S.ph==="show",mine=S.ans[me][S.i],d=el("div",null,"opts"),i=S.i;v.push(el("h2",q));
+  opt.forEach((t,x)=>{const b=btn(null,()=>{const l=left();if(S.ph!=="q"||S.i!==i||S.ans[me][i]||l<=0||!here())return;S.ans[me][i]=[x,Math.min(QT,Math.max(0,Math.round(QT-l)))];send();step(0);draw()});b.append(el("span",t));
+   b.disabled=show||!!mine||late||!h;if(!show&&mine?.[0]===x){b.className="pick";b.append(el("span","jouw keuze"))}
+   if(show){const w=[..."BA"].filter(r=>S.ans[r][i]?.[0]===x).map(r=>NAME[r]).join(" en ");b.className=x===c?"good":w?"off":"";b.append(el("span",(x===c?"✓ ":w?"✗ ":"")+w))}d.append(b)});
+  v.push(d);if(show)v.push(el("p",(right(me,i)?"Goed! ":mine?"Helaas. ":"Tijd is om. ")+why,"why"));else if(mine)v.push(el("p",`Je antwoord staat vast. Wachten op ${o} of de timer.`))}
+ $("view").replaceChildren(...v)}
+function login(r){note="";me=r;born=now();seen=-1e9;ready=otherReady="";mem(ses,"fq-me",r);
+ S=r==="B"?(s=>okState(s)?s:fresh())(mem(ses,"fq-S")):null;
+ if(!window.mqtt){out("De verbinding kon niet laden. Ververs de pagina.");return}
+ links=SERVERS.map(u=>{const l=mqtt.connect(u,{clientId:"fq"+id+rnd(),reconnectPeriod:2000,connectTimeout:8000,clean:true});
+  l.on("connect",()=>{l.subscribe(TOPIC,()=>send());draw()});l.on("message",(t,m)=>hear(m.toString()));l.on("close",draw);l.on("error",()=>{});return l});draw()}
+function out(msg){for(const l of links)l.end(true);links=[];me=S=null;ready="";note=msg||"";mem(ses,"fq-me",null);mem(ses,"fq-S",null);draw()}
+$("quit").onclick=()=>out();
+setInterval(()=>{const t=now(),dt=Math.min(1200,t-lastTick);lastTick=t;if(me){step(dt);if(t-lastSend>1000){send();if(me==="B")mem(ses,"fq-S",S)}}draw()},150);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&me)awake()});
+const was=mem(ses,"fq-me");if(NAME[was])login(was);else draw();
 }</script></body></html>
