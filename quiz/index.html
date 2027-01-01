@@ -48,13 +48,13 @@ header{padding-bottom:0}.top{display:flex;justify-content:space-between;align-it
 <main><p id="who" hidden></p><p class="stop" id="pause" role="status" hidden></p>
 <div id="clock" hidden><div id="track"><div id="fill"></div></div><span class="num" id="sec"></span></div>
 <div id="view" style="display:grid;gap:14px"></div>
-<button class="link" id="quit" hidden>Uitloggen</button><p style="text-align:center;font-size:14px">Versie 5</p></main>
+<button class="link" id="quit" hidden>Uitloggen</button><p style="text-align:center;font-size:14px">Versie 6</p></main>
 <script src="https://cdn.jsdelivr.net/npm/mqtt@5.10.1/dist/mqtt.min.js"></script>
 <script>{
 // Bart's telefoon leidt het spel (vraag, timer, stand). Anne's telefoon volgt en stuurt haar antwoord.
 // Beide sturen elke seconde hun hele stand, dus een gemist bericht herstelt zichzelf.
 // Via de openbare berichtenservers gaan alleen de letters B en A, vraagnummers, ingetypte antwoorden en tijden.
-const SERVERS=["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt"],TOPIC="bp-fitquiz-7k2vq9x4mz/v5";
+const SERVERS=["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt"],TOPIC="bp-fitquiz-7k2vq9x4mz/v6";
 const QT=30000,ST=10000,N=15,GONE=4500;
 // [vraag, [juiste antwoorden, het eerste wordt getoond], uitleg]
 const Q=[
@@ -177,8 +177,23 @@ const Q=[
 ["Wie ontwikkelde het eerste vaccin tegen pokken?", ["Edward Jenner", "Jenner"], "In 1796, met behulp van koepokken."],
 ["Op welk eiland ligt de vulkaan Etna?", ["Sicilië", "Sicily", "Sicilia"], "Het is een van de actiefste vulkanen van Europa."],
 ["Wie was de laatste tsaar van Rusland?", ["Nicolaas II", "Nicolaas de Tweede", "Nicolaas", "Nikolaas", "Nicholas", "Nikolaj"], "Hij trad af in 1917."],
-["Wat is de grootste maan van ons zonnestelsel?", ["Ganymedes", "Ganymede"], "Hij draait om Jupiter en is groter dan Mercurius."]];
-const HARD=[105,90]; // moeilijke rondes van 15: de nieuwste eerst, in vaste volgorde
+["Wat is de grootste maan van ons zonnestelsel?", ["Ganymedes", "Ganymede"], "Hij draait om Jupiter en is groter dan Mercurius."],
+["Wat is de hoofdstad van Palau?", ["Ngerulmud"], "Met een paar honderd inwoners een van de kleinste hoofdsteden ter wereld."],
+["In welk jaar was de Slag bij Manzikert?", ["1071"], "De Seltsjoeken versloegen er de Byzantijnen."],
+["Wat is het atoomnummer van wolfraam?", ["74"], "Een wolfraamatoom heeft dus 74 protonen."],
+["Hoe heette het paard van Alexander de Grote?", ["Bucephalus", "Bucephalos", "Boukephalos", "Bukephalos"], "Alexander noemde zelfs een stad naar hem."],
+["Wat zijn de eerste zes decimalen van pi?", ["141592", "3141592"], "Dus 3,141592. Daarna komt 653589."],
+["Wie was de laatste keizer van het Byzantijnse Rijk?", ["Constantijn XI", "Constantijn", "Constantinus", "Constantine", "Konstantijn"], "Hij sneuvelde in 1453 bij de val van Constantinopel."],
+["Wat is de hoogste berg van Antarctica?", ["Mount Vinson", "Vinson", "Vinsonmassief"], "Hij is bijna 4.900 meter hoog."],
+["Wat was de echte achternaam van Molière?", ["Poquelin"], "Voluit heette hij Jean-Baptiste Poquelin."],
+["Wat is de Latijnse naam van de huismus?", ["Passer domesticus"], "Domesticus betekent: bij het huis horend."],
+["Welk element ontdekte Hennig Brand in 1669?", ["Fosfor", "phosphorus", "phosphor"], "Hij vond het door grote hoeveelheden urine in te koken."],
+["Wat is de wortel van 7921?", ["89"], "Want 89 keer 89 is 7921."],
+["Welk Afrikaans land heette tot 1975 Dahomey?", ["Benin"], "Niet te verwarren met Benin City, dat in Nigeria ligt."],
+["In welk jaar was de Slag bij Lepanto?", ["1571"], "Een van de laatste grote zeeslagen met galeien."],
+["Wat is de hoofdstad van Burkina Faso?", ["Ouagadougou", "Wagadugu", "Ouaga"], "Het land heette tot 1984 Opper-Volta."],
+["Wat is de grootste maan van Neptunus?", ["Triton"], "Hij draait tegen de draairichting van Neptunus in."]];
+const HARD=[120,105,90]; // moeilijke rondes van 15: de nieuwste eerst, in vaste volgorde
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/₂/g,"2").replace(/[^a-z0-9]+/g," ").replace(/\b(de|het|een|the)\b/g," ").trim().replace(/ +/g," ");
 function lev(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=c}return p[b.length]}
 function check(q,s){const a=norm(s);if(!a)return false;const w=a.split(" ");
@@ -276,6 +291,6 @@ $("quit").onclick=()=>out();
 setInterval(()=>{const t=now(),dt=Math.min(1200,t-lastTick);lastTick=t;if(me){step(dt);if(t-lastSend>1000){send();if(me==="B")mem(ses,"fq-S",S)}}draw()},150);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&me)awake()});
 // Oude versie uit de cache? Dan zelf de nieuwste ophalen.
-const VERSIE="5";fetch("versie.txt?"+Date.now(),{cache:"no-store"}).then(x=>x.ok?x.text():"").then(x=>{x=x.trim();if(/^\d+$/.test(x)&&+x>+VERSIE&&!location.search.includes("v="+x))location.replace("?v="+x)}).catch(()=>{});
+const VERSIE="6";fetch("versie.txt?"+Date.now(),{cache:"no-store"}).then(x=>x.ok?x.text():"").then(x=>{x=x.trim();if(/^\d+$/.test(x)&&+x>+VERSIE&&!location.search.includes("v="+x))location.replace("?v="+x)}).catch(()=>{});
 const was=mem(ses,"fq-me");if(NAME[was])login(was);else draw();
 }</script></body></html>
