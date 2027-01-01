@@ -1088,6 +1088,22 @@
       "titel": "Waarom bruist champagne?",
       "lezer": "Anne",
       "stem": 1
+    },
+    {
+      "dag": "2026-12-31",
+      "soort": "biz",
+      "rubriek": "Ondernemersles",
+      "titel": "Planet Fitness bouwde een sportschoolketen voor mensen die niet van sportscholen houden",
+      "lezer": "Anne",
+      "stem": 1
+    },
+    {
+      "dag": "2026-12-31",
+      "soort": "hoe",
+      "rubriek": "Hoe werkt het?",
+      "titel": "Waarom heb je na een feestje een kater?",
+      "lezer": "Anne",
+      "stem": -1
     }
   ]
 }
