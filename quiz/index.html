@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<title>Fitnessquiz</title>
+<meta name="claude:search" content="Dutch fitness quiz for two people, each on their own phone. Fifteen multiple-choice questions with an explanation after each answer; every correct answer loads a plate on a barbell. At the end a copyable result code lets both players compare answers. Yellow and blue, bold condensed type. Also: trivia, gym quiz, duel.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffd21f;--ink:#14130f;--blue:#123fc4;--paper:#fffdf5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;color-scheme:light;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}[hidden]{display:none!important}
+main,header{max-width:640px;margin:auto;padding:20px 16px}
+button,input,textarea{font:inherit;color:inherit;border-radius:10px}
+button{min-height:52px;padding:10px 18px;border:2px solid var(--ink);background:var(--paper);cursor:pointer;text-align:left;font-weight:600}
+button.go{background:var(--blue);border-color:var(--blue);color:#fff;text-align:center;width:100%}
+input,textarea{width:100%;border:2px solid var(--ink);background:var(--paper);padding:12px}
+:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding-bottom:0}.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.top h1{font-size:34px}.num{font-size:26px;white-space:nowrap}
+.rig{position:relative;height:150px;margin-top:8px;overflow:hidden}
+.bar{position:absolute;left:0;right:0;top:68px;height:14px;background:linear-gradient(#f4f4f1,#8b8d92);border-radius:0 7px 7px 0}
+.collar{position:absolute;left:12%;top:54px;width:14px;height:42px;background:linear-gradient(#d9dade,#6d7076);border-radius:3px}
+#plates{position:absolute;left:calc(12% + 16px);right:10px;top:0;height:150px;display:flex;align-items:center;gap:1px}
+#plates i{flex:0 0 calc(6.4% - 1px);border-radius:5px;box-shadow:inset -4px 0 #0003,inset 2px 0 #fff5;animation:on .3s ease-out}
+@keyframes on{from{transform:translateX(60px);opacity:0}}
+</style>
+<header><div class="top"><h1>Fitnessquiz</h1><span class="num" id="kg">20 kg</span></div>
+<div class="rig" aria-hidden="true"><div class="bar"></div><div class="collar"></div><div id="plates"></div></div></header>
+<style>
+main{display:grid;gap:16px}section{display:grid;gap:14px}h2{font-size:32px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.two button{text-align:center;font-size:20px}
+#opts{display:grid;gap:10px}#opts button{display:flex;justify-content:space-between;gap:12px;width:100%}
+#opts button:disabled{cursor:default;color:var(--ink);opacity:1}
+#opts .good{background:var(--blue);color:#fff!important;border-color:var(--blue)}
+#opts .bad{border-style:dashed;text-decoration:line-through}
+#opts span+span{flex:none;text-decoration:none}
+.why{background:var(--paper);padding:16px;border-radius:10px}.big{font-size:64px}
+#list{display:grid;gap:10px;margin:0;padding:0;list-style:none}#list li{background:var(--paper);border-radius:10px;padding:14px}
+#list b{display:block;margin-bottom:4px}#list p{overflow-wrap:anywhere}
+.link{border:0;background:none;text-decoration:underline;text-align:center}
+</style>
+<main>
+<section id="start"><h2>Wie laadt de zwaarste stang?</h2>
+<p>15 vragen, van opwarmset tot topset. Elk goed antwoord legt 10 kg op je stang. Speel allebei op je eigen telefoon en vergelijk aan het eind.</p>
+<div class="two" id="names"><button>Bart</button><button>Anne</button></div></section>
+<section id="quiz" hidden><p id="pos"></p><h2 id="q" tabindex="-1"></h2><div id="opts"></div>
+<div id="after" hidden aria-live="polite"><p class="why" id="why"></p></div><button class="go" id="next" hidden>Volgende</button></section>
+<section id="end" hidden><h2 class="big" id="score"></h2><p id="verdict"></p>
+<button class="go" id="copy">Kopieer mijn uitslag</button>
+<textarea id="mine" rows="3" readonly aria-label="Jouw uitslag"></textarea>
+<label for="other"><b>Uitslag van de ander</b><br>Stuur je uitslag via WhatsApp en plak hier het bericht dat je terugkrijgt.</label>
+<textarea id="other" rows="3" placeholder="Plak het bericht hier"></textarea>
+<p id="err" role="status"></p><h2 id="duel"></h2><ul id="list"></ul>
+<button class="link" id="again">Opnieuw spelen</button></section>
+</main>
+<script>{
+const Q=[
+["Welke drie oefeningen vormen een powerliftingwedstrijd?",["Squat, bench press en deadlift","Squat, overhead press en deadlift","Snatch, clean en jerk","Bench press, pull-up en squat"],0,"De snatch en de clean & jerk horen bij olympisch gewichtheffen."],
+["Wat gebeurt er meestal met je rusthartslag als je conditie beter wordt?",["Die stijgt","Die blijft altijd gelijk","Die daalt","Die wordt onregelmatig"],2,"Je hart pompt per slag meer bloed rond en hoeft in rust dus minder vaak te slaan."],
+["Hoe zwaar is een standaard olympische herenstang?",["15 kg","20 kg","25 kg","10 kg"],1,"De damesstang weegt 15 kg en is ook iets dunner."],
+["Hoeveel kilocalorieën levert 1 gram eiwit ongeveer?",["2","7","9","4"],3,"Koolhydraten leveren ook ongeveer 4 kcal per gram, alcohol 7 en vet 9."],
+["Wat is progressive overload?",["Elke training tot falen gaan","De belasting stap voor stap verhogen","Steeds korter rusten tot je niet meer kunt","Elke week nieuwe oefeningen kiezen"],1,"Dat kan met meer gewicht, maar ook met meer herhalingen of sets."],
+["Wat is de grootste spier van je bovenarm?",["Biceps","Brachialis","Triceps","Deltoideus"],2,"De triceps maakt grofweg twee derde van de spiermassa van je bovenarm uit. De deltoideus is je schouderspier."],
+["Waardoor ontstaat spierpijn een dag of twee na het trainen vooral?",["Melkzuur dat in de spier blijft zitten","Te weinig water drinken","Te kort rekken vooraf","Kleine spierschade en de reactie daarop"],3,"Melkzuur is meestal binnen ongeveer een uur na je training alweer opgeruimd."],
+["Hoeveel matig intensief bewegen per week raadt de WHO volwassenen minimaal aan?",["150 minuten","60 minuten","300 minuten","420 minuten"],0,"De richtlijn is 150 tot 300 minuten, plus minstens twee dagen spierversterkende oefeningen."],
+["Wat gebeurt er in de excentrische fase van een oefening?",["De spier ontspant volledig","De spier wordt korter onder spanning","De spier wordt langer onder spanning","De spier houdt dezelfde lengte"],2,"Denk aan het laten zakken van de stang bij een bench press."],
+["Hoe helpt creatine bij krachttraining?",["Het verhoogt je hartslag","Het helpt spieren sneller ATP aan te maken","Het verbrandt direct vet","Het blokkeert vermoeidheid in je hersenen"],1,"Creatine vergroot je voorraad fosfocreatine, waarmee je bij korte, zware inspanning snel ATP herstelt."],
+["Je doet een set op RPE 8. Hoeveel herhalingen had je nog ongeveer gekund?",["0","1","4","2"],3,"RPE 10 is alles gegeven. Elk punt lager is ongeveer één herhaling over."],
+["Wat meet je VO₂max?",["Hoeveel zuurstof je maximaal kunt opnemen","Hoeveel lucht er in je longen past","Je hoogste hartslag","Hoe snel je herstelt na een sprint"],0,"Je longinhoud is iets anders. Bij VO₂max tellen ook je hart, bloed en spieren mee."],
+["Je tilt 100 kg voor 10 herhalingen. Wat is je geschatte 1RM volgens de Epley-formule?",["Ongeveer 115 kg","Ongeveer 125 kg","Ongeveer 133 kg","Ongeveer 150 kg"],2,"Epley: gewicht × (1 + herhalingen ÷ 30). Dus 100 × 1,33. Bij veel herhalingen is de schatting minder nauwkeurig."],
+["Welke spier hoort niet bij de rotator cuff?",["Supraspinatus","Teres major","Infraspinatus","Subscapularis"],1,"De vierde is de teres minor. De teres major ligt er vlak onder, maar hoort er niet bij."],
+["Waarom kun je in je eerste weken krachttraining snel sterker worden zonder veel spiergroei?",["Je botten worden zwaarder","Je pezen worden korter","Je krijgt er veel spiervezels bij","Je zenuwstelsel stuurt je spieren beter aan"],3,"Je leert de beweging en activeert meer spiervezels tegelijk. Zichtbare spiergroei komt later."]];
+const $=i=>document.getElementById(i),N=Q.length,KEY="fitnessquiz1";
+const C=[["#d3202f",138],["#123fc4",138],["#fffdf5",112],["#14130f",92],["#8b8d92",74]];
+let s={name:"",a:[],seen:true,other:""};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+const pts=a=>a.reduce((n,x,i)=>n+(x===Q[i][2]),0);
+const el=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e};
+function bar(){const n=pts(s.a),p=$("plates");$("kg").textContent=20+n*10+" kg";
+ while(p.children.length>n)p.lastChild.remove();
+ while(p.children.length<n){const c=C[Math.floor(p.children.length/3)],i=document.createElement("i");i.style.background=c[0];i.style.height=c[1]+"px";p.append(i)}}
+function draw(){const playing=s.name&&!(s.a.length===N&&s.seen);
+ $("start").hidden=!!s.name;$("quiz").hidden=!playing;$("end").hidden=!s.name||playing;bar();
+ if(playing)ask();else if(s.name)finish()}
+function ask(){const i=s.seen?s.a.length:s.a.length-1,[q,o,c,w]=Q[i],done=!s.seen;
+ $("pos").textContent=`${s.name}, vraag ${i+1} van ${N}`;$("q").textContent=q;
+ $("opts").replaceChildren(...o.map((t,k)=>{const b=document.createElement("button");b.append(el("span",t));b.disabled=done;
+  if(done&&k===c){b.className="good";b.append(el("span","✓ goed"))}else if(done&&k===s.a[i]){b.className="bad";b.append(el("span","✗ jouw keuze"))}
+  b.onclick=()=>{if(!s.seen)return;s.a.push(k);s.seen=false;save();draw();$("next").focus({preventScroll:true});$("next").scrollIntoView({block:"nearest"})};return b}));
+ $("after").hidden=$("next").hidden=!done;$("why").textContent=done?(s.a[i]===c?"Goed! ":"Helaas. ")+w:"";
+ $("next").textContent=i===N-1?"Bekijk je uitslag":"Volgende"}
+function finish(){const n=pts(s.a);$("score").textContent=`${n} van ${N} goed`;
+ $("verdict").textContent=`${s.name}, jouw stang weegt ${20+n*10} kg. `+(n>12?"Dat is een PR.":n>8?"Nette werkset.":n>4?"De opwarming zit erop.":"Volgende keer een plaatje erbij.");
+ $("mine").value=`Fitnessquiz: ${s.name} had ${n} van ${N} goed.\nCode: ${s.name}-${s.a.join("")}`;
+ if($("other").value!==s.other)$("other").value=s.other;compare()}
+function compare(){const m=s.other.match(/(Bart|Anne)-([0-3]{15})(?!\d)/i);$("duel").textContent="";$("list").replaceChildren();
+ $("err").textContent=s.other.trim()&&!m?"Ik vind geen code in dit bericht. Plak het hele bericht, met de regel die begint met Code.":"";
+ if(!m)return;
+ const nm=m[1][0].toUpperCase()+m[1].slice(1).toLowerCase();
+ if(nm===s.name){$("err").textContent=`Dit is een uitslag van ${nm} zelf. Plak die van de ander.`;return}
+ const b=[...m[2]].map(Number),x=pts(s.a),y=pts(b);
+ $("duel").textContent=x===y?`Gelijkspel: allebei ${x} goed`:x>y?`${s.name} wint met ${x} tegen ${y}`:`${nm} wint met ${y} tegen ${x}`;
+ $("list").replaceChildren(...Q.map(([q,o,c],i)=>{const li=document.createElement("li");li.append(el("b",q));
+  for(const[w,k]of[[s.name,s.a[i]],[nm,b[i]]])li.append(el("p",`${k===c?"✓":"✗"} ${w}: ${o[k]}`));
+  if(s.a[i]!==c&&b[i]!==c)li.append(el("p","Juist: "+o[c]));return li}))}
+for(const b of $("names").children)b.onclick=()=>{s={name:b.textContent,a:[],seen:true,other:""};save();draw()};
+$("next").onclick=()=>{s.seen=true;save();draw();scrollTo(0,0);if(!$("quiz").hidden)$("q").focus({preventScroll:true})};
+$("other").oninput=e=>{s.other=e.target.value;save();compare()};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("mine").value);$("copy").textContent="Gekopieerd"}catch(e){$("mine").focus();$("mine").select();$("copy").textContent="Kopieer de tekst hieronder"}setTimeout(()=>$("copy").textContent="Kopieer mijn uitslag",2500)};
+$("again").onclick=()=>{s={name:"",a:[],seen:true,other:""};save();draw();scrollTo(0,0)};
+const boot=d=>{try{d=d&&d.a?d:JSON.parse(localStorage.getItem(KEY))}catch(e){d=null}if(d&&Array.isArray(d.a))s={...s,...d};draw()};
+const h=window.claude?.hot;h?.snapshot?.(()=>s);h?.ready?h.ready(boot):boot(h?.data);
+}</script></body></html>
