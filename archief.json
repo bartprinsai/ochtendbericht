@@ -160,6 +160,11 @@
       "date": "2027-01-01",
       "who": "Ingvar Kamprad en IKEA · inkoop en wat je doet als leveranciers je buitensluiten",
       "title": "De meubelbranche sloot IKEA buiten, en maakte het daarmee sterker"
+    },
+    {
+      "date": "2027-01-02",
+      "who": "Epic Games en Fortnite · aanbod: gratis instappen, betalen voor extra's",
+      "title": "Fortnite gaf zijn spel gratis weg en verdiende er in twee jaar 9 miljard mee"
     }
   ],
   "history": [
@@ -322,6 +327,11 @@
       "date": "2027-01-01",
       "year": 2002,
       "title": "De euro komt in je portemonnee"
+    },
+    {
+      "date": "2027-01-02",
+      "year": 1492,
+      "title": "Granada valt: het einde van islamitisch Spanje"
     }
   ],
   "howto": [
@@ -452,6 +462,10 @@
     {
       "date": "2027-01-01",
       "title": "Waarom valt er soms natte sneeuw in plaats van sneeuw?"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Hoe komt je internet via wifi door de lucht?"
     }
   ]
 }

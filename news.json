@@ -1,6 +1,216 @@
 {
-  "updated": "2027-01-01T06:40:00+01:00",
+  "updated": "2027-01-02T06:54:22+01:00",
   "days": [
+    {
+      "date": "2027-01-02",
+      "intro": "De eerste jaarwisseling met het vuurwerkverbod gaf ruim 40 procent minder brandweermeldingen en veel schonere lucht, in 2026 werd de elektrische auto voor het eerst het meest verkocht, en na ASN en NIBC beperkt ook Rabobank uit voorzorg tegen hackers de spaarrekeningen.",
+      "today": [
+        {
+          "time": "Hele dag",
+          "text": "Winterse buien met soms hagel, natte sneeuw en onweer, afgewisseld met zon, bij 4 tot 7 graden; vannacht kan het plaatselijk glad worden, vooral op bruggen, viaducten en fietspaden.",
+          "source": {
+            "name": "Weeronline",
+            "url": "https://weeronline.nl/nieuws/1-1-2027-eindelijk-wit-eerste-sneeuwdek-winter-2026-2027"
+          }
+        }
+      ],
+      "week": [
+        {
+          "when": "Zo 3 – di 5 jan",
+          "text": "Zondag en maandag minder buien en meer zon, 3 tot 7 graden, met 's nachts plaatselijk lichte vorst. Dinsdag trekt vanuit het westen regen over het land.",
+          "source": {
+            "name": "Weeronline",
+            "url": "https://www.weeronline.nl/weerbericht-nederland"
+          }
+        },
+        {
+          "when": "Wo 6 jan",
+          "text": "Het CBS publiceert om 06:30 de eerste raming van de inflatie over december; in november was die 3,4 procent.",
+          "source": {
+            "name": "CBS",
+            "url": "https://www.cbs.nl/nl-nl/publicatieplanning"
+          }
+        },
+        {
+          "when": "Wo 6 jan",
+          "text": "Kerstbomen inleveren in Stede Broec: bij de gemeentewerf in Bovenkarspel krijg je 50 cent per boom en een lootje.",
+          "source": {
+            "name": "OnsWestfriesland",
+            "url": "https://onswestfriesland.nl/2026/nieuws_stedebroec/vijftig-cent-als-je-ons-een-kerstboom-brengt/"
+          }
+        },
+        {
+          "when": "Vóór 31 jan",
+          "text": "De btw-aangifte over het vierde kwartaal van 2026 moet uiterlijk 31 januari binnen zijn, en de btw moet dan ook betaald zijn.",
+          "source": {
+            "name": "Belastingdienst",
+            "url": "https://www.belastingdienst.nl/btwoptijd"
+          }
+        }
+      ],
+      "items": [
+        {
+          "topic": "Nederland & politiek",
+          "title": "Eerste jaarwisseling met vuurwerkverbod: veel minder brandweerwerk en schonere lucht",
+          "text": "De eerste jaarwisseling met het landelijke vuurwerkverbod leverde de brandweer veel minder werk op. Van oudejaarsdag 00:00 tot nieuwjaarsochtend 08:00 kwamen 2.499 meldingen binnen, tegen 4.286 een jaar eerder: ruim 40 procent minder. Op het drukste moment kregen de meldkamers zo'n 1.000 telefoontjes per kwartier, ook minder dan in eerdere jaren. De lucht bleef veel schoner: volgens voorlopige cijfers van het RIVM zat er in steden gemiddeld 58 microgram fijnstof in een kubieke meter lucht, tegen 349 een jaar eerder.\n\nEr werd wel nog veel illegaal vuurwerk afgestoken, en de politie hield meer mensen aan dan in eerdere jaren; in de weken ervoor was al zo'n 97.000 kilo vuurwerk in beslag genomen. Minister Van Weel van Justitie spreekt van een gemengd beeld, maar ook van een bocht naar een veiligere manier van Nieuwjaar vieren. Hij wil relschoppers harder aanpakken en meer alternatieven, zoals de vuurwerkshow op de Erasmusbrug. Een echt vuurwerkvrije jaarwisseling kan volgens hem nog vijf jaar duren.",
+          "img": {
+            "commons": "File:Erasmusbrug met nieuwjaarsvuurwerk.jpg"
+          },
+          "wiki": "Erasmusbrug",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2646085-jaarwisseling-met-twee-gezichten-minder-incidenten-meer-arrestaties"
+            },
+            {
+              "name": "NOS: Van Weel",
+              "url": "https://nos.nl/artikel/2646101-van-weel-bocht-ingezet-naar-nieuwe-veiligere-manier-van-nieuwjaar-vieren"
+            }
+          ]
+        },
+        {
+          "topic": "Economie & geld",
+          "title": "Elektrische auto in 2026 voor het eerst het meest verkocht",
+          "text": "In 2026 werden in Nederland 388.070 nieuwe personenauto's verkocht, bijna precies evenveel als een jaar eerder. Volledig elektrische auto's waren voor het eerst de grootste groep, na een groei van ruim 16 procent; in 2025 waren dat nog de hybrides. De verkoop van benzineauto's halveerde bijna, van zo'n 51.000 naar ruim 25.000. Het best verkochte model was de Tesla Model Y (11.677 stuks), gevolgd door de Toyota Aygo X en de Kia Picanto.\n\nDecember, normaal de rustigste maand, was met ruim 56.000 auto's juist druk: zakelijke rijders kochten nog snel vóór de nieuwe regels van 1 januari. Sinds gisteren betaalt een werkgever voor een nieuwe zakenauto die niet volledig elektrisch is 1 procent van de cataloguswaarde per maand. En voor een nieuwe elektrische auto van de zaak stijgt de bijtelling van 18 naar 20 procent over de eerste 30.000 euro; boven dat bedrag blijft het 22 procent. Vanaf 2028 geldt 22 procent over de hele cataloguswaarde.",
+          "why": "Zet je een nieuwe elektrische auto op de zaak, dan houd je het percentage van het jaar waarin hij op kenteken komt 60 maanden lang.",
+          "img": {
+            "commons": "File:Tesla Model Y (2025) DSC 8297.jpg"
+          },
+          "wiki": "Tesla_Model_Y",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2646104-autoverkoop-eindigt-2026-met-eindsprint-elektrische-auto-populair"
+            },
+            {
+              "name": "Rabobank: bijtelling 2027",
+              "url": "https://www.rabobank.nl/bedrijven/zakelijk-financieren/lease/auto-van-de-zaak/bijtelling-2027-elektrische-auto"
+            }
+          ]
+        },
+        {
+          "topic": "Geschiedenis",
+          "title": "Voor het eerst kleurenfoto's van de Opstand van Warschau gevonden",
+          "text": "Het Museum van de Opstand van Warschau heeft via een antiekhandelaar 21 kleurenfoto's van de opstand van 1944 in handen gekregen. Tot nu toe waren er van die opstand alleen zwart-witbeelden bekend. De foto's zijn gemaakt door een fotograaf van de Duitse SS. Het museum noemt ze propaganda, maar ze tonen wel echte mensen en de echte stad: bewoners die in de Wolska-straat worden weggeleid, een geestelijke die een gevangenenkamp bezoekt, overleg tussen Duitse en Poolse delegaties en evacuaties van burgers. De originelen zijn verbleekt tot sepia; deskundigen maakten er kleurreconstructies van.\n\nIn mei opent een tentoonstelling met de reconstructies naast de originelen. Die zijn zo kwetsbaar dat ze maar een paar weken te zien zijn; daarna hangen er kopieën. De opstand tegen de Duitse bezetter begon in augustus 1944 en duurde 63 dagen. Er kwamen naar schatting zo'n 200.000 mensen om. Het Sovjetleger stopte vlak voor de stad en trok pas in januari 1945 de ruïnes binnen.",
+          "img": {
+            "commons": "File:Warsaw Uprising - Soldiers from Parasol on Warecka Street.jpg"
+          },
+          "wiki": "Warsaw_Uprising_Museum",
+          "sources": [
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2646124-kleurenfoto-s-teruggevonden-van-opstand-warschau-in-1944"
+            }
+          ]
+        }
+      ],
+      "history": {
+        "year": 1492,
+        "title": "Granada valt: het einde van islamitisch Spanje",
+        "text": "Op 2 januari 1492 droeg Mohammed XII, in Spanje bekend als Boabdil, de stad Granada en het Alhambra-paleis over aan koning Ferdinand van Aragon en koningin Isabella van Castilië. Daarmee verdween het laatste islamitische rijk op het Iberisch Schiereiland, bijna 800 jaar nadat moslimlegers er in 711 waren overgestoken. Het emiraat, ongeveer de huidige provincies Granada, Málaga en Almería, had zich ruim 250 jaar overeind gehouden door Castilië schatting te betalen, grotendeels in goud uit West-Afrika.\n\nDe oorlog duurde tien jaar, van 1482 tot 1492, met elk voorjaar een nieuwe veldtocht. Met kanonnen namen de christenen snel steden in die anders maandenlang belegerd hadden moeten worden. Granada was intussen verdeeld: Boabdil streed met zijn vader en zijn oom om de troon en werd in 1483 zelfs door de christenen gevangengenomen. Málaga viel in augustus 1487 na een beleg van ruim drie maanden; bijna alle inwoners werden tot slaaf gemaakt. In de hele oorlog vielen aan moslimzijde naar schatting 100.000 doden en tot slaaf gemaakten.\n\nIn april 1491 begon het beleg van de hoofdstad. Boabdil koos voor onderhandelen en tekende op 25 november een verdrag: moslims hielden hun geloof, bezit en eigen wetten en mochten drie jaar lang vrij vertrekken en terugkomen. Zelf kreeg hij geld en een gebiedje in de Alpujarras; in 1493 vertrok hij naar Marokko. De beloften hielden geen stand. Op 31 maart 1492 moesten alle joden zich bekeren of vóór eind juli het land uit; moderne schattingen komen op zo'n 40.000 vertrekkers. Na een opstand vanaf 1499 kregen de moslims van Granada rond 1501 dezelfde keus.",
+        "now": "Granada viert de inname nog elk jaar op 2 januari met de Día de la Toma. Columbus was bij de overgave aanwezig en vertrok later dat jaar met steun van dezelfde vorsten naar het westen.",
+        "fact": "De bergpas ten zuiden van Granada heet nog altijd Suspiro del Moro, 'de zucht van de Moor': volgens de legende keek Boabdil daar huilend om, en zei zijn moeder dat hij mocht huilen als een vrouw om wat hij niet als een man had verdedigd.",
+        "place": {
+          "name": "Granada, Spanje",
+          "lat": 37.1761,
+          "lon": -3.5881,
+          "span": 3
+        },
+        "img": {
+          "commons": "File:La Rendición de Granada - Pradilla.jpg"
+        },
+        "wiki": "The_Surrender_of_Granada",
+        "sources": [
+          {
+            "name": "The Conversation",
+            "url": "https://theconversation.com/these-are-the-keys-of-this-paradise-how-700-years-of-muslim-rule-in-spain-came-to-an-end-78359"
+          },
+          {
+            "name": "New World Encyclopedia: Fall of Granada",
+            "url": "https://www.newworldencyclopedia.org/entry/Fall_of_Granada"
+          },
+          {
+            "name": "Wikipedia: Granada War",
+            "url": "https://wikiwand.com/EN/Granada_War"
+          },
+          {
+            "name": "Wikipedia: Treaty of Granada",
+            "url": "https://mobileapps.wikiwand.com/en/Treaty_of_Granada"
+          },
+          {
+            "name": "Wikipedia: Boabdil",
+            "url": "https://www.wikiwand.com/en/articles/Boabdil"
+          },
+          {
+            "name": "Military History Wiki: Granada War",
+            "url": "https://military-history.fandom.com/wiki/Granada_War"
+          },
+          {
+            "name": "History.com: verdrijving van de joden",
+            "url": "https://www.history.com/this-day-in-history/march-31/spain-announces-it-will-expel-all-jews"
+          },
+          {
+            "name": "History.com: 2 januari 1492",
+            "url": "https://www.history.com/this-day-in-history/january-2/reconquest-of-spain"
+          }
+        ]
+      },
+      "business": {
+        "title": "Fortnite gaf zijn spel gratis weg en verdiende er in twee jaar 9 miljard mee",
+        "who": "Epic Games en Fortnite · aanbod: gratis instappen, betalen voor extra's",
+        "text": "In juli 2017 bracht Epic Games Fortnite uit als betaald spel in vroege toegang: Save the World, waarin spelers samen tegen zombies vechten. Na het succes van het spel PUBG bouwde Epic in ongeveer twee maanden een battle-royalemodus, waarin spelers vechten tot er één over is. Eerst zou die alleen in het betaalde pakket zitten, maar zo'n twee weken voor de lancering besloot Epic hem los en gratis uit te brengen, uit angst dat een prijskaartje de groei zou remmen. Fortnite Battle Royale verscheen op 26 september 2017.\n\nTwee weken later waren er 10 miljoen spelers, in juni 2018 125 miljoen. Epic verdient aan V-Bucks, een digitale munt waarmee je outfits, dansjes en andere uiterlijke extra's koopt. In december 2017 kwam de Battle Pass: voor 950 V-Bucks, ongeveer 10 dollar, speel je in een seizoen beloningen vrij, waaronder V-Bucks; in 2018 kon je er tot 1.500 terugverdienen. Wie veel speelt, verdient zo de volgende pass terug, maar alleen door elk seizoen weer te spelen. Uit stukken in de rechtszaak tegen Apple bleek dat Fortnite in 2018 5,8 miljard dollar omzette en in 2019 3,7 miljard.",
+        "lesson": "Een gratis instap kan je sterkste groeimotor zijn, als je verdient aan de extra's die je fanatiekste klanten graag willen. Een aanbod dat zichzelf terugbetaalt zolang de klant actief blijft, houdt die klant vast.",
+        "img": {
+          "commons": "File:People playing Fortnite at E3 2018.jpg"
+        },
+        "wiki": "Fortnite_Battle_Royale",
+        "sources": [
+          {
+            "name": "Wikipedia: Fortnite Battle Royale",
+            "url": "https://wikiwand.com/en/articles/Fortnite_Battle_Royale"
+          },
+          {
+            "name": "PC Gamer",
+            "url": "https://pcgamer.com/fortnite-raked-in-dollar91-billion-over-two-years"
+          },
+          {
+            "name": "GameSpot: omzet",
+            "url": "https://www.gamespot.com/articles/epic-v-apple-case-reveals-fortnite-made-9-billion-in-two-years/1100-6490945/"
+          },
+          {
+            "name": "GameSpot: Battle Pass",
+            "url": "https://www.gamespot.com/articles/fortnite-battle-pass-for-season-5-free-v-bucks-ski/1100-6460351/"
+          }
+        ]
+      },
+      "howto": {
+        "title": "Hoe komt je internet via wifi door de lucht?",
+        "text": "Wifi is radio, net als de zender in je auto, alleen veel sneller. Je router zet de gegevens die via de kabel binnenkomen om in radiogolven van 2,4 of 5 gigahertz: het signaal trilt 2,4 of 5 miljard keer per seconde. De router verandert voortdurend heel precies de sterkte en het ritme (de fase) van die trilling, en elk patroon staat voor een reeksje enen en nullen. Het antennetje in je telefoon vangt de golven op en vertaalt ze terug.\n\nAlle apparaten in huis delen hetzelfde kanaal, en er kan er maar één tegelijk zenden. Daarom luistert elk apparaat eerst of het stil is, wacht dan nog een willekeurig, heel kort moment en zendt pas daarna. Komt er geen bevestiging terug, dan stuurt het zijn stukje opnieuw. Dat gaat zo snel dat je het alleen merkt als het erg druk is.\n\nGolven van 2,4 gigahertz zijn ruim 12 centimeter lang en komen makkelijker door muren en vloeren. Op 5 gigahertz, met golven van 6 centimeter, gaat het sneller, maar het bereik is kleiner. Je magnetron werkt met 2,45 gigahertz, vlak bij dezelfde band; daarom kan je wifi haperen als hij aanstaat.",
+        "short": "Je router verstuurt je internet als radiogolven die miljarden keren per seconde trillen, en alle apparaten wachten netjes op hun beurt om te zenden.",
+        "img": {
+          "commons": "File:ASUS Wi-Fi Router (48767215803).jpg"
+        },
+        "wiki": "Wireless_router",
+        "sources": [
+          {
+            "name": "ID.nl: de techniek achter wifi",
+            "url": "https://id.nl/huis-en-entertainment/computer-en-gaming/netwerk/de-technologie-achter-wifi-uitgelegd"
+          },
+          {
+            "name": "Netgear: 2,4, 5 en 6 GHz",
+            "url": "https://kb.netgear.com/nl_NL/29396/Wat-is-het-verschil-tussen-draadloze-frequenties-van-2-4-GHz-5-GHz-en-6-GHz"
+          },
+          {
+            "name": "IONOS: CSMA/CA",
+            "url": "https://www.ionos.com/digitalguide/server/know-how/csmaca-carrier-sense-multiple-access-with-collision-avoidance/"
+          }
+        ]
+      },
+      "brief": [
+        "De Verenigde Staten en Israël hebben Iran in de nacht van vrijdag op zaterdag opnieuw op grote schaal aangevallen; Iran vuurde daarna raketten af op Israël.",
+        "Na ASN, NIBC en Ayvens heeft ook Rabobank uit voorzorg tegen aanhoudende cyberaanvallen maatregelen genomen: een spaarrekening openen, wijzigen of opheffen kan tijdelijk niet, geld opnemen en storten wel."
+      ]
+    },
     {
       "date": "2027-01-01",
       "intro": "Vanaf vandaag houden ondernemers minder aftrek over, is salderen voorbij en is het eigen risico 400 euro; de eerste jaarwisseling met het vuurwerkverbod verliep op veel plekken onrustig, en precies 25 jaar geleden kwam de euro in je portemonnee.",
@@ -2292,243 +2502,6 @@
       "learned": {
         "text": "Deze week kwamen er 35 duimpjes binnen: 32 keer 👍 en 3 keer 👎. De ondernemersles, Hoe werkt het? en Op deze dag kregen alleen 👍; de laatste maanlanding, de gebroeders Wright, Lego, Albert Heijn en het handdoekenexperiment zelfs van jullie allebei. Bij het nieuws scoorden geld en belasting: box 3, het Belastingplan, de rente, de werkloosheid en de huizenprijzen, die ook Anne goed vond. De 👎 gingen naar de aardbeving in China onder Kort gemeld (van jullie allebei) en naar OpenAI en het vermoeden van Beal (Bart), drie dagen na het bericht over Riemann.\n\nDaarom zet ik een ramp ver weg alleen nog onder Kort gemeld als die echt uitzonderlijk groot is, en breng ik niet twee keer kort na elkaar hetzelfde soort AI-nieuws. Geld, belasting en wonen blijven voorop."
       }
-    },
-    {
-      "date": "2026-12-19",
-      "intro": "De Nederlandse economie groeit dit jaar met 1,8 procent veel harder dan verwacht, maar de inflatie blijft hoog; vanaf 1 januari kan een zzp'er onder 39 euro per uur zich makkelijker werknemer noemen, en Boskalis verhuist na 116 jaar zijn zetel naar Luxemburg.",
-      "today": [
-        {
-          "time": "10:00",
-          "text": "Wintermarkt Stedebroec op het plein bij winkelcentrum Streekhof aan de Middend in Bovenkarspel, van 10:00 tot 16:00.",
-          "source": {
-            "name": "Visit Enkhuizen",
-            "url": "https://visitenkhuizen.nl/en/evenement/wintermarkt-stedebroec-3/"
-          }
-        }
-      ],
-      "week": [
-        {
-          "when": "Ma 21 dec",
-          "text": "De kortste dag van het jaar: de zon staat in Nederland maar zo'n 7 tot 8 uur boven de horizon. Daarna worden de dagen weer langer.",
-          "source": {
-            "name": "Rodi Media",
-            "url": "https://www.rodi.nl/zaanstad/nieuws/362192/wanneer-is-de-kortste-dag-"
-          }
-        },
-        {
-          "when": "Vr 25 dec",
-          "text": "Eerste kerstdag; zaterdag 26 december is het tweede kerstdag."
-        },
-        {
-          "when": "Vóór 31 dec",
-          "text": "Overstappen van zorgverzekering? Zeg je huidige polis uiterlijk 31 december op; je hebt dan tot 31 januari om een nieuwe af te sluiten, die met terugwerkende kracht op 1 januari ingaat. De basispremie wordt in 2027 gemiddeld € 173 per maand, bijna € 15 meer dan nu, en het eigen risico gaat naar € 400.",
-          "source": {
-            "name": "Overstappen.nl",
-            "url": "https://www.overstappen.nl/nieuws/zorgpremies-2027-bekend-alle-polissen-duurder-premiekloof-stijgt-naar-649-euro-per-jaar/"
-          }
-        }
-      ],
-      "items": [
-        {
-          "topic": "Wereld",
-          "title": "Japan verhoogt rente naar hoogste stand in 31 jaar",
-          "text": "De Japanse centrale bank heeft vrijdag de rente verhoogd van 1,25 naar 1,5 procent, het hoogste niveau in ongeveer 31 jaar. Het is de derde verhoging dit jaar, na juni en september; zeven van de negen bestuursleden stemden voor. De inflatie in Japan liep in november op naar 2,5 procent, vooral door duurdere energie: stroom kostte ruim 10 procent meer dan een jaar eerder. Volgens de bank sijpelen de hogere prijzen nu duidelijk door naar andere producten en diensten. Ze wil de rente verder verhogen als economie en prijzen zich ontwikkelen zoals verwacht; het volgende besluit valt op 22 januari. Daarmee gaat Japan dezelfde kant op als de ECB, die donderdag de rente verhoogde, en de Amerikaanse centrale bank eerder deze maand.",
-          "why": "Ook buiten Europa stijgt de rente door duurdere energie: geld lenen wordt wereldwijd duurder in plaats van goedkoper.",
-          "img": {
-            "commons": "File:Bank of Japan headquarters in Tokyo, Japan.jpg"
-          },
-          "wiki": "Bank_of_Japan_Headquarters",
-          "sources": [
-            {
-              "name": "Stock Analysis",
-              "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
-            },
-            {
-              "name": "SmartScope",
-              "url": "https://smartscope.blog/en/blog/bank-japan-raises-policy-rate-around-1-5-2026/"
-            }
-          ]
-        },
-        {
-          "topic": "Economie & geld",
-          "title": "DNB: economie groeit veel harder dan verwacht, inflatie blijft hoog",
-          "text": "De Nederlandse economie groeit dit jaar met 1,8 procent, verwacht De Nederlandsche Bank in haar najaarsraming. Dat is een vol procentpunt meer dan DNB in juni dacht. De belangrijkste aanjager is de wereldwijde investeringsgolf in kunstmatige intelligentie: daardoor groeit de wereldhandel en verkopen Nederlandse chipbedrijven en hun toeleveranciers meer. Ook huishoudens geven meer uit, dankzij hogere inkomens en een lage werkloosheid. Volgend jaar blijft de groei rond 1,8 procent, in 2028 zakt die naar 1,4 procent.\n\nDe keerzijde is de inflatie: 2,8 procent dit jaar, 2,9 procent in 2027 en pas in 2028 weer 2,3 procent. De duurdere energie werkt met vertraging door in andere prijzen, en de krappe arbeidsmarkt duwt de lonen omhoog. Een gemiddeld huishouden is volgend jaar 5,4 procent van zijn besteedbaar inkomen kwijt aan energie, tegen 4,8 procent dit jaar. Wordt energie nog veel duurder, dan rekent DNB in het zwaarste scenario met 0,9 procent groei en 4,5 procent inflatie in 2027. De werkloosheid blijft rond 4 procent.",
-          "why": "Werk en omzet blijven er voorlopig, maar boodschappen en energie worden ook volgend jaar sneller duurder dan de 2 procent waar de ECB naar streeft.",
-          "img": {
-            "commons": "File:NederlandscheBank.jpg"
-          },
-          "wiki": "De_Nederlandsche_Bank",
-          "sources": [
-            {
-              "name": "DNB",
-              "url": "https://www.dnb.nl/algemeen-nieuws/persbericht-2026/economie-groeit-harder-dan-verwacht-inflatie-hardnekkig"
-            },
-            {
-              "name": "DNB (achtergrond)",
-              "url": "https://www.dnb.nl/algemeen-nieuws/achtergrond-2026/de-uitvoer-stuwt-de-nederlandse-groei-maar-energieprijzen-blijven-knellen"
-            }
-          ]
-        },
-        {
-          "topic": "Economie & geld",
-          "title": "Vanaf 1 januari: zzp'er onder 39 euro per uur kan zich makkelijker werknemer noemen",
-          "text": "Op 1 januari gaat het rechtsvermoeden van een arbeidsovereenkomst in, heeft het kabinet vrijdag bevestigd. Een zzp'er die 39 euro of minder per uur verdient, kan zich er dan makkelijker op beroepen eigenlijk werknemer te zijn. Niet de zzp'er hoeft dat te bewijzen: de opdrachtgever moet aantonen dat er géén arbeidsovereenkomst is, bijvoorbeeld omdat er geen gezagsverhouding is en hij niet bepaalt hoe het werk wordt gedaan. Lukt dat niet, dan geldt de zzp'er als werknemer, met recht op onder meer loondoorbetaling bij ziekte en ontslagbescherming.\n\nDe Eerste Kamer nam de wet in juni aan; de uurgrens gaat jaarlijks mee met het minimumloon. Een laag tarief is niet verboden en maakt iemand niet automatisch werknemer: de rechter blijft naar de hele situatie kijken. Alleen de zzp'er zelf, of iemand namens hem, kan zich op het rechtsvermoeden beroepen; de Belastingdienst, de Arbeidsinspectie en het UWV kunnen het niet zelf toepassen.",
-          "why": "Werk je als zzp'er voor zo'n tarief, of huur je zzp'ers in onder die grens, leg dan vooraf goed vast waarom het om zelfstandig werk gaat.",
-          "img": {
-            "commons": "File:Kamer van Koophandel Gouda.JPG"
-          },
-          "wiki": "Tax_and_Customs_Administration",
-          "sources": [
-            {
-              "name": "Rijksoverheid",
-              "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/wet-rechtsvermoeden-gaat-vanaf-1-januari-in"
-            },
-            {
-              "name": "Onderneming.nl",
-              "url": "https://www.onderneming.nl/nieuws/wetgeving/wet-rechtsvermoeden-arbeidsovereenkomst-aangenomen-gevolgen-voor-zzpers-en-opdrachtgevers/"
-            },
-            {
-              "name": "Taxlive",
-              "url": "https://www.taxlive.nl/nl/documenten/vn-vandaag/wet-invoering-rechtsvermoeden-van-arbeidsovereenkomst-op-basis-van-uurtarief-aangenomen-door-eerste-kamer/"
-            }
-          ]
-        },
-        {
-          "topic": "Economie & geld",
-          "title": "Boskalis verhuist na 116 jaar zijn zetel naar Luxemburg",
-          "text": "Baggeraar en maritiem bouwer Boskalis verplaatst zijn statutaire zetel en hoofdkantoor van Papendrecht naar Luxemburg. Het bedrijf, opgericht in 1910, maakte het vrijdag bekend in de Staatscourant. Boskalis zegt te kiezen voor een stabiel en voorspelbaar ondernemingsklimaat. De directe aanleiding is volgens president-commissaris en oud-topman Peter Berdowski de WAMCA, de wet die het makkelijker maakt om als groep een schadeclaim tegen een bedrijf te beginnen. Advocatenkantoren stappen daardoor volgens hem vaker naar de rechter.\n\nVolgens het bedrijf heeft de verhuizing geen gevolgen voor het personeel in Nederland; Boskalis heeft wereldwijd zo'n 11.000 medewerkers en doet ongeveer 85 procent van zijn werk in het buitenland. Minister Heinen (Financiën) sprak van 'een verkeerde trend', minister Herbert (Economische Zaken) noemde het 'heel teleurstellend'. Premier Jetten zei dat het kabinet de WAMCA al laat onderzoeken. Eerder verhuisden Unilever (2020) en Shell (2022) hun hoofdkantoor naar Londen.",
-          "why": "Na Shell en Unilever weer een bekend Nederlands bedrijf dat vertrekt; dat vergroot de druk op het kabinet om regels voor ondernemers eenvoudiger en voorspelbaarder te maken.",
-          "img": {
-            "commons": "File:Royal Boskalis Westminster Headquarters.jpg"
-          },
-          "wiki": "Boskalis",
-          "sources": [
-            {
-              "name": "TPO",
-              "url": "https://tpo.nl/2026/12/18/boskalis-zetel-luxemburg-wamca-verhuizing/"
-            },
-            {
-              "name": "Rijksoverheid (persconferentie)",
-              "url": "https://www.rijksoverheid.nl/documenten/2026/12/18/letterlijke-tekst-persconferentie-na-ministerraad-18-december-2026"
-            }
-          ]
-        },
-        {
-          "topic": "Tech & AI",
-          "title": "Anthropic deelt honderden door AI gevonden biologische ideeën, met tot 100 miljoen dollar om ze te testen",
-          "text": "AI-bedrijf Anthropic heeft een openbare catalogus gepubliceerd met 270 mogelijke ontdekkingen in de moleculaire biologie, gevonden door zijn AI-model Claude. Duizenden Claude-agenten, AI-programma's die zelfstandig taken uitvoeren, zochten twee maanden lang in openbare gegevens over DNA en eiwitten. Ze kregen bijvoorbeeld tot 64.000 letters ruw DNA en moesten daar zelf opvallende patronen in vinden. Andere agenten controleerden de vondsten tegen bestaand onderzoek; wetenschappers van Anthropic kozen welke erin kwamen. Het zijn de eerste 270 van tienduizenden kandidaten.\n\nAnthropic noemt ze 'conjectures': vermoedens met sterk bewijs die nog niet met experimenten zijn bevestigd. Voorbeelden zijn aanwijzingen dat sommige virussen hun erfelijk materiaal in groepjes van acht letters lezen in plaats van de gebruikelijke drie, en een nieuwe familie geurreceptoren bij haaien. Geen enkel vermoeden is door andere wetenschappers beoordeeld, en Anthropic erkent dat een deel onjuist zal blijken of al bekend is. Universiteiten en non-profitinstellingen kunnen per vermoeden 120.000 dollar plus 100.000 dollar aan Claude-tegoed krijgen om het te testen, in totaal tot 100 miljoen dollar. De uitkomst moet binnen zes maanden openbaar, ook als het vermoeden niet klopt.",
-          "why": "Na de wiskunde schuift AI nu ook op naar biologisch onderzoek; of de ideeën kloppen, moet het lab uitwijzen.",
-          "img": {
-            "commons": "File:Illumina Genome Analyzer II System.jpg"
-          },
-          "wiki": "Genome",
-          "sources": [
-            {
-              "name": "SiliconANGLE",
-              "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
-            },
-            {
-              "name": "Anthropic",
-              "url": "https://www.anthropic.com/conjectures"
-            }
-          ]
-        }
-      ],
-      "history": {
-        "year": 1948,
-        "title": "Nederland valt de Indonesische hoofdstad Yogyakarta aan",
-        "text": "Op 19 december 1948 om half zes in de ochtend bombardeerden Nederlandse vliegtuigen het vliegveld Maguwo bij Yogyakarta, toen de hoofdstad van de Republiek Indonesië. Daarna landden zo'n 900 parachutisten uit 23 Dakota's. Het vliegveld, verdedigd door 47 licht bewapende cadetten, was na 25 minuten in Nederlandse handen. Nog dezelfde dag viel het grootste deel van de stad. President Soekarno, vicepresident Hatta en oud-premier Sjahrir werden gevangengenomen en naar het eiland Bangka gebracht.\n\nHet was de tweede 'politionele actie', zoals Nederland zijn grote operaties noemde om ze als binnenlandse ordehandhaving te presenteren. Indonesië had in 1945 de onafhankelijkheid uitgeroepen; Nederland wilde de dekolonisatie zelf sturen en de Republiek vervangen door een meegaander bestuur. Hoge vertegenwoordiger Beel zegde het Renville-akkoord van januari 1948 op, legercommandant Spoor wilde het Republikeinse leger in één klap uitschakelen.\n\nMilitair lukte de aanval, politiek werd het een nederlaag. Het Indonesische leger voerde onder de doodzieke generaal Soedirman een guerrilla, de VN-Veiligheidsraad eiste een staakt-het-vuren en de Verenigde Staten dreigden de Marshallhulp stop te zetten. In mei 1949 gaf Nederland toe; op 27 december 1949 droeg het de soevereiniteit over. In de hele oorlog stuurde Nederland ruim 200.000 militairen; meer dan 100.000 Indonesiërs en zo'n 5.000 Nederlandse militairen kwamen om.",
-        "now": "In 2022 concludeerde een groot onderzoek van onder meer het KITLV, het NIOD en het NIMH dat het Nederlandse leger in Indonesië stelselmatig extreem geweld gebruikte; premier Rutte bood daarvoor excuses aan. Na de oorlog kwamen ruim 300.000 mensen uit Indonesië naar Nederland, onder wie zo'n 12.500 Molukse KNIL-militairen en hun gezinnen.",
-        "fact": "Indonesië herdenkt 19 december elk jaar als Hari Bela Negara, de Dag van de Verdediging van de Staat, ter ere van de noodregering die na de val van Yogyakarta op Sumatra werd opgezet om te laten zien dat de Republiek nog bestond.",
-        "place": {
-          "name": "Yogyakarta, Indonesië",
-          "lat": -7.8,
-          "lon": 110.37,
-          "span": 3
-        },
-        "img": {
-          "commons": "File:Nederlandse troepen trekken Djokjakarta binnen. Links een brandende auto, Bestanddeelnr 5111.jpg"
-        },
-        "wiki": "Operation_Kraai",
-        "sources": [
-          {
-            "name": "Wikipedia (Operation Kraai)",
-            "url": "https://en.wikipedia.org/wiki/Operation_Kraai"
-          },
-          {
-            "name": "NIOD (oorlog in cijfers)",
-            "url": "https://www.niod.nl/en/frequently-asked-questions/indonesian-war-independence-numbers"
-          },
-          {
-            "name": "Canon van Nederland",
-            "url": "https://www.canonvannederland.nl/en/indonesie"
-          },
-          {
-            "name": "Universiteit Leiden",
-            "url": "https://www.universiteitleiden.nl/en/news/2022/02/how-the-netherlands-systematically-used-extreme-violence-in-indonesia-and-hushed-this-up-afterwards"
-          },
-          {
-            "name": "BPS Indonesië (Hari Bela Negara)",
-            "url": "https://cilegonkota.bps.go.id/en/news/2024/12/19/132/hari-bela-negara-tahun-2024.html"
-          }
-        ]
-      },
-      "business": {
-        "title": "Een filmpje van 4.500 dollar dat Gillette pijn deed",
-        "who": "Dollar Shave Club · marketing en een helder aanbod",
-        "text": "In 2011 begonnen Michael Dubin en Mark Levine in Los Angeles Dollar Shave Club: scheermesjes in een abonnement, elke maand per post. Het goedkoopste pakket kostte 1 dollar per maand plus 2 dollar verzendkosten. Op 6 maart 2012 zette Dubin een filmpje op YouTube waarin hij zelf door een magazijn loopt en droog en grappig vertelt dat zijn mesjes goed én goedkoop zijn. Het kostte 4.500 dollar, betaald van zijn spaargeld. Binnen twee dagen kwamen er zo'n 12.000 bestellingen binnen.\n\nIn 2012 had marktleider Gillette 72 procent van de Amerikaanse scheermesjesmarkt. Vier jaar later, in 2016, had Dollar Shave Club 3,2 miljoen abonnees en de helft van de online verkoop van scheermesjes, ruim twee keer zoveel als Gillette. In juli 2016 kocht Unilever het bedrijf voor 1 miljard dollar contant.",
-        "lesson": "Een eenvoudig aanbod dat een echte ergernis van de klant oplost, plus één eerlijke boodschap met persoonlijkheid, kan meer doen dan een groot reclamebudget.",
-        "img": {
-          "commons": "File:Welcome Package Dollar Shave Club.jpg"
-        },
-        "wiki": "Dollar_Shave_Club",
-        "sources": [
-          {
-            "name": "TechCrunch (2012)",
-            "url": "https://techcrunch.com/2012/03/06/dollar-shave-club/amp/"
-          },
-          {
-            "name": "Entrepreneur",
-            "url": "https://www.entrepreneur.com/growing-a-business/how-dollar-shave-clubs-founder-built-a-1-billion-company/290539"
-          },
-          {
-            "name": "Fortune",
-            "url": "https://fortune.com/2016/07/21/billion-dollar-shave/"
-          },
-          {
-            "name": "Wikipedia (Dollar Shave Club)",
-            "url": "https://en.wikipedia.org/wiki/Dollar_Shave_Club"
-          }
-        ]
-      },
-      "howto": {
-        "title": "Waarom blijft een kerstboom groen als andere bomen kaal zijn?",
-        "text": "Een loofboom laat in de herfst zijn bladeren vallen omdat hij ze 's winters niet kan bijhouden. Door een breed blad verdampt veel water, terwijl de wortels uit bevroren grond nauwelijks water kunnen opnemen. Zonder bladeren droogt de boom niet uit, en hij steekt geen energie in bladeren die toch kapotvriezen.\n\nEen naaldboom, zoals de Nordmannspar die in Nederland verreweg het meest als kerstboom wordt verkocht, doet het anders. Een naald is smal en dik, met weinig oppervlak. Ze zit in een dikke waslaag, en de huidmondjes, de kleine openingen waardoor water verdampt, liggen diep in de naald weggezonken. Zo verliest de naald weinig water. Bij kou trekt water uit de cellen naar de ruimtes ertussen; wat in de cel achterblijft is suikerrijker en bevriest minder snel, zodat ijskristallen de cellen niet kapotmaken.\n\nEen naald blijft meestal twee tot vijf jaar zitten en valt dan van ouderdom af, terwijl er steeds nieuwe bijkomen. Daardoor is de boom nooit kaal. In Nederland worden er per jaar zo'n 2,2 tot 2,5 miljoen echte kerstbomen verkocht.",
-        "short": "Naalden zijn zo gebouwd dat ze weinig water verliezen en tegen vorst kunnen, dus een naaldboom hoeft ze in de winter niet af te gooien.",
-        "img": {
-          "commons": "File:Abies nordmanniana snow.jpg"
-        },
-        "wiki": "Abies_nordmanniana",
-        "sources": [
-          {
-            "name": "Let's Talk Science",
-            "url": "https://letstalkscience.ca/educational-resources/stem-explained/how-do-trees-survive-in-winter"
-          },
-          {
-            "name": "EarthDate",
-            "url": "https://www.earthdate.org/node/410"
-          },
-          {
-            "name": "WorldAtlas",
-            "url": "https://www.worldatlas.com/forests/why-evergreens-keep-their-needles-all-winter.html"
-          },
-          {
-            "name": "Rabobank (kerstbomenmarkt)",
-            "url": "https://www.rabobank.nl/kennis/d011331850-verkoop-van-kerstbomen-stabiel-en-steeds-duurzamer"
-          }
-        ]
-      },
-      "brief": []
     }
   ]
 }
